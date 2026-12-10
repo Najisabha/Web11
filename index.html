@@ -18,7 +18,11 @@
       <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
       <span>مختبر الويب</span>
     </a>
-    <a class="topbar-link" href="#lessons">تصفّح الدروس <span aria-hidden="true">↓</span></a>
+    <nav class="topbar-nav" aria-label="التنقل الرئيسي">
+      <a class="topbar-link" href="#lessons">دروس</a>
+      <a class="topbar-link" href="#exams">امتحانات</a>
+      <a class="topbar-link" href="#projects">مشاريع</a>
+    </nav>
   </header>
 
   <main>
@@ -27,7 +31,7 @@
         <p class="eyebrow"><span class="status-dot"></span> تعلّم بالتطبيق</p>
         <h1 id="pageTitle">خطوتك الأولى نحو <span>الويب</span></h1>
         <p class="hero-text">دروس عملية مرتبة، افتح المشروع مباشرةً أو نزّل ملفاته وجرّب بنفسك.</p>
-        <a class="hero-button" href="#lessons">ابدأ التعلّم <span aria-hidden="true">←</span></a>
+        <a class="hero-button" href="#lessons" aria-expanded="false">ابدأ التعلّم <span aria-hidden="true">←</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="art-glow"></div>
@@ -46,7 +50,7 @@
       </div>
     </section>
 
-    <section class="library" id="lessons" aria-labelledby="libraryTitle">
+    <section class="library reveal-on-start" id="lessons" aria-labelledby="libraryTitle" hidden>
       <div class="section-heading">
         <div>
           <p class="section-kicker">مكتبة التعلّم</p>
@@ -95,7 +99,40 @@
       <noscript><p class="empty-message">فعّل JavaScript في المتصفح لعرض الدروس.</p></noscript>
     </section>
 
-    <section class="how-to" aria-labelledby="howToTitle">
+    <section class="feature-section reveal-on-start" id="exams" aria-labelledby="examsTitle" hidden>
+      <div class="feature-copy">
+        <p class="section-kicker">اختبر معلوماتك</p>
+        <h2 id="examsTitle">امتحانات الدروس</h2>
+        <p>اختر الدرس الذي تريد التدرّب عليه. سيتم تجهيز أسئلة الامتحانات لاحقاً.</p>
+      </div>
+      <form class="exam-picker" id="examPicker">
+        <div class="exam-picker-controls">
+          <label class="exam-field" for="examUnit">الوحدة
+            <select class="form-control" id="examUnit" required>
+              <option value="">اختر الوحدة</option>
+            </select>
+          </label>
+          <label class="exam-field" for="examLesson">الدرس
+            <select class="form-control" id="examLesson" required disabled>
+              <option value="">اختر الوحدة أولاً</option>
+            </select>
+          </label>
+        </div>
+        <button class="hero-button exam-submit" type="submit">اختيار الدرس</button>
+        <p class="exam-selection" id="examSelection" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="feature-section projects-section reveal-on-start" id="projects" aria-labelledby="projectsTitle" hidden>
+      <div class="feature-copy">
+        <p class="section-kicker">قريباً</p>
+        <h2 id="projectsTitle">المشاريع</h2>
+        <p>سيتم تحديد المشاريع وإضافتها هنا في وقت لاحق.</p>
+      </div>
+      <span class="coming-soon" aria-hidden="true">قيد الإعداد</span>
+    </section>
+
+    <section class="how-to reveal-on-start" id="lessonHelp" aria-labelledby="howToTitle" hidden>
       <span class="how-to-icon" aria-hidden="true">↓</span>
       <div>
         <h2 id="howToTitle">كيف أستخدم ملفات الدرس؟</h2>
@@ -105,11 +142,27 @@
   </main>
 
   <footer class="footer">
-    <a class="brand footer-brand" href="./">
-      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-      <span>مختبر الويب</span>
-    </a>
-    <p>تعلّم، جرّب، واصنع شيئاً جميلاً.</p>
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="./">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>مختبر الويب</span>
+        </a>
+        <p>مساحة تعليمية عملية تساعدك على بناء أساسك في تطوير الويب، درساً بعد درس.</p>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <h2>روابط سريعة</h2>
+        <div class="footer-nav-links">
+          <a href="#lessons">الدروس</a>
+          <a href="#exams">الامتحانات</a>
+          <a href="#projects">المشاريع</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <p>© مختبر الويب</p>
+        <p>تعلّم، جرّب، واصنع شيئاً جميلاً.</p>
+      </div>
+    </div>
   </footer>
 
   <script src="app.js"></script>

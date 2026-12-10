@@ -124,6 +124,28 @@ const lessonTotal = document.getElementById("lessonTotal");
 const clearSearchButton = document.getElementById("clearSearch");
 const sortLessons = document.getElementById("sortLessons");
 const filterButtons = document.querySelectorAll(".filter-button");
+const examPicker = document.getElementById("examPicker");
+const examUnit = document.getElementById("examUnit");
+const examLesson = document.getElementById("examLesson");
+const examSelection = document.getElementById("examSelection");
+const showContentLink = document.querySelector('.hero-button[href="#lessons"]');
+
+function revealPageContent(targetId) {
+  const selectedSection = document.getElementById(targetId);
+  if (!selectedSection || !selectedSection.classList.contains("reveal-on-start")) {
+    return;
+  }
+
+  document.querySelectorAll(".reveal-on-start").forEach((section) => {
+    section.hidden = section !== selectedSection
+      && !(targetId === "lessons" && section.id === "lessonHelp");
+  });
+  showContentLink.setAttribute("aria-expanded", "true");
+}
+
+document.querySelectorAll(".topbar-nav a, .footer-nav a, .hero-button[href='#lessons']").forEach((link) => {
+  link.addEventListener("click", () => revealPageContent(link.hash.slice(1)));
+});
 
 let activeCategory = "all";
 let sortOrder = "default";
@@ -134,6 +156,48 @@ document.querySelectorAll("[data-count]").forEach((counter) => {
     ? categories.reduce((total, category) => total + category.lessons.length, 0)
     : categories.find((category) => category.id === categoryId).lessons.length;
   counter.textContent = count;
+});
+
+categories.forEach((category) => {
+  const option = document.createElement("option");
+  option.value = category.id;
+  option.textContent = category.label;
+  examUnit.appendChild(option);
+});
+
+examUnit.addEventListener("change", () => {
+  examLesson.replaceChildren();
+  examSelection.textContent = "";
+
+  const category = categories.find((item) => item.id === examUnit.value);
+  if (!category) {
+    examLesson.disabled = true;
+    examLesson.add(new Option("اختر الوحدة أولاً", ""));
+    return;
+  }
+
+  examLesson.disabled = false;
+  examLesson.add(new Option("اختر الدرس", ""));
+  category.lessons.forEach((lesson) => {
+    examLesson.add(new Option(lesson.title, lesson.number));
+  });
+});
+
+examLesson.addEventListener("change", () => {
+  examSelection.textContent = "";
+});
+
+examPicker.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const category = categories.find((item) => item.id === examUnit.value);
+  const lesson = category && category.lessons.find((item) => item.number === examLesson.value);
+
+  if (!lesson) {
+    examSelection.textContent = "اختر الوحدة والدرس أولاً.";
+    return;
+  }
+
+  examSelection.textContent = `تم اختيار «${lesson.title}». سيتم إضافة أسئلة الامتحان لاحقاً.`;
 });
 
 function lessonFileUrl(lesson, filename) {
