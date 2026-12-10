@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الرابع: استخدام JavaScript مع نماذج HTML</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>الدرس الرابع: استخدام JavaScript مع نماذج HTML</h1>
+    <p><a href="../index.html">العودة إلى جميع الدروس</a></p>
+    <p>ص 261–276 | كل نموذج مستقل ويعمل محلياً دون خادم.</p>
+    <h2>1. قراءة حقل نصي (ص 264–265)</h2>
+    <form>
+        <label>النص: <input type="text" name="inputbox" value="Hello"></label>
+        <input type="button" value="انقر هنا" onclick="testResults(this.form)">
+    </form>
+    <h2>2. قراءة رقمين وإظهار الناتج في alert أو حقل (ص 265–267)</h2>
+    <form>
+        <label>الأول: <input name="no1" value="10"></label>
+        <label>الثاني: <input name="no2" value="20"></label>
+        <input type="button" value="جمع (alert)" onclick="sumAlert(this.form)">
+        <input type="button" value="جمع (output)" onclick="sumOutput(this.form)">
+        <label>الناتج: <input name="output" readonly></label>
+    </form>
+    <h2>3. التحقق من بيانات الطالب (ص 268–272)</h2>
+    <form onsubmit="return validateStudent(this)">
+        <p><label>اسم الطالب: <input name="stName"></label></p>
+        <p><label>تاريخ الميلاد: <input name="stBDate" placeholder="15/1/2010"></label></p>
+        <p><label>العمر: <input name="stAge"></label></p>
+        <p><label>البريد الإلكتروني: <input name="stEmail" placeholder="a@bc.com"></label></p>
+        <input type="submit" value="إرسال">
+        <input type="reset" value="مسح">
+    </form>
+    <h2>4. الأحداث (ص 272–274)</h2>
+    <button onclick="showDate()">عرض التاريخ</button>
+    <button onclick="Japan()">اليابان</button>
+    <button onclick="India()">الهند</button>
+    <button onclick="Germany()">ألمانيا</button>
+    <p>جرّب الأحداث وشاهد الرسالة أسفل النموذج وفي Console.</p>
+    <form onreset="eventMessage('onreset')" onsubmit="eventMessage('onsubmit'); return false;">
+        <p><button type="button" onclick="eventMessage('onclick button')" onfocus="eventMessage('onfocus button')" onblur="eventMessage('onblur button')">زر</button></p>
+        <p><label><input type="checkbox" onclick="eventMessage('onclick checkbox')" onfocus="eventMessage('onfocus checkbox')" onblur="eventMessage('onblur checkbox')"> مربع اختيار</label></p>
+        <p><label>ملف: <input type="file" onclick="eventMessage('onclick file')" onfocus="eventMessage('onfocus file')" onblur="eventMessage('onblur file')"></label></p>
+        <input type="hidden" name="hiddenValue" value="demo">
+        <p><label>كلمة مرور وهمية: <input type="password" onselect="eventMessage('onselect password')" onfocus="eventMessage('onfocus password')" onblur="eventMessage('onblur password')"></label></p>
+        <p><label><input type="radio" name="choice" onclick="eventMessage('onclick radio')" onfocus="eventMessage('onfocus radio')" onblur="eventMessage('onblur radio')"> خيار 1</label> <label><input type="radio" name="choice" onclick="eventMessage('onclick radio')"> خيار 2</label></p>
+        <p><select onchange="eventMessage('onchange select')" onfocus="eventMessage('onfocus select')" onblur="eventMessage('onblur select')"><option>الأول</option><option>الثاني</option></select></p>
+        <p><input type="text" placeholder="نص" onclick="eventMessage('onclick text')" onfocus="eventMessage('onfocus text')" onblur="eventMessage('onblur text')" onchange="eventMessage('onchange text')"></p>
+        <p><textarea placeholder="مساحة نص" onclick="eventMessage('onclick textarea')" onfocus="eventMessage('onfocus textarea')" onblur="eventMessage('onblur textarea')" onchange="eventMessage('onchange textarea')"></textarea></p>
+        <input type="reset" value="إعادة الضبط">
+        <input type="submit" value="إرسال تجريبي">
+    </form>
+    <p id="eventResult" dir="ltr">Event:</p>
+    <h2>5. نشاط حساب يوم الميلاد (ص 274–275)</h2>
+    <form>
+        <label>اليوم: <input name="dd" size="4" value="15"></label>
+        <label>الشهر: <input name="mm" size="4" value="1"></label>
+        <label>السنة: <input name="yy" size="6" value="1987"></label>
+        <input type="button" value="احسب اليوم" onclick="birthday(this.form)">
+        <input name="dayResult" readonly>
+    </form>
+    <h2>6. مشروع آلة حاسبة (ص 275–276)</h2>
+    <form>
+        <label>الأول: <input name="no1" value="10"></label>
+        <label>الثاني: <input name="no2" value="5"></label>
+        <p><label><input type="radio" name="op" value="+"> جمع</label>
+        <label><input type="radio" name="op" value="-"> طرح</label>
+        <label><input type="radio" name="op" value="*"> ضرب</label></p>
+        <input type="button" value="احسب" onclick="calculate(this.form)">
+        <input type="button" value="تبديل" onclick="btnSwap(this.form)">
+    </form>
+    <h2>7. تمرين شروط سلسلة رقمية (ص 276)</h2>
+    <p>تطبيق الشروط التعليمية المذكورة في الكتاب فقط؛ لا تستخدم أرقام بطاقات حقيقية، ولا يُعد تحققاً مصرفياً.</p>
+    <form>
+        <input name="digits" maxlength="16" value="1234567890123456">
+        <input type="button" value="تحقق" onclick="checkDigits(this.form)">
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

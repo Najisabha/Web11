@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>15 — المحتوى القابل للطي</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>15 — المحتوى القابل للطي</h1>
+        <p class="text-muted">ص 313–315</p>
+        <hr>
+<h2 class="h4 mt-4">Collapse: إظهار وإخفاء</h2>
+<button type="button" class="btn btn-primary" data-toggle="collapse" data-target="#hidden" aria-controls="hidden" aria-expanded="false">انقر هنا</button><div id="hidden" class="collapse"><p>هذا النص يظهر عند الضغط على الزر.</p></div><h2 class="h4 mt-4">Accordion — نشاط 13</h2>
+<div id="accordion"><div class="card"><div class="card-header"><button type="button" class="btn btn-link" data-toggle="collapse" data-target="#acc1" aria-controls="acc1" aria-expanded="false">HTML</button></div><div id="acc1" class="collapse" data-parent="#accordion"><div class="card-body">محتوى HTML</div></div></div><div class="card"><div class="card-header"><button type="button" class="btn btn-link" data-toggle="collapse" data-target="#acc2" aria-controls="acc2" aria-expanded="false">CSS</button></div><div id="acc2" class="collapse" data-parent="#accordion"><div class="card-body">محتوى CSS</div></div></div><div class="card"><div class="card-header"><button type="button" class="btn btn-link" data-toggle="collapse" data-target="#acc3" aria-controls="acc3" aria-expanded="false">JavaScript</button></div><div id="acc3" class="collapse" data-parent="#accordion"><div class="card-body">محتوى JavaScript</div></div></div></div><h2 class="h4 mt-4">نشاط 14: صورة ونموذج</h2>
+<div id="accordion2"><div class="card"><div class="card-header"><button type="button" class="btn btn-link" data-toggle="collapse" data-target="#pic" aria-controls="pic" aria-expanded="false">الصورة</button></div><div id="pic" class="collapse" data-parent="#accordion2"><div class="card-body"><img src="images/school.svg" class="img-fluid" alt="مدرسة"></div></div></div><div class="card"><div class="card-header"><button type="button" class="btn btn-link" data-toggle="collapse" data-target="#form" aria-controls="form" aria-expanded="false">النموذج</button></div><div id="form" class="collapse" data-parent="#accordion2"><div class="card-body"><form class="form-inline demo"><input class="form-control" placeholder="اسم المستخدم" required><button type="submit" class="btn btn-primary">إرسال</button></form></div></div></div></div>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>أضف بطاقة ثالثة داخل الأكورديون.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

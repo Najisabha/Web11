@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>09 — الأزرار</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>09 — الأزرار</h1>
+        <p class="text-muted">ص 304–306</p>
+        <hr>
+<h2 class="h4 mt-4">الأزرار العادية</h2>
+<button type="button" class="btn">Basic</button>
+<button type="button" class="btn btn-primary">primary</button>
+<button type="button" class="btn btn-secondary">secondary</button>
+<button type="button" class="btn btn-success">success</button>
+<button type="button" class="btn btn-info">info</button>
+<button type="button" class="btn btn-warning">warning</button>
+<button type="button" class="btn btn-danger">danger</button>
+<button type="button" class="btn btn-dark">dark</button>
+<button type="button" class="btn btn-light">light</button>
+<button type="button" class="btn btn-link">link</button>
+<h2 class="h4 mt-4">الأزرار المفرغة</h2>
+<button type="button" class="btn btn-outline-primary">primary</button>
+<button type="button" class="btn btn-outline-secondary">secondary</button>
+<button type="button" class="btn btn-outline-success">success</button>
+<button type="button" class="btn btn-outline-info">info</button>
+<button type="button" class="btn btn-outline-warning">warning</button>
+<button type="button" class="btn btn-outline-danger">danger</button>
+<button type="button" class="btn btn-outline-dark">dark</button>
+<button type="button" class="btn btn-outline-light">light</button>
+<h2 class="h4 mt-4">الأحجام</h2>
+<button class="btn btn-primary btn-lg">كبير</button><button class="btn btn-primary">متوسط</button><button class="btn btn-primary btn-sm">صغير</button><button class="btn btn-primary btn-block mt-2">كامل العرض</button><h2 class="h4 mt-4">مؤشر دوار</h2>
+<button class="btn btn-primary" disabled><span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> جاري التحميل</button>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>أنشئ أزرار إضافة وتعديل وحذف بألوان مختلفة.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>14 — ترقيم الصفحات</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>14 — ترقيم الصفحات</h1>
+        <p class="text-muted">ص 312</p>
+        <hr>
+<p>روابط حقيقية إلى ثلاثة أمثلة سابقة:</p><ul class="pagination" dir="ltr"><li class="page-item"><a class="page-link" href="10-images.html">Previous</a></li><li class="page-item"><a class="page-link" href="10-images.html">1</a></li><li class="page-item"><a class="page-link" href="11-cards.html">2</a></li><li class="page-item"><a class="page-link" href="12-badges.html">3</a></li><li class="page-item"><a class="page-link" href="15-collapse.html">Next</a></li></ul>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>أضف رابطاً رابعاً.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>01 — ربط المكتبة والتجاوب</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>01 — ربط المكتبة والتجاوب</h1>
+        <p class="text-muted">ص 279–284</p>
+        <hr>
+
+<!-- لاحظ link و script و viewport في رأس الصفحة ونهايتها -->
+<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+<a class="navbar-brand" href="#">مدرستي</a>
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="القائمة"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+<li class="nav-item"><a class="nav-link" href="#products">المنتجات</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li></ul></div>
+</nav><h2 id="home">مرحباً بكم</h2><p>صغّر عرض المتصفح حتى يختفي شريط الروابط، ثم اضغط زر القائمة.</p><p id="products">المنتجات: كتب وأقلام.</p><p id="contact">تواصل: school@example.com</p>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>افتح الكود وشاهد ملفات CSS وJS، ثم جرّب عرض الهاتف.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

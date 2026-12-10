@@ -1,5 +1,39 @@
 const categories = [
   {
+    id: "HTML",
+    label: "HTML",
+    lessons: [
+      {
+        number: "01",
+        title: "إنشاء صفحة إنترنت بسيطة",
+        description: "تعرف على بنية صفحة HTML والعناصر الدلالية والعناوين واتجاه المحتوى.",
+        folder: "الدرس الأول",
+        topics: ["بنية HTML", "العناوين والعناصر", "الأقسام والتذييل"]
+      },
+      {
+        number: "02",
+        title: "العناصر النصية وتنظيم المحتوى",
+        description: "تدرب على الفقرات والقوائم والروابط وعناصر تنسيق النصوص والحاويات.",
+        folder: "الدرس الثاني",
+        topics: ["الفقرات والقوائم", "الروابط", "تنسيق النصوص"]
+      },
+      {
+        number: "03",
+        title: "الوسائط المتعددة والجداول",
+        description: "اعرض الصور والفيديو والصوت وأنشئ الجداول ودمج خلاياها.",
+        folder: "الدرس الثالث",
+        topics: ["الصور والوسائط", "الفيديو والصوت", "الجداول"]
+      },
+      {
+        number: "04",
+        title: "استخدام النماذج",
+        description: "أنشئ نماذج إدخال وأنواع حقول وأزرار وقوائم للتسجيل والتواصل.",
+        folder: "الدرس الرابع",
+        topics: ["حقول الإدخال", "الأزرار والقوائم", "النماذج متعددة الصفحات"]
+      }
+    ]
+  },
+  {
     id: "CSS",
     label: "CSS",
     lessons: [
@@ -34,40 +68,54 @@ const categories = [
     ]
   },
   {
-    id: "HTML",
-    label: "HTML",
+    id: "JS",
+    label: "JavaScript",
     lessons: [
       {
         number: "01",
-        title: "إنشاء صفحة إنترنت بسيطة",
-        description: "تعرف على بنية صفحة HTML والعناصر الدلالية والعناوين واتجاه المحتوى.",
+        title: "أساسيات JavaScript",
+        description: "تعرف على طرق تضمين JavaScript واستخدام الإدخال والإخراج والدوال الحسابية البسيطة.",
         folder: "الدرس الأول",
-        topics: ["بنية HTML", "العناوين والعناصر", "الأقسام والتذييل"]
+        topics: ["تضمين JavaScript", "alert وprompt", "المتغيرات والحسابات"]
       },
       {
         number: "02",
-        title: "العناصر النصية وتنظيم المحتوى",
-        description: "تدرب على الفقرات والقوائم والروابط وعناصر تنسيق النصوص والحاويات.",
+        title: "الجمل الشرطية",
+        description: "تدرب على if وelse وswitch لاتخاذ القرار وفحص الحالات المختلفة.",
         folder: "الدرس الثاني",
-        topics: ["الفقرات والقوائم", "الروابط", "تنسيق النصوص"]
+        topics: ["if وelse", "سلسلة الشروط", "switch وcase"]
       },
       {
         number: "03",
-        title: "الوسائط المتعددة والجداول",
-        description: "اعرض الصور والفيديو والصوت وأنشئ الجداول ودمج خلاياها.",
+        title: "الحلقات والمصفوفات والدوال",
+        description: "استخدم الحلقات والمصفوفات والدوال لتنفيذ التكرار وإجراء العمليات.",
         folder: "الدرس الثالث",
-        topics: ["الصور والوسائط", "الفيديو والصوت", "الجداول"]
+        topics: ["الحلقات", "المصفوفات", "الدوال والاستدعاء الذاتي"]
       },
       {
         number: "04",
-        title: "استخدام النماذج",
-        description: "أنشئ نماذج إدخال وأنواع حقول وأزرار وقوائم للتسجيل والتواصل.",
+        title: "التعامل مع نماذج HTML",
+        description: "اقرأ حقول النماذج وتحقق من المدخلات وتعامل مع الأحداث والحاسبة.",
         folder: "الدرس الرابع",
-        topics: ["حقول الإدخال", "الأزرار والقوائم", "النماذج متعددة الصفحات"]
+        topics: ["حقول النماذج", "التحقق والأحداث", "مشاريع تفاعلية"]
       }
     ]
   },
-  { id: "JS", label: "JavaScript", lessons: [] }
+  {
+    id: "Bootstrap",
+    label: "Bootstrap",
+    lessons: [
+      {
+        number: "01",
+        title: "Bootstrap 4.3.1 — أمثلة عملية",
+        description: "تصفّح دروس الشبكات والنصوص والأزرار والنماذج والبطاقات ومكوّنات Bootstrap.",
+        folder: "Bootstrap 4.3.1",
+        file: "resources/bootstrap 4.3.1/index.html",
+        zip: "download/Bootstrap/Bootstrap 4.3.1.zip",
+        topics: ["نظام الشبكة", "المكوّنات", "البطاقات والنماذج"]
+      }
+    ]
+  }
 ];
 
 const lessonGrid = document.getElementById("lessonGrid");
@@ -89,11 +137,11 @@ document.querySelectorAll("[data-count]").forEach((counter) => {
 });
 
 function lessonFileUrl(lesson, filename) {
-  return encodeURI(`resources/${lesson.category}/${lesson.folder}/${filename}`);
+  return encodeURI(lesson.file || `resources/${lesson.category}/${lesson.folder}/${filename}`);
 }
 
 function lessonZipUrl(category, lesson) {
-  return encodeURI(`download/${category.id}/${lesson.folder}.zip`);
+  return encodeURI(lesson.zip || `download/${category.id}/${lesson.folder}.zip`);
 }
 
 function createLessonCard(category, lesson) {
@@ -134,7 +182,7 @@ function createLessonCard(category, lesson) {
   const downloadLink = document.createElement("a");
   downloadLink.className = "download-zip btn btn-primary";
   downloadLink.href = lessonZipUrl(category, lesson);
-  downloadLink.download = `${lesson.folder}.zip`;
+  downloadLink.download = lesson.downloadName || `${lesson.folder}.zip`;
   downloadLink.setAttribute("aria-label", `تنزيل ${lesson.title} كملف ZIP`);
   downloadLink.innerHTML = '<span class="zip-icon" aria-hidden="true">ZIP</span><span>تنزيل الدرس</span><span aria-hidden="true">↓</span>';
 

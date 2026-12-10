@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>16 — القوائم وأشرطة التنقل</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>16 — القوائم وأشرطة التنقل</h1>
+        <p class="text-muted">ص 315–320</p>
+        <hr>
+<h2 class="h4 mt-4">قائمة أفقية</h2>
+<div id="navdemo"></div><ul class="nav "><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 1</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 2</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 3</a></li><li class="nav-item"><a class="nav-link disabled" href="#navdemo" tabindex="-1" aria-disabled="true">رابط 4</a></li></ul><h2 class="h4 mt-4">قائمة في الوسط</h2>
+<ul class="nav justify-content-center"><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 1</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 2</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 3</a></li><li class="nav-item"><a class="nav-link disabled" href="#navdemo" tabindex="-1" aria-disabled="true">رابط 4</a></li></ul><h2 class="h4 mt-4">قائمة جهة النهاية (مثال LTR)</h2>
+<div dir="ltr"><ul class="nav justify-content-end"><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 1</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 2</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 3</a></li><li class="nav-item"><a class="nav-link disabled" href="#navdemo" tabindex="-1" aria-disabled="true">رابط 4</a></li></ul></div><h2 class="h4 mt-4">قائمة عمودية</h2>
+<ul class="nav flex-column"><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 1</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 2</a></li><li class="nav-item"><a class="nav-link" href="#navdemo">رابط 3</a></li><li class="nav-item"><a class="nav-link disabled" href="#navdemo" tabindex="-1" aria-disabled="true">رابط 4</a></li></ul><h2 class="h4 mt-4">Tabs — علامات التبويب</h2>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item"><a class="nav-link active" data-toggle="tab" href="#htmltab" role="tab">HTML</a></li><li class="nav-item"><a class="nav-link" data-toggle="tab" href="#csstab" role="tab">CSS</a></li><li class="nav-item"><a class="nav-link" data-toggle="tab" href="#jstab" role="tab">JS</a></li></ul><div class="tab-content"><div id="htmltab" class="tab-pane fade show active" role="tabpanel">بنية الصفحة</div><div id="csstab" class="tab-pane fade" role="tabpanel">تنسيق الصفحة</div><div id="jstab" class="tab-pane fade" role="tabpanel">تفاعل الصفحة</div></div><h2 class="h4 mt-4">Navbar أساسي</h2>
+<nav class="navbar navbar-expand-sm navbar-light bg-warning">
+
+
+<ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#navdemo">الرئيسية</a></li>
+<li class="nav-item"><a class="nav-link" href="#navdemo">عن الموقع</a></li></ul>
+</nav><h2 class="h4 mt-4">Navbar مع علامة تجارية</h2>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<a class="navbar-brand" href="#">مدرستي</a>
+
+<ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#navdemo">الرئيسية</a></li>
+<li class="nav-item"><a class="nav-link" href="#navdemo">عن الموقع</a></li></ul>
+</nav><h2 class="h4 mt-4">Navbar قابل للطي</h2>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+<a class="navbar-brand" href="#">مدرستي</a>
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="القائمة"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navmenu"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#navdemo">الرئيسية</a></li>
+<li class="nav-item"><a class="nav-link" href="#navdemo">عن الموقع</a></li></ul></div>
+</nav><p>الفئات navbar-expand-sm / md / lg / xl تحدد متى يتوسع الشريط.</p>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>جرّب تغيير navbar-expand-md إلى navbar-expand-lg وتصغير النافذة.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

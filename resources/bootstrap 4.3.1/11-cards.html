@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>11 — البطاقات Cards</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>11 — البطاقات Cards</h1>
+        <p class="text-muted">ص 308–309</p>
+        <hr>
+<h2 class="h4 mt-4">بطاقة كاملة</h2>
+<div class="card border-dark" style="max-width: 300px;"><div class="card-header">الطالب</div><img src="images/student.svg" class="card-img-top" alt="صورة رمزية"><div class="card-body"><h3 class="card-title">أحمد</h3><p class="card-text">طالب في الصف الأول الثانوي.</p><a href="#details" class="btn btn-primary">المزيد</a></div><div class="card-footer" id="details">علم الصناعة</div></div><h2 class="h4 mt-4">الصورة في الأسفل</h2>
+<div class="card border-success" style="max-width: 300px;"><div class="card-body"><h3 class="card-title">المدرسة</h3><p class="card-text">بيئة تعليمية.</p></div><img src="images/school.svg" class="card-img-bottom" alt="مدرسة"></div><h2 class="h4 mt-4">ألوان الحدود</h2>
+<div class="row"><div class="col-sm-6 col-md-4 mb-2"><div class="card border-primary"><div class="card-body">border-primary</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-secondary"><div class="card-body">border-secondary</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-success"><div class="card-body">border-success</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-danger"><div class="card-body">border-danger</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-warning"><div class="card-body">border-warning</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-light"><div class="card-body">border-light</div></div></div><div class="col-sm-6 col-md-4 mb-2"><div class="card border-dark"><div class="card-body">border-dark</div></div></div></div>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>صمّم بطاقة منتج فيها صورة وسعر وزر.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

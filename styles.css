@@ -203,7 +203,9 @@ main {
 
 .badge-html { width: 54px; height: 50px; right: 3px; top: 20px; color: #e26b44; background: #fff4ee; transform: rotate(9deg); }
 .badge-css { width: 48px; height: 46px; left: 3px; bottom: 17px; color: #315ee8; background: #eef2ff; transform: rotate(-9deg); }
-.art-sparkle { position: absolute; right: 33px; bottom: 38px; color: #ffc857; font-size: 27px; }
+.badge-js { width: 76px; height: 44px; left: 0; top: 20px; color: #7255b7; background: #f3edff; transform: rotate(-8deg); font-size: 11px; }
+.badge-bootstrap { width: 86px; height: 44px; right: 0; bottom: 14px; color: #7952b3; background: #f3edff; transform: rotate(7deg); font-size: 11px; }
+.art-sparkle { position: absolute; right: 105px; bottom: 13px; color: #ffc857; font-size: 27px; }
 
 .library { padding-top: 60px; scroll-margin-top: 24px; }
 

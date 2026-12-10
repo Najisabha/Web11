@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>04 — النصوص والعناوين</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>04 — النصوص والعناوين</h1>
+        <p class="text-muted">ص 287–289</p>
+        <hr>
+
+<!-- h1 إلى h6 -->
+<h1>عنوان 1</h1>
+<h2>عنوان 2</h2>
+<h3>عنوان 3</h3>
+<h4>عنوان 4</h4>
+<h5>عنوان 5</h5>
+<h6>عنوان 6</h6>
+<h2 class="h4 mt-4">Display headings</h2>
+<p class="display-1">Display 1</p>
+<p class="display-2">Display 2</p>
+<p class="display-3">Display 3</p>
+<p class="display-4">Display 4</p>
+<h2 class="h4 mt-4">small / mark / abbr</h2>
+<h1>عنوان <small>نص ثانوي</small></h1>
+<h2>عنوان <small>نص ثانوي</small></h2>
+<h3>عنوان <small>نص ثانوي</small></h3>
+<h4>عنوان <small>نص ثانوي</small></h4>
+<h5>عنوان <small>نص ثانوي</small></h5>
+<h6>عنوان <small>نص ثانوي</small></h6>
+<p>أتعلم <mark>Bootstrap</mark>.</p><p><abbr title="HyperText Markup Language">HTML</abbr> لغة ترميز.</p>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>اكتب عنواناً مع نص ثانوي، وظلّل كلمة واحدة.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

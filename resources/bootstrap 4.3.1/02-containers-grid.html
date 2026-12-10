@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>02 — الحاويات ونظام الشبكة</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>02 — الحاويات ونظام الشبكة</h1>
+        <p class="text-muted">ص 284–286</p>
+        <hr>
+
+<!-- container عرض متجاوب محدود؛ container-fluid عرض كامل للحاوية الأب -->
+<div class="container bg-info text-white p-2">container</div>
+<div class="container-fluid bg-success text-white p-2">container-fluid</div><h2 class="h4 mt-4">شبكة 12 عموداً</h2>
+<div class="row"><div class="col-1 border text-center">1</div><div class="col-1 border text-center">2</div><div class="col-1 border text-center">3</div><div class="col-1 border text-center">4</div><div class="col-1 border text-center">5</div><div class="col-1 border text-center">6</div><div class="col-1 border text-center">7</div><div class="col-1 border text-center">8</div><div class="col-1 border text-center">9</div><div class="col-1 border text-center">10</div><div class="col-1 border text-center">11</div><div class="col-1 border text-center">12</div></div><h2 class="h4 mt-4">ثلاثة أعمدة غير متساوية: 3 + 4 + 5</h2>
+<div class="row"><div class="col-md-3 bg-primary text-white">3</div><div class="col-md-4 bg-warning">4</div><div class="col-md-5 bg-success text-white">5</div></div><h2 class="h4 mt-4">نشاط 2: أربعة أعمدة</h2>
+<div class="row" dir="ltr"><div class="col-md-2 border bg-light">2</div><div class="col-md-3 border bg-light">3</div><div class="col-md-2 border bg-light">2</div><div class="col-md-5 border bg-light">5</div></div><h2 class="h4 mt-4">جميع نقاط التوقف</h2>
+<p>col: كل الأحجام، sm: 576px، md: 768px، lg: 992px، xl: 1200px.</p>
+<div class="row"><div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 bg-info text-white">A</div><div class="col-12 col-sm-6 col-md-8 col-lg-9 col-xl-10 bg-warning">B</div></div>
+<div class="row mt-3"><div class="col bg-light border">col</div><div class="col bg-light border">col</div></div>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>غيّر قياسات الأعمدة وصغّر الشاشة. مجموع الأعمدة في الصف 12 عند استخدام المقاسات العددية.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

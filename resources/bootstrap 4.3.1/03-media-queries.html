@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>03 — Media Queries</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body { background-color: lightblue; }
+        @media (min-width: 600px) {
+            body { background-color: lightgreen; }
+        }
+    </style>
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>03 — Media Queries</h1>
+        <p class="text-muted">ص 287</p>
+        <hr>
+<p>لون الخلفية أزرق فاتح تحت 600px، وأخضر فاتح عند 600px فأكثر.</p>
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>غيّر 600 إلى 800 وجرّب.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>

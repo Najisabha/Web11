@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>06 — رسائل التحذير Alerts</title>
+    <!-- Bootstrap 4.3.1: ملف محلي -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+</head>
+<body class="text-right">
+    <div class="container py-4">
+        <p><a href="index.html">العودة إلى فهرس الأمثلة</a></p>
+        <h1>06 — رسائل التحذير Alerts</h1>
+        <p class="text-muted">ص 291</p>
+        <hr>
+<div class="alert alert-success" role="alert">alert-success — نجاح</div>
+<div class="alert alert-info" role="alert">alert-info — معلومات</div>
+<div class="alert alert-warning" role="alert">alert-warning — تحذير</div>
+<div class="alert alert-danger" role="alert">alert-danger — خطر</div>
+
+
+<hr>
+<h2>تدريب للطالب</h2>
+<p>اكتب رسالة نجاح ورسالة خطأ.</p>
+    </div>
+    <!-- يجب تحميل jQuery قبل Bootstrap. -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- منع الإرسال الحقيقي في النماذج التعليمية فقط -->
+    <script>
+        $('form.demo').on('submit', function (event) {
+            event.preventDefault();
+            alert('تمت تجربة النموذج. لا يتم إرسال البيانات إلى خادم.');
+        });
+    </script>
+</body>
+</html>
