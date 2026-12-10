@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدرس الثالث - الوسائط المتعددة والجداول</title>
+</head>
+<body>
+    <h1>الدرس الثالث: الوسائط المتعددة والجداول</h1>
+    <!-- ص 77-80: img / src / alt / width / height -->
+    <h2>1. الصور</h2>
+    <h3>صورة JPG بالحجم الأصلي</h3>
+    <img src="multimedia/school.jpg" alt="رسم توضيحي لمدرسة">
+    <h3>تحديد العرض والارتفاع</h3>
+    <img src="multimedia/school.jpg" alt="رسم المدرسة" width="180" height="120">
+    <h3>صورة PNG</h3>
+    <img src="multimedia/logo.png" alt="شعار تعليمي" width="100" height="100">
+    <h3>صورة GIF متحركة</h3>
+    <img src="multimedia/animation.gif" alt="كرة متحركة" width="160" height="100">
+    <h3>صورة SVG</h3>
+    <img src="multimedia/icon.svg" alt="أيقونة كتاب" width="100" height="100">
+    <h3>alt عند عدم وجود الصورة (مقصود للتجربة)</h3>
+    <img src="multimedia/missing.jpg" alt="الصورة غير موجودة" width="180" height="100">
+    <h3>صورة تعمل كرابط</h3>
+    <a href="https://www.google.com/">
+        <img src="multimedia/logo.png" alt="انتقل إلى Google" width="80" height="80">
+    </a>
+
+    <!-- ص 80-82: video وجميع خصائصه -->
+    <h2>2. الفيديو</h2>
+    <h3>src / width / height / controls / poster</h3>
+    <video src="multimedia/video.mp4" width="320" height="200" controls poster="multimedia/school.jpg">
+        المتصفح لا يدعم الفيديو.
+    </video>
+    <h3>source: أكثر من صيغة للملف نفسه</h3>
+    <video width="320" height="200" controls>
+        <source src="multimedia/video.mp4" type="video/mp4">
+        <source src="multimedia/video.webm" type="video/webm">
+        <source src="multimedia/video.ogv" type="video/ogg">
+        المتصفح لا يدعم الفيديو.
+    </video>
+    <h3>autoplay / loop / muted</h3>
+    <!-- التشغيل التلقائي بالصوت قد يمنعه المتصفح؛ نستخدم muted -->
+    <video src="multimedia/video.mp4" width="240" height="150" controls autoplay loop muted></video>
+    <h3>iframe: تضمين صفحة وفيديو من YouTube</h3>
+    <iframe src="embedded.html" width="320" height="160" title="مثال تضمين محلي"></iframe>
+    <!-- نموذج تضمين YouTube: يحتاج الإنترنت، وقد يمنع الموقع التضمين.
+         استبدل VIDEO_ID بمعرف فيديو مسموح بتضمينه من مشاركة ثم تضمين.
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" width="560" height="315" title="YouTube video" allowfullscreen></iframe>
+    -->
+
+    <!-- ص 83: audio / source -->
+    <h2>3. الصوت</h2>
+    <h3>src / controls</h3>
+    <audio src="multimedia/audio.mp3" controls>المتصفح لا يدعم الصوت.</audio>
+    <h3>source / loop / muted</h3>
+    <audio controls loop>
+        <source src="multimedia/audio.mp3" type="audio/mpeg">
+        <source src="multimedia/audio.wav" type="audio/wav">
+        <source src="multimedia/audio.ogg" type="audio/ogg">
+        المتصفح لا يدعم الصوت.
+    </audio>
+    <audio src="multimedia/audio.wav" controls muted></audio>
+
+    <!-- ص 84-85: table / tr / td / th / border -->
+    <h2>4. الجداول</h2>
+    <h3>جدول من تسع خلايا</h3>
+    <table border="1">
+        <tr><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>4</td><td>5</td><td>6</td></tr>
+        <tr><td>7</td><td>8</td><td>9</td></tr>
+    </table>
+    <h3>th: عناوين الجدول</h3>
+    <table border="1">
+        <tr><th>الدولة</th><th>العاصمة</th><th>العملة</th></tr>
+        <tr><td>الأردن</td><td>عمان</td><td>الدينار</td></tr>
+        <tr><td>مصر</td><td>القاهرة</td><td>الجنيه</td></tr>
+        <tr><td>تركيا</td><td>أنقرة</td><td>الليرة</td></tr>
+    </table>
+    <!-- ص 86: colspan / rowspan -->
+    <h3>دمج أفقي colspan</h3>
+    <table border="1">
+        <tr><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>4</td><td colspan="2">5 و 6</td></tr>
+        <tr><td>7</td><td>8</td><td>9</td></tr>
+    </table>
+    <h3>دمج عمودي rowspan</h3>
+    <table border="1">
+        <tr><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>4</td><td rowspan="2">5 و 8</td><td>6</td></tr>
+        <tr><td>7</td><td>9</td></tr>
+    </table>
+    <!-- ص 87: caption / thead / tbody / tfoot -->
+    <h3>جدول مقسم</h3>
+    <table border="1">
+        <caption>قائمة المشتريات</caption>
+        <thead><tr><th>الصنف</th><th>السعر</th></tr></thead>
+        <tbody>
+            <tr><td>قلم</td><td>2</td></tr>
+            <tr><td>دفتر</td><td>5</td></tr>
+        </tbody>
+        <tfoot><tr><th>المجموع</th><td>7</td></tr></tfoot>
+    </table>
+    <h3>خلايا غير متساوية وخلايا فارغة</h3>
+    <table border="1">
+        <tr><td colspan="2">الاسم</td><td>العلامة</td></tr>
+        <tr><td>أحمد</td><td>علي</td><td rowspan="2">90</td></tr>
+        <tr><td></td><td>محمد</td></tr>
+    </table>
+
+    <!-- ص 88-89: التعليقات لا تظهر في المتصفح -->
+    <h2>5. التعليقات</h2>
+    <!-- تعليق من سطر واحد -->
+    <!-- تعليق
+         من عدة أسطر -->
+    <!-- <p>هذه الفقرة معطلة بالتعليق ولا تظهر.</p> -->
+    <p>افتح الكود لمشاهدة التعليقات الثلاثة.</p>
+</body>
+</html>

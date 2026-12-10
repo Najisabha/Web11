@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدرس الثاني - العناصر النصية</title>
+</head>
+<body>
+    <h1>الدرس الثاني: العناصر النصية وتنظيم المحتوى</h1>
+    <!-- ص 57-58: الفقرة والاقتباسات -->
+    <h2>1. الفقرات والاقتباسات</h2>
+    <p>هذه فقرة باستخدام العنصر p.</p>
+    <blockquote cite="https://example.com/">
+        <p>هذا نص تعليمي طويل للتدرب على الاقتباس الطويل. لاحظ المسافة التي يتركها المتصفح حول الاقتباس.</p>
+    </blockquote>
+    <p>مثال قصير: <q cite="https://example.com/">العلم نور</q>.</p>
+    <!-- الرابط example.com توضيحي وليس مصدر اقتباس حقيقي -->
+
+    <!-- ص 58: ol / ul / li -->
+    <h2>2. القوائم</h2>
+    <nav>
+        <h3>قائمة مرتبة ol</h3>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ol>
+        <h3>قائمة غير مرتبة ul</h3>
+        <ul>
+            <li>حاسوب</li>
+            <li>لوحة مفاتيح</li>
+            <li>فأرة</li>
+        </ul>
+    </nav>
+
+    <!-- ص 59: dl / dt / dd -->
+    <h2>3. قائمة المصطلحات</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>لغة وصف صفحات الإنترنت.</dd>
+        <dt>CSS</dt>
+        <dd>لغة تنسيق صفحات الإنترنت.</dd>
+    </dl>
+
+    <!-- ص 60: marquee عنصر قديم، نستخدمه هنا لأنه في الكتاب -->
+    <h2>4. النص المتحرك marquee</h2>
+    <marquee behavior="scroll" direction="left">scroll - حركة مستمرة إلى اليسار</marquee>
+    <marquee behavior="slide" direction="right">slide - حركة مرة واحدة إلى اليمين</marquee>
+    <marquee behavior="alternate" direction="left">alternate - حركة ذهاباً وإياباً</marquee>
+    <marquee direction="up" height="60">up - إلى الأعلى</marquee>
+    <marquee direction="down" height="60">down - إلى الأسفل</marquee>
+
+    <!-- ص 60-62: div / span / hr / br / class / id -->
+    <h2>5. الحاويات والفواصل</h2>
+    <div class="content" id="poem">
+        <h3>نص تدريبي</h3>
+        <p>السطر الأول<br>السطر الثاني<br>السطر الثالث</p>
+    </div>
+    <hr>
+    <p>اسم الكاتب: <span class="author">طالب من المدرسة</span></p>
+
+    <!-- ص 61-69: الروابط وأشكالها -->
+    <h2>6. الروابط a</h2>
+    <p><a href="https://www.google.com/">رابط إلى موقع خارجي</a></p>
+    <p><a href="about.html">رابط إلى صفحة أخرى</a></p>
+    <p><a href="notes.txt">رابط إلى ملف</a></p>
+    <p><a href="#equations">رابط إلى قسم في الصفحة نفسها</a></p>
+    <p><a href="mailto:student@example.com">رابط إلى بريد إلكتروني تجريبي</a></p>
+
+    <!-- ص 61-64: عناصر تنسيق النص -->
+    <h2>7. عناصر تنسيق النصوص</h2>
+    <p>abbr: <abbr title="Hyper Text Markup Language">HTML</abbr> - ضع المؤشر على الاختصار.</p>
+    <p>data: <data value="101">كتاب HTML</data></p>
+    <p>code: <code dir="ltr">&lt;h1&gt;Hello&lt;/h1&gt;</code></p>
+    <p>cite: <cite>كتاب لغة وصف صفحات الإنترنت</cite></p>
+    <p>bdi: الطالب <bdi>Ahmad 123</bdi> حصل على 90.</p>
+    <p>bdo: <bdo dir="rtl">HTML</bdo> | <bdo dir="ltr">مرحبا</bdo></p>
+    <p>b: <b>خط عريض</b></p>
+    <p>strong: <strong>نص مهم</strong></p>
+    <p>i: <i>خط مائل</i></p>
+    <p>small: <small>نص أصغر حجماً</small></p>
+    <!-- الجدول ص 61 يكتب spam، والوسم الصحيح هو samp -->
+    <p>samp: <samp>File saved successfully.</samp></p>
+    <p>dfn: <dfn>HTML</dfn> لغة وصف صفحات الإنترنت.</p>
+    <p>kbd: اضغط <kbd dir="ltr">Ctrl + S</kbd> للحفظ.</p>
+    <p>mark: <mark>معلومة مهمة</mark></p>
+    <p>s: <s>السعر 100 شيكل</s> السعر الجديد 80 شيكل.</p>
+    <p>u: <u>نص تحته خط</u></p>
+
+    <!-- ص 71: sub / sup / var / wbr -->
+    <h2 id="equations">8. المعادلات والروابط الطويلة</h2>
+    <p>sub: <span dir="ltr">H<sub>2</sub>O</span></p>
+    <p>sup: <span dir="ltr">X<sup>2</sup></span></p>
+    <p>var: <span dir="ltr"><var>x</var><sup>3</sup> + <var>y</var><sup>2</sup> = 0</span></p>
+    <p>معادلة كيميائية: <span dir="ltr">H<sup>+</sup> + OH<sup>-</sup> → H<sub>2</sub>O</span></p>
+    <p dir="ltr">wbr: https://example<wbr>.com/<wbr>learning/<wbr>html/<wbr>very-long-path/<wbr>lesson/<wbr>example</p>
+
+    <!-- ص 64-69: تطبيق متكامل على الروابط الداخلية -->
+    <h2>9. تطبيق: صفحة نادي المدرسة</h2>
+    <nav>
+        <ul>
+            <li><a href="#club">عن النادي</a></li>
+            <li><a href="#mission">رسالة النادي</a></li>
+            <li><a href="#activities">أنشطة النادي</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article id="club"><h3><mark>عن النادي</mark></h3><p>نادي لتعلم التكنولوجيا.</p></article>
+        <article id="mission"><h3>رسالة النادي</h3><p>التعاون وتبادل المعرفة.</p></article>
+        <article id="activities">
+            <h3>أنشطة النادي</h3>
+            <div><b><i>البرمجة</i></b><p>نتعلم HTML.</p></div>
+            <div><b><i>الرسم</i></b><p>نتعلم التصميم.</p></div>
+        </article>
+    </main>
+    <footer><p>جميع الحقوق محفوظة &copy;</p></footer>
+</body>
+</html>

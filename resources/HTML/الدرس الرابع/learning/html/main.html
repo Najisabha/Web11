@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الصفحة الرئيسية</title>
+</head>
+<body>
+    <header>
+        <img src="../multimedia/logo.png" width="100" height="100" alt="شعار الموقع">
+        <h1>موقع تعليمي للأطفال</h1>
+        <nav><ul><li><a href="#main">الرئيسية</a></li><li><a href="#media">فيديوهات تعليمية</a></li><li><a href="#contact">اتصل بنا</a></li><li><a href="../index.html">تسجيل الخروج التجريبي</a></li></ul></nav>
+    </header>
+    <main>
+        <article id="main">
+            <h2>الرئيسية</h2>
+            <form><fieldset><legend>ابحث عن درس</legend>
+                <select name="subject"><option>الرياضيات</option><option>الحاسوب</option></select>
+                <select name="level"><option>الأول</option><option>الثاني</option></select>
+                <input type="search" name="search" placeholder="اسم الدرس">
+                <button type="button">بحث تجريبي</button>
+            </fieldset></form>
+            <img src="../multimedia/school.jpg" alt="رسم المدرسة" width="360" height="240">
+        </article>
+        <article id="media">
+            <h2>فيديوهات تعليمية</h2>
+            <table border="1">
+                <tr><td><video controls width="240" src="../multimedia/video.mp4"></video></td><td><iframe src="lesson.html" title="درس مصغر" width="240" height="150"></iframe></td></tr>
+            </table>
+        </article>
+        <article id="contact">
+            <h2>اتصل بنا</h2>
+            <form action="main.html#contact" method="get"><fieldset><legend>راسلنا (تجريبي)</legend>
+                <p><label>الاسم: <input type="text" name="name"></label></p>
+                <p><label>البريد: <input type="email" name="email"></label></p>
+                <p><label>الرسالة: <textarea name="message" rows="5" cols="30"></textarea></label></p>
+                <button type="reset">مسح</button><button type="submit">إرسال تجريبي</button>
+            </fieldset></form>
+        </article>
+    </main>
+    <footer>جميع الحقوق محفوظة &copy;</footer>
+</body>
+</html>

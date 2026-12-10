@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدرس الأول - إنشاء صفحة إنترنت بسيطة</title>
+    <!-- ص 51: style و link للبيانات الوصفية؛ سيُشرح CSS في وحدته -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1 { color: navy; }
+    </style>
+</head>
+<body>
+    <!-- ص 40-43: بنية العنصر والشكل العام للصفحة -->
+    <!-- DOCTYPE يحدد HTML5، و head للمعلومات، و body للمحتوى الظاهر -->
+    السلام عليكم ورحمة الله
+
+    <!-- ص 48-49: header / nav / h1-h6 -->
+    <header>
+        <h1>نادي المدرسة</h1>
+        <nav>
+            الرئيسية | الأنشطة | التواصل
+        </nav>
+    </header>
+
+    <!-- أحجام العناوين الستة -->
+    <h1>العنوان الأول h1</h1>
+    <h2>العنوان الثاني h2</h2>
+    <h3>العنوان الثالث h3</h3>
+    <h4>العنوان الرابع h4</h4>
+    <h5>العنوان الخامس h5</h5>
+    <h6>العنوان السادس h6</h6>
+
+    <!-- ص 49: اتجاه الكتابة. جرّب تغيير dir و lang في وسم html أيضاً -->
+    <section dir="rtl" lang="ar">هذا نص من اليمين إلى اليسار.</section>
+    <section dir="ltr" lang="en">This is left to right.</section>
+    <section dir="auto">هذا النص يحدد اتجاهه تلقائياً.</section>
+    <section dir="auto">Hello from HTML.</section>
+
+    <!-- ص 50-53: تقسيم الصفحة إلى مقالات وأقسام -->
+    <main>
+        <article>
+            <section>
+                <h2>مدينة القدس</h2>
+                القدس مدينة تاريخية فلسطينية.
+            </section>
+            <section>
+                <h3>معالم القدس</h3>
+                من معالمها المسجد الأقصى.
+            </section>
+        </article>
+        <article>
+            <section>
+                <h2>مدينة طولكرم</h2>
+                مدينتنا الجميلة.
+            </section>
+        </article>
+    </main>
+    <footer>
+        <h6>جميع الحقوق محفوظة - نادي المدرسة</h6>
+    </footer>
+
+    <!-- ص 51: بيانات وصفية، راجع head في أعلى الملف -->
+    <!-- يوجد مثال مستقل لعنصر base حتى لا يغير روابط الدروس -->
+    <a href="base.html">مثال إضافي: base</a>
+</body>
+</html>

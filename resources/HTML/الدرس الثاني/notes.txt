@@ -1,0 +1,2 @@
+HTML - Text elements
+This file is an example of a local file link.

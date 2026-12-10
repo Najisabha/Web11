@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدرس الرابع - النماذج</title>
+</head>
+<body>
+    <h1>الدرس الرابع: استخدام النماذج في تصميم صفحات الإنترنت</h1>
+    <p>أمثلة تعليمية محلية؛ لا ترسل بيانات حقيقية أو كلمات سر حقيقية.</p>
+    <!-- ص 92-93: form / action / method / label / input -->
+    <h2>1. النموذج وطريقة GET</h2>
+    <form action="result.html" method="get">
+        <label for="first">الاسم الأول:</label>
+        <input type="text" id="first" name="first"><br>
+        <label for="last">الاسم الأخير:</label>
+        <input type="text" id="last" name="last"><br>
+        <button type="submit">إرسال تجريبي</button>
+    </form>
+    <p>لاحظ ظهور البيانات في عنوان الصفحة عند الإرسال.</p>
+    <!-- نموذج POST يحتاج خادماً يستقبل البيانات، لذلك المثال التالي غير مفعل:
+    <form action="save.php" method="post">
+        <input type="text" name="name">
+        <button type="submit">إرسال</button>
+    </form>
+    POST لا يشفر البيانات؛ HTTPS ضروري للنقل الآمن.
+    -->
+
+    <!-- ص 94-98: جميع أنواع الإدخال -->
+    <h2>2. أنواع الإدخال</h2>
+    <form>
+        <p><label>text - الاسم: <input type="text" name="student"></label></p>
+        <p><label>password - كلمة السر: <input type="password"></label></p>
+        <p>radio - نظام التشغيل (خيار واحد):</p>
+        <label><input type="radio" name="os" value="Android" checked> Android</label>
+        <label><input type="radio" name="os" value="iOS"> iOS</label>
+        <p>checkbox - الهوايات (عدة خيارات):</p>
+        <label><input type="checkbox" name="hobby" value="reading" checked> القراءة</label>
+        <label><input type="checkbox" name="hobby" value="sport"> الرياضة</label>
+        <label><input type="checkbox" name="hobby" value="coding"> البرمجة</label>
+        <p><label>textarea - الرسالة:<br><textarea name="message" cols="40" rows="4"></textarea></label></p>
+        <p><label>url - رابط الموقع: <input type="url" name="website"></label></p>
+        <p><label>email - البريد: <input type="email" name="email"></label></p>
+        <p><label>number - العلامة: <input type="number" name="grade" min="0" max="100" value="50"></label></p>
+        <p><label>date - التاريخ: <input type="date" name="date"></label></p>
+        <p><label>datetime-local - التاريخ والوقت: <input type="datetime-local" name="datetime"></label></p>
+        <p><label>time - الوقت: <input type="time" name="time"></label></p>
+        <p><label>week - الأسبوع: <input type="week" name="week"></label></p>
+        <p><label>month - الشهر: <input type="month" name="month"></label></p>
+        <p><label>color - اللون: <input type="color" name="color"></label></p>
+        <p><label>range - المدى: <input type="range" name="range" min="0" max="20" step="1" value="10"></label></p>
+        <p><label>search - البحث: <input type="search" name="search"></label></p>
+        <p><label>tel - الهاتف: <input type="tel" name="phone"></label></p>
+        <button type="reset">إعادة القيم الافتراضية</button>
+    </form>
+
+    <!-- ص 99: output / for / oninput / valueAsNumber -->
+    <h2>3. العمليات الحسابية output</h2>
+    <!-- oninput يستخدم JavaScript بسيطة كما في مثال الكتاب -->
+    <form oninput="total.value = firstNumber.valueAsNumber + secondNumber.valueAsNumber">
+        <input type="number" id="firstNumber" value="5" aria-label="الرقم الأول">
+        +
+        <input type="number" id="secondNumber" value="3" aria-label="الرقم الثاني">
+        =
+        <output name="total" for="firstNumber secondNumber">8</output>
+    </form>
+
+    <!-- ص 99-100: progress / meter -->
+    <h2>4. شريط التقدم والمقياس</h2>
+    <p>progress: <progress id="courseProgress" value="70" max="100">70%</progress></p>
+    <p>meter 100%: <meter min="0" max="100" value="100"></meter></p>
+    <p>meter 90%: <meter min="0" max="100" value="90"></meter></p>
+    <p>meter 80%: <meter min="0" max="100" value="80"></meter></p>
+    <p>meter 10%: <meter min="0" max="100" low="25" high="75" optimum="90" value="10"></meter></p>
+    <p>meter 50%: <meter min="0" max="100" low="25" high="75" optimum="90" value="50"></meter></p>
+
+    <!-- ص 101: select / option / optgroup -->
+    <h2>5. القوائم المنسدلة</h2>
+    <label>اختر الدورة:
+        <select name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="php">PHP</option>
+        </select>
+    </label>
+    <label>اختر الدولة:
+        <select name="country">
+            <optgroup label="آسيا">
+                <option value="ps">فلسطين</option>
+                <option value="jo">الأردن</option>
+            </optgroup>
+            <optgroup label="أفريقيا">
+                <option value="eg">مصر</option>
+                <option value="ma">المغرب</option>
+            </optgroup>
+        </select>
+    </label>
+
+    <!-- ص 103-104: placeholder / list / datalist / file / multiple -->
+    <h2>6. خصائص الإدخال</h2>
+    <p><label>placeholder: <input type="tel" placeholder="0590000000"></label></p>
+    <p><label for="system">list / datalist - نظام التشغيل:</label>
+    <input type="text" id="system" list="systems"></p>
+    <datalist id="systems">
+        <option value="Windows 10">
+        <option value="Linux">
+        <option value="Mac OS X">
+    </datalist>
+    <p><label>file - ملف واحد: <input type="file" name="file"></label></p>
+    <p><label>multiple - عدة ملفات: <input type="file" name="files" multiple></label></p>
+
+    <!-- ص 104-105: submit / reset / button / image -->
+    <h2>7. الأزرار</h2>
+    <form action="result.html" method="get">
+        <label>الاسم: <input type="text" name="name"></label><br>
+        <input type="submit" value="إرسال">
+        <input type="reset" value="مسح">
+        <input type="button" value="زر عادي">
+        <br>
+        <button type="submit">إرسال</button>
+        <button type="reset">مسح</button>
+        <button type="button">زر عادي (بدون وظيفة برمجية)</button>
+        <br>
+        <button type="button"><img src="logo.png" width="24" height="24" alt=""> صورة مع نص</button>
+        <input type="image" src="send.png" width="70" height="36" alt="إرسال بصورة">
+    </form>
+
+    <!-- ص 105: نشاط إرسال بريد؛ فتح برنامج البريد يتطلب إعداداً محلياً -->
+    <h2>8. نموذج رسالة</h2>
+    <form action="mailto:student@example.com" method="post" enctype="text/plain">
+        <p><label>الاسم: <input type="text" name="name"></label></p>
+        <p><label>البريد: <input type="email" name="email"></label></p>
+        <p><label>نص الرسالة:<br><textarea name="message" rows="4" cols="30"></textarea></label></p>
+        <button type="reset">مسح</button>
+        <button type="submit">فتح برنامج البريد (تجريبي)</button>
+    </form>
+
+    <!-- ص 102، 104، 106: تطبيق متكامل + fieldset / legend -->
+    <h2>9. نموذج تسجيل دورة تدريبية</h2>
+    <form action="result.html" method="get">
+        <fieldset>
+            <legend>المعلومات الشخصية</legend>
+            <p><label>الاسم الأول: <input type="text" name="first" placeholder="الاسم الأول"></label></p>
+            <p><label>الاسم الأخير: <input type="text" name="last"></label></p>
+            <p><label>رقم الهاتف: <input type="tel" name="phone"></label></p>
+            <p><label>البريد: <input type="email" name="email"></label></p>
+            <p><label>الدولة: <input type="text" name="country"></label></p>
+        </fieldset>
+        <fieldset>
+            <legend>معلومات الدورة</legend>
+            <p><label>التخصص: <input type="text" name="major"></label></p>
+            <p><label>الدورة المطلوبة: <select name="course"><option>HTML</option><option>CSS</option></select></label></p>
+            <p><label>تاريخ التسجيل: <input type="date" name="date"></label></p>
+            <p><label>صورة الشهادة (اختيار محلي فقط): <input type="file" accept="image/*"></label></p>
+            <p><label>ملاحظات: <textarea name="notes" rows="3" cols="25"></textarea></label></p>
+        </fieldset>
+        <button type="submit">إرسال تجريبي</button>
+        <button type="reset">مسح</button>
+    </form>
+
+    <!-- ص 106-114: مشروع متعدد الصفحات -->
+    <h2>10. المشروع النهائي</h2>
+    <a href="learning/index.html">فتح المشروع التعليمي المتكامل</a>
+</body>
+</html>
