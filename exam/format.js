@@ -5,6 +5,7 @@
   const cssBlockPattern = /^\s*(?:[.#]?[A-Za-z_-][\w-]*(?:\s+[.#]?[A-Za-z_-][\w-]*)*)\s*\{[^{}]*\}\s*$/;
   const cssDeclarationPattern = /^\s*(?:[A-Za-z-]+\s*:\s*[^;\n]+;?\s*)+$/;
   const jsPattern = /\b(?:const|let|var)\s+[$\w]+\s*=\s*[^،؛؟\n;]+;?|\b(?:document\.(?:write|getElementById)|alert|prompt|console\.log)\s*\([^()\n]*\)|\b(?:if|for|while|switch)\s*\([^()\n]*\)|\bcase\s+["'][^"'\n]+["']\s*:\s*[^،؛؟\n]+|\b[\w$]+(?:\.[\w$]+)*(?:\.valueAsNumber|\.value|\.textContent)\b|(?:===|!==|=>)/;
+  const fileNamePattern = /\bbootstrap(?:\.[\w-]+)*\.(?:css|js)\b|\b[\w-]+(?:\.[\w-]+)*\.(?:html?|css|mjs|cjs|js|jpe?g|png|gif|svg|webp|avif|bmp|tiff?|ico|mp3|wav|ogg|aac|flac|m4a|opus|mp4|webm|mov|avi|mkv|mpeg|mpg|3gp)\b/gi;
   const codeKeywords = new Set([
     "const", "let", "var", "if", "else", "for", "while", "switch", "case", "break",
     "function", "return", "alert", "prompt", "true", "false", "null", "undefined",
@@ -41,6 +42,36 @@
     if (text) {
       parent.appendChild(document.createTextNode(text));
     }
+  }
+
+  function appendFileNames(parent, source) {
+    let cursor = 0;
+    let match;
+    fileNamePattern.lastIndex = 0;
+
+    while ((match = fileNamePattern.exec(source)) !== null) {
+      appendText(parent, source.slice(cursor, match.index));
+      const fileName = match[0];
+      const lowerCaseName = fileName.toLowerCase();
+      const extension = lowerCaseName.slice(lowerCaseName.lastIndexOf(".") + 1);
+      const fileType = lowerCaseName.startsWith("bootstrap.")
+        ? "bootstrap"
+        : /^(?:html?)$/.test(extension)
+          ? "html"
+          : extension === "css"
+            ? "css"
+            : /^(?:mjs|cjs|js)$/.test(extension)
+              ? "javascript"
+              : "media";
+      const badge = document.createElement("span");
+      badge.className = `exam-file-badge exam-file-${fileType}`;
+      badge.dir = "ltr";
+      badge.textContent = fileName;
+      parent.appendChild(badge);
+      cursor = fileNamePattern.lastIndex;
+    }
+
+    appendText(parent, source.slice(cursor));
   }
 
   function addToken(parent, token, className) {
@@ -224,12 +255,12 @@
     let cursor = 0;
     matches.forEach((match) => {
       if (match.start < cursor) return;
-      appendText(parent, source.slice(cursor, match.start));
+      appendFileNames(parent, source.slice(cursor, match.start));
       const language = detectLanguage(match.code);
       appendCode(parent, match.code, language, match.block === true);
       cursor = match.end;
     });
-    appendText(parent, source.slice(cursor));
+    appendFileNames(parent, source.slice(cursor));
   }
 
   function render(target, value) {
