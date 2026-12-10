@@ -28,8 +28,9 @@ function appendReviewItem(question, index) {
   const card = document.createElement("article");
   card.className = `review-card ${isUnanswered ? "is-unanswered" : isCorrect ? "is-correct" : "is-wrong"}`;
 
-  const title = document.createElement("h3");
-  title.textContent = `${index + 1}. ${question.question}`;
+  const title = document.createElement("div");
+  title.className = "review-question";
+  window.ExamCodeFormatter.render(title, `${index + 1}. ${question.question}`);
   const metadata = document.createElement("div");
   metadata.className = "review-meta";
   const status = document.createElement("span");
@@ -56,13 +57,22 @@ function appendReviewItem(question, index) {
       : optionIndex === question.selectedIndex
         ? "إجابتك: "
         : "";
-    option.textContent = `${label}${optionText}`;
+    if (label) {
+      const prefix = document.createElement("strong");
+      prefix.className = "review-option-label";
+      prefix.textContent = label;
+      option.appendChild(prefix);
+    }
+    const formattedOption = document.createElement("div");
+    formattedOption.className = "review-option-text";
+    window.ExamCodeFormatter.render(formattedOption, optionText);
+    option.appendChild(formattedOption);
     options.appendChild(option);
   });
 
-  const explanation = document.createElement("p");
+  const explanation = document.createElement("div");
   explanation.className = "review-explanation";
-  explanation.textContent = question.explanation;
+  window.ExamCodeFormatter.render(explanation, question.explanation);
   card.append(title, metadata, options, explanation);
   return card;
 }

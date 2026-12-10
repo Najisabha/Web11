@@ -551,7 +551,7 @@ function setupQuizPage() {
     document.getElementById("progressPercent").textContent = `${progress}%`;
     document.getElementById("progressBar").style.width = `${progress}%`;
     document.getElementById("progressTrack").setAttribute("aria-valuenow", progress);
-    document.getElementById("questionText").textContent = question.question;
+    window.ExamCodeFormatter.render(document.getElementById("questionText"), question.question);
     answerOptions.replaceChildren();
 
     question.options.forEach((optionText, optionIndex) => {
@@ -562,8 +562,9 @@ function setupQuizPage() {
       radio.name = "answer";
       radio.value = optionIndex;
       radio.checked = question.selectedIndex === optionIndex;
-      const text = document.createElement("span");
-      text.textContent = optionText;
+      const text = document.createElement("div");
+      text.className = "answer-option-text";
+      window.ExamCodeFormatter.render(text, optionText);
       radio.addEventListener("change", () => {
         question.selectedIndex = optionIndex;
         saveState();
