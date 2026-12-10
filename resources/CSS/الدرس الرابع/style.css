@@ -1,0 +1,188 @@
+/* =================================
+   General Style - تنسيقات مساعدة
+================================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 25px;
+    line-height: 1.6;
+}
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+h2 { color: darkblue; }
+h3 { margin-top: 22px; }
+code { direction: ltr; display: inline-block; }
+ul, ol { padding-inline-start: 35px; }
+
+/* 1. Lists - خصائص تنسيق القوائم */
+/* تحديد نوع رمز القائمة */
+.list-type { list-style-type: square; }
+/* استخدام صورة بدلاً من رمز القائمة */
+.list-image { list-style-image: url("image.png"); }
+/* تحديد موقع الرمز */
+.list-position { list-style-position: inside; }
+/* اختصار خصائص القائمة */
+.list-short { list-style: inside url("image.png"); }
+
+/* 2. Unordered Lists - القوائم غير المرتبة */
+.ul-circle { list-style-type: circle; }
+.ul-square { list-style-type: square; }
+.ul-disc { list-style-type: disc; }
+.ul-none { list-style-type: none; }
+
+/* 3. Ordered Lists - القوائم المرتبة */
+.ol-decimal { list-style-type: decimal; }
+.ol-upper-roman { list-style-type: upper-roman; }
+.ol-lower-roman { list-style-type: lower-roman; }
+.ol-upper-alpha { list-style-type: upper-alpha; }
+.ol-lower-alpha { list-style-type: lower-alpha; }
+.ol-upper-latin { list-style-type: upper-latin; }
+.ol-lower-latin { list-style-type: lower-latin; }
+
+/* 4. List Style Position - موقع الرمز */
+.position-list { width: 210px; }
+.position-list li { background-color: lightblue; border: 1px solid blue; margin-bottom: 5px; }
+.position-inside { list-style-position: inside; }
+.position-outside { list-style-position: outside; }
+
+/* 5. Navigation Bar - شريط التنقل */
+/* تنسيق مساعد للروابط */
+nav a {
+    color: black;
+    background-color: lightblue;
+    padding: 8px;
+    text-decoration: none;
+}
+/* عرض الروابط عمودياً */
+.nav-block { width: 200px; }
+.nav-block a { display: block; }
+/* عرض عناصر القائمة أفقياً */
+.nav-inline ul { padding: 0; }
+.nav-inline li { display: inline; }
+/* تغيير اللون عند مرور مؤشر الفأرة */
+.nav-hover a:hover { color: red; }
+/* تنسيق الرابط النشط */
+.nav-hover .active { background-color: green; color: white; }
+/* تعويم الروابط يساراً */
+.nav-float a { float: left; }
+.clear-float { clear: both; }
+
+/* 6. Tables - الجداول */
+/* تنسيقات مساعدة مشتركة */
+table { border-collapse: separate; margin-bottom: 15px; }
+th, td { padding: 8px; background-color: #e8f2ff; }
+/* تحديد إطار الجدول والخلايا */
+.table-border, .table-border th, .table-border td {
+    border: 1px solid black;
+}
+/* دمج الحدود */
+.table-collapse, .table-collapse th, .table-collapse td { border: 1px solid black; }
+.table-collapse { border-collapse: collapse; }
+/* المسافة بين الخلايا */
+.table-spacing, .table-spacing th, .table-spacing td { border: 1px solid black; }
+.table-spacing { border-spacing: 10px; }
+/* وضع عنوان الجدول أسفله */
+.table-caption, .table-caption th, .table-caption td { border: 1px solid black; }
+.table-caption { caption-side: bottom; }
+/* إخفاء حدود وخلفية الخلايا الفارغة */
+.table-empty, .table-empty th, .table-empty td { border: 1px solid black; }
+.table-empty { empty-cells: hide; }
+/* تخطيط ثابت للجدول: يجب تحديد العرض */
+.table-fixed, .table-fixed th, .table-fixed td { border: 1px solid black; }
+.table-fixed { width: 360px; table-layout: fixed; }
+.table-fixed td { overflow-wrap: break-word; }
+
+/* 7. Multiple Columns - الأعمدة المتعددة */
+.columns-box {
+    width: 480px;
+    max-width: 100%;
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+/* عدد الأعمدة */
+.col-count { column-count: 3; }
+/* ملء الأعمدة بالتتابع مع ارتفاع محدد */
+.col-fill { column-count: 3; height: 240px; column-fill: auto; }
+/* الفجوة بين الأعمدة */
+.col-gap { column-count: 3; column-gap: 30px; }
+/* اختصار تنسيق الفاصل */
+.col-rule { column-count: 3; column-rule: 2px solid blue; }
+/* لون الفاصل */
+.col-rule-color { column-count: 3; column-rule-style: solid; column-rule-color: blue; }
+/* شكل الفاصل */
+.col-rule-style { column-count: 3; column-rule-style: solid; }
+/* سمك الفاصل */
+.col-rule-width { column-count: 3; column-rule-style: solid; column-rule-width: 2px; }
+/* امتداد العنوان على جميع الأعمدة */
+.col-span-demo { column-count: 3; }
+.span-title { column-span: all; background-color: lightblue; margin: 0 0 8px; }
+/* عرض العمود المطلوب */
+.col-width { column-width: 100px; }
+/* اختصار عرض العمود وعدد الأعمدة */
+.col-short { columns: 100px 3; }
+
+/* 8. Browser Prefixes - بادئات المتصفح */
+.webkit-count {
+    -webkit-column-count: 3;
+    column-count: 3;
+}
+.webkit-gap {
+    -webkit-column-count: 3;
+    column-count: 3;
+    -webkit-column-gap: 30px;
+    column-gap: 30px;
+}
+.webkit-rule {
+    -webkit-column-count: 3;
+    column-count: 3;
+    -webkit-column-rule: 2px solid blue;
+    column-rule: 2px solid blue;
+}
+.webkit-span { -webkit-column-count: 3; column-count: 3; }
+.webkit-title {
+    -webkit-column-span: all;
+    column-span: all;
+    background-color: lightblue;
+    margin: 0 0 8px;
+}
+
+/* 9. Website Layout - أقسام الموقع */
+.website-demo { max-width: 600px; border: 1px solid black; }
+.website-demo header { background-color: lightblue; padding: 20px; text-align: center; }
+.website-demo nav { background-color: darkblue; color: white; padding: 10px; text-align: center; }
+.website-demo .menu { float: right; width: 30%; height: 110px; background-color: lightgray; text-align: center; }
+.website-demo .content { float: right; width: 70%; height: 110px; background-color: lightyellow; text-align: center; }
+.website-demo footer { clear: both; background-color: lightgreen; padding: 10px; text-align: center; }
+
+/* 10. Grid Layout - أنواع النمط الشبكي */
+/* تنسيق مساعد: اتجاه الشبكة من اليسار لليمين لتوضيح خطوطها */
+.grid-demo { direction: ltr; background-color: #eeeeee; width: 260px; padding: 8px; border: 1px solid black; margin: 8px 0; }
+.grid-demo > div { background-color: lightblue; border: 1px solid blue; text-align: center; line-height: 1; }
+.grid-columns { display: grid; grid-template-columns: 50px 50px; }
+.grid-rows { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 20px 50px; }
+.grid-gaps { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 20px 50px; grid-gap: 40px 50px; }
+.grid-lines { display: grid; grid-template-columns: 50px 50px; }
+.grid-lines > div:first-child { grid-column-start: 1; grid-column-end: 3; }
+
+/* 11. Grid Properties - خصائص النمط الشبكي */
+/* عرض الشبكة ككتلة مستقلة */
+.display-grid { display: grid; grid-template-columns: 50px 50px; }
+/* عرض الشبكة ضمن السطر */
+.display-inline-grid { display: inline-grid; width: auto; grid-template-columns: 50px 50px; }
+/* تحديد الأعمدة */
+.template-columns { display: grid; grid-template-columns: 50px 50px; }
+/* تحديد ارتفاع الصفوف */
+.template-rows { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 20px 50px; }
+/* الفجوة بين الصفوف ثم الأعمدة */
+.template-gap { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 20px 50px; grid-gap: 40px 50px; }
+/* بداية ونهاية العنصر في الأعمدة */
+.grid-column-example { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 30px 30px; }
+.column-item { grid-column-start: 1; grid-column-end: 3; }
+/* بداية ونهاية العنصر في الصفوف */
+.grid-row-example { display: grid; grid-template-columns: 50px 50px; grid-template-rows: 30px 30px 30px; }
+.row-item { grid-row-start: 1; grid-row-end: 4; }

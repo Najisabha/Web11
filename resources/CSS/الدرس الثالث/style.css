@@ -1,0 +1,304 @@
+/* تنسيق عام مساعد للأمثلة */
+body {
+    font-family: Arial;
+    background-color: #eeeeee;
+    margin: 0px;
+    padding-bottom: 70px;
+}
+h2 {
+    color: darkblue;
+    margin-top: 40px;
+}
+.box {
+    width: 240px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid black;
+    margin: 10px 0;
+    text-align: center;
+    direction: ltr;
+}
+
+/* 1. Background */
+.bg-color {
+    background-color: blue;
+    color: white;
+}
+.bg-image {
+    background-image: url("image.gif");
+}
+.bg-x {
+    background-repeat: no-repeat;
+    background-position-x: 20px;
+}
+.bg-short {
+    background: gray url("image.gif") repeat-y  right;
+}
+.bg-size {
+    background-size: 90px 50px;
+}
+.linear {
+    background: linear-gradient(to bottom, rgb(255, 0, 0), green);
+    color: white;
+}
+.radial {
+    background: radial-gradient(circle at 30% 60%, blue, gray);
+    color: white;
+}
+.blend {
+    background-color: orange;
+    background-blend-mode: multiply;
+}
+
+/* 2. Background Repeat */
+.repeat-x {
+    background-repeat: repeat-x;
+}
+.repeat-y {
+    background-repeat: repeat-y;
+}
+.repeat-all {
+    background-repeat: repeat;
+}
+.no-repeat {
+    background-repeat: no-repeat;
+}
+
+/* 3. Background Position */
+.pos-left {
+    background-position: left;
+}
+.pos-right {
+    background-position: right;
+}
+.pos-top {
+    background-position: top;
+}
+.pos-bottom {
+    background-position: bottom;
+}
+.pos-center {
+    background-position: center;
+}
+.pos-top-right {
+    background-position: top right;
+}
+.pos-number {
+    background-position: 15px 40px;
+}
+
+/* 4. Background Values */
+.transparent {
+    background: transparent;
+}
+.bg-fixed {
+    background: url("a.gif") fixed;
+}
+.multiple-bg {
+    background-image: url("a.gif"), url("b.gif");
+    background-repeat: no-repeat, no-repeat;
+    background-position: left, right;
+}
+
+/* 5. Background Origin */
+.origin {
+    border: 10px solid gray;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-position: top left;
+}
+.origin-content {
+    background-origin: content-box;
+}
+.origin-padding {
+    background-origin: padding-box;
+}
+.origin-border {
+    background-origin: border-box;
+}
+
+/* 6. Radial Gradient */
+.circle {
+    background: radial-gradient(circle, blue, gray);
+    color: white;
+}
+.ellipse {
+    background: radial-gradient(ellipse, blue, gray);
+    color: white;
+}
+.closest {
+    background: radial-gradient(closest-corner at 30% 30%, blue, gray);
+    color: white;
+}
+.farthest {
+    background: radial-gradient(farthest-corner at 30% 30%, blue, gray);
+    color: white;
+}
+
+/* 7. Other Properties */
+.width {
+    width: 1500px;
+}
+.min-width {
+    width: 1500px;
+    min-width: 1000px;
+}
+.max-width {
+    width: 900px;
+    max-width: 1500px;
+}
+.height {
+    height: 200px;
+}
+.min-height {
+    height: 30px;
+    min-height: 100px;
+}
+.max-height {
+    height: 600px;
+    max-height: 500px;
+}
+.opacity {
+    opacity: 0.1;
+}
+.resize {
+    resize: none;
+}
+.float-area {
+    border: 1px solid black;
+    padding: 10px;
+}
+.float-right {
+    float: right;
+}
+.clear {
+    clear: both;
+}
+.layers {
+    position: relative;
+    height: 150px;
+}
+.layer-one {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 120px;
+    height: 100px;
+    background-color: red;
+    z-index: 5;
+}
+.layer-two {
+    position: absolute;
+    top: 35px;
+    right: 45px;
+    width: 120px;
+    height: 100px;
+    background-color: yellow;
+    z-index: 1;
+}
+
+/* 8. Position */
+.position-area {
+    position: relative;
+    width: 240px;
+    height: 100px;
+    border: 1px solid rgb(255, 0, 0);
+    background-color: rgb(21, 255, 0);
+    margin: 10px 0;
+}
+.relative {
+    position: relative;
+    top: 10px;
+    left: 30px;
+    width: 80px;
+    background-color: orange;
+}
+.absolute {
+    position: absolute;
+    top: 20px;
+    right: 50px;
+    background-color: orange;
+}
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 10px;
+    z-index: 10;
+}
+
+/* 9. Directions */
+.offset-top {
+    position: absolute;
+    top: 20px;
+    background-color: orange;
+}
+.offset-bottom {
+    position: absolute;
+    bottom: 20px;
+    background-color: orange;
+}
+.offset-right {
+    position: absolute;
+    right: 20px;
+    background-color: orange;
+}
+.offset-left {
+    position: absolute;
+    left: 20px;
+    background-color: orange;
+}
+
+/* 10. Overflow */
+.overflow-box {
+    width: 180px;
+    height: 60px;
+    border: 1px solid black;
+    background-color: white;
+    direction: ltr;
+}
+.scroll {
+    overflow: scroll;
+}
+.hidden {
+    overflow: hidden;
+}
+
+/* 11. Cursor */
+.cursor-pointer {
+    cursor: pointer;
+}
+.cursor-auto {
+    cursor: auto;
+}
+.cursor-progress {
+    cursor: progress;
+}
+.cursor-default {
+    cursor: default;
+}
+.cursor-image {
+    cursor: url("image.cur"), auto;
+}
+.cursor-none {
+    cursor: none;
+}
+
+/* 12. Display and Visibility */
+.block {
+    display: block;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+}
+.inline {
+    display: inline;
+    background-color: orange;
+}
+.display-none {
+    display: none;
+}
+.visibility-hidden {
+    visibility: hidden;
+}

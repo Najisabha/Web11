@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الرابع - CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>الدرس الرابع: معالجة القوائم والجداول</h1>
+    <p>أمثلة عملية على جميع خصائص الدرس الرابع من ملخص CSS.</p>
+
+
+    <!-- 1. خصائص تنسيق القوائم -->
+    <section id="part-1">
+        <h2>1. خصائص تنسيق القوائم</h2>
+        <h3><code>list-style-type: square</code></h3>
+        <ul class="list-type">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style-image: url("image.png")</code></h3>
+        <ul class="list-image">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style-position: inside</code></h3>
+        <ul class="list-position">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style: inside url("image.png")</code></h3>
+        <ul class="list-short">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+    </section>
+
+    <!-- 2. القوائم غير المرتبة -->
+    <section id="part-2">
+        <h2>2. القوائم غير المرتبة</h2>
+        <h3><code>list-style-type: circle</code></h3>
+        <ul class="ul-circle">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style-type: square</code></h3>
+        <ul class="ul-square">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style-type: disc</code></h3>
+        <ul class="ul-disc">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+        <h3><code>list-style-type: none</code></h3>
+        <ul class="ul-none">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+        </ul>
+    </section>
+
+    <!-- 3. القوائم المرتبة -->
+    <section id="part-3">
+        <h2>3. القوائم المرتبة</h2>
+        <h3><code>list-style-type: decimal</code></h3>
+        <ol class="ol-decimal">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: upper-roman</code></h3>
+        <ol class="ol-upper-roman">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: lower-roman</code></h3>
+        <ol class="ol-lower-roman">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: upper-alpha</code></h3>
+        <ol class="ol-upper-alpha">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: lower-alpha</code></h3>
+        <ol class="ol-lower-alpha">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: upper-latin</code></h3>
+        <ol class="ol-upper-latin">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+        <h3><code>list-style-type: lower-latin</code></h3>
+        <ol class="ol-lower-latin">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ol>
+    </section>
+
+    <!-- 4. موقع رمز الترقيم -->
+    <section id="part-4">
+        <h2>4. موقع رمز الترقيم</h2>
+        <h3><code>list-style-position: inside</code></h3>
+        <ul class="position-list position-inside">
+            <li>هذا نص طويل يوضح مكان رمز الترقيم عندما يمتد النص إلى سطر آخر داخل العنصر.</li>
+            <li>هذا العنصر الثاني.</li>
+        </ul>
+        <h3><code>list-style-position: outside</code></h3>
+        <ul class="position-list position-outside">
+            <li>هذا نص طويل يوضح مكان رمز الترقيم عندما يمتد النص إلى سطر آخر داخل العنصر.</li>
+            <li>هذا العنصر الثاني.</li>
+        </ul>
+    </section>
+
+    <!-- 5. شريط التنقل -->
+    <section id="part-5">
+        <h2>5. شريط التنقل</h2>
+        <h3><code>display: block</code></h3>
+        <nav class="nav-block" aria-label="قائمة عمودية">
+            <a href="#part-1">القوائم</a>
+            <a href="#part-6">الجداول</a>
+            <a href="#part-10">الشبكة</a>
+        </nav>
+        <h3><code>display: inline</code></h3>
+        <nav class="nav-inline" aria-label="قائمة أفقية">
+            <ul>
+                <li><a href="#part-1">القوائم</a></li>
+                <li><a href="#part-6">الجداول</a></li>
+                <li><a href="#part-10">الشبكة</a></li>
+            </ul>
+        </nav>
+        <h3><code>a:hover / .active</code></h3>
+        <p>مرر مؤشر الفأرة فوق الروابط. الرابط الأخضر مثال على الصفحة النشطة.</p>
+        <nav class="nav-hover" aria-label="مثال الصفحة النشطة">
+            <a class="active" href="#part-5">الرئيسية</a>
+            <a href="#part-6">الجداول</a>
+            <a href="#part-7">الأعمدة</a>
+        </nav>
+        <h3><code>float: left</code></h3>
+        <nav class="nav-float" aria-label="قائمة باستخدام التعويم">
+            <a href="#part-1">Home</a>
+            <a href="#part-6">Tables</a>
+            <a href="#part-10">Grid</a>
+            <div class="clear-float"></div>
+        </nav>
+    </section>
+
+    <!-- 6. خصائص تنسيق الجداول -->
+    <section id="part-6">
+        <h2>6. خصائص تنسيق الجداول</h2>
+        <h3><code>border: 1px solid black</code></h3>
+        <table class="table-border">
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+        </table>
+        <h3><code>border-collapse: collapse</code></h3>
+        <table class="table-collapse">
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+        </table>
+        <h3><code>border-spacing: 10px</code></h3>
+        <table class="table-spacing">
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+        </table>
+        <h3><code>caption-side: bottom</code></h3>
+        <table class="table-caption">
+            <caption>جدول علامات الطلاب</caption>
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+        </table>
+        <h3><code>empty-cells: hide</code></h3>
+        <p>لاحظ اختفاء إطار وخلفية الخلية الفارغة.</p>
+        <table class="table-empty">
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>CSS</td>
+                <td></td>
+            </tr>
+        </table>
+        <h3><code>table-layout: fixed</code></h3>
+        <p>جدول بعرض محدد، وأعمدة موزعة بالتساوي افتراضياً.</p>
+        <table class="table-fixed">
+            <tr>
+                <th>الاسم</th>
+                <th>المادة</th>
+                <th>العلامة</th>
+            </tr>
+            <tr>
+                <td>أحمد</td>
+                <td>HTML</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>Web Development</td>
+                <td>90</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- 7. خصائص الأعمدة المتعددة -->
+    <section id="part-7">
+        <h2>7. خصائص الأعمدة المتعددة</h2>
+        <h3><code>column-count: 3</code></h3>
+        <div class="columns-box col-count">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-fill: auto</code></h3>
+        <p>يتم ملء العمود الأول قبل الانتقال إلى العمود التالي عند تحديد الارتفاع.</p>
+        <div class="columns-box col-fill">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-gap: 30px</code></h3>
+        <div class="columns-box col-gap">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-rule: 2px solid blue</code></h3>
+        <div class="columns-box col-rule">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-rule-color: blue</code></h3>
+        <div class="columns-box col-rule-color">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-rule-style: solid</code></h3>
+        <div class="columns-box col-rule-style">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-rule-width: 2px</code></h3>
+        <div class="columns-box col-rule-width">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-span: all</code></h3>
+        <div class="columns-box col-span-demo">
+            <h4 class="span-title">عنوان يمتد على جميع الأعمدة</h4>
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>column-width: 100px</code></h3>
+        <div class="columns-box col-width">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>columns: 100px 3</code></h3>
+        <div class="columns-box col-short">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+    </section>
+
+    <!-- 8. الأعمدة المتعددة باستخدام بادئة المتصفح -->
+    <section id="part-8">
+        <h2>8. الأعمدة المتعددة باستخدام بادئة المتصفح</h2>
+        <h3><code>-webkit-column-count: 3</code></h3>
+        <div class="columns-box webkit-count">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>-webkit-column-gap: 30px</code></h3>
+        <div class="columns-box webkit-gap">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>-webkit-column-rule: 2px solid blue</code></h3>
+        <div class="columns-box webkit-rule">
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+        <h3><code>-webkit-column-span: all</code></h3>
+        <div class="columns-box webkit-span">
+            <h4 class="webkit-title">عنوان يمتد على جميع الأعمدة</h4>
+            HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. HTML تستخدم لبناء هيكل صفحات الإنترنت. CSS تستخدم لتنسيق الصفحة وتغيير ألوانها وخطوطها. يستطيع الطالب تصميم موقع بسيط باستخدام هاتين اللغتين. 
+        </div>
+    </section>
+
+    <!-- 9. أقسام الموقع الإلكتروني -->
+    <section id="part-9">
+        <h2>9. أقسام الموقع الإلكتروني</h2>
+        <div class="website-demo">
+            <header>Header - رأس الموقع</header>
+            <nav>Navigation Bar - شريط التنقل</nav>
+            <div class="menu">Menu - القائمة الجانبية</div>
+            <div class="content">Content - المحتوى الرئيسي</div>
+            <footer>Footer - تذييل الموقع</footer>
+        </div>
+    </section>
+
+    <!-- 10. أنواع النمط الشبكي -->
+    <section id="part-10">
+        <h2>10. أنواع النمط الشبكي</h2>
+        <h3><code>Grid Columns</code></h3>
+        <div class="grid-demo grid-columns">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>Grid Rows</code></h3>
+        <div class="grid-demo grid-rows">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>Grid Gaps</code></h3>
+        <div class="grid-demo grid-gaps">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>Grid Lines</code></h3>
+        <p>العنصر الأول يبدأ من خط العمود الأول وينتهي عند خط العمود الثالث.</p>
+        <div class="grid-demo grid-lines">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+    </section>
+
+    <!-- 11. خصائص النمط الشبكي -->
+    <section id="part-11">
+        <h2>11. خصائص النمط الشبكي</h2>
+        <h3><code>display: grid</code></h3>
+        <div class="grid-demo display-grid">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>display: inline-grid</code></h3>
+        <span>قبل الشبكة</span>
+        <div class="grid-demo display-inline-grid">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <span>بعد الشبكة</span>
+        <h3><code>grid-template-columns: 50px 50px</code></h3>
+        <div class="grid-demo template-columns">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>grid-template-rows: 20px 50px</code></h3>
+        <div class="grid-demo template-rows">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>grid-gap: 40px 50px</code></h3>
+        <div class="grid-demo template-gap">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <h3><code>grid-column-start / grid-column-end</code></h3>
+        <p>يبدأ العنصر A من خط العمود 1 وينتهي عند خط العمود 3.</p>
+        <div class="grid-demo grid-column-example">
+            <div class="column-item">A</div>
+            <div>B</div>
+            <div>C</div>
+        </div>
+        <h3><code>grid-row-start / grid-row-end</code></h3>
+        <p>يبدأ العنصر A من خط الصف 1 وينتهي عند خط الصف 4، أي يمتد على ثلاثة صفوف.</p>
+        <div class="grid-demo grid-row-example">
+            <div class="row-item">A</div>
+            <div>B</div>
+            <div>C</div>
+            <div>D</div>
+        </div>
+    </section>
+</body>
+</html>

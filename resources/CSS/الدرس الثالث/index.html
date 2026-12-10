@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدرس الثالث - CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>الدرس الثالث: معالجة الصور والمستندات</h1>
+
+    <!-- 1. Background -->
+    <h2>1. خصائص خلفية العنصر</h2>
+    <div class="box bg-color">background-color</div>
+    <div class="box bg-image">background-image</div>
+    <div class="box bg-image bg-x">background-position-x</div>
+    <div class="box bg-short">background</div>
+    <div class="box bg-image bg-size">background-size</div>
+    <div class="box linear">linear-gradient</div>
+    <div class="box radial">radial-gradient</div>
+    <div class="box bg-image blend">background-blend-mode</div>
+
+    <!-- 2. Background Repeat -->
+    <h2>2. تكرار الخلفية</h2>
+    <p>repeat-x</p>
+    <div class="box bg-image repeat-x"></div>
+    <p>repeat-y</p>
+    <div class="box bg-image repeat-y"></div>
+    <p>repeat</p>
+    <div class="box bg-image repeat-all"></div>
+    <p>no-repeat</p>
+    <div class="box bg-image no-repeat"></div>
+
+    <!-- 3. Background Position -->
+    <h2>3. موقع الخلفية</h2>
+    <p>left</p>
+    <div class="box bg-image no-repeat pos-left"></div>
+    <p>right</p>
+    <div class="box bg-image no-repeat pos-right"></div>
+    <p>top</p>
+    <div class="box bg-image no-repeat pos-top"></div>
+    <p>bottom</p>
+    <div class="box bg-image no-repeat pos-bottom"></div>
+    <p>center</p>
+    <div class="box bg-image no-repeat pos-center"></div>
+    <p>top right</p>
+    <div class="box bg-image no-repeat pos-top-right"></div>
+    <p>15px 40px</p>
+    <div class="box bg-image no-repeat pos-number"></div>
+
+    <!-- 4. Background Values -->
+    <h2>4. القيم الإضافية للخلفية</h2>
+    <div class="box transparent">transparent</div>
+    <p>fixed - مرر الصفحة ولاحظ الخلفية</p>
+    <div class="box bg-fixed"></div>
+    <p>Multiple Backgrounds</p>
+    <div class="box multiple-bg"></div>
+
+    <!-- 5. Background Origin -->
+    <h2>5. نقطة موضع الخلفية</h2>
+    <p>content-box</p>
+    <div class="box bg-image origin origin-content"></div>
+    <p>padding-box</p>
+    <div class="box bg-image origin origin-padding"></div>
+    <p>border-box</p>
+    <div class="box bg-image origin origin-border"></div>
+
+    <!-- 6. Radial Gradient -->
+    <h2>6. التدرج اللوني الشعاعي</h2>
+    <div class="box circle">circle</div>
+    <div class="box ellipse">ellipse</div>
+    <div class="box closest">closest-corner</div>
+    <div class="box farthest">farthest-corner</div>
+
+    <!-- 7. Other Properties -->
+    <h2>7. خصائص متنوعة</h2>
+    <div class="box width">width: 200px</div>
+    <div class="box min-width">min-width</div>
+    <div class="box max-width">max-width</div>
+    <div class="box height">height: 200px</div>
+    <div class="box min-height">min-height</div>
+    <div class="box max-height">max-height</div> -->
+
+    <!-- <p>الصورة الأصلية والصورة الشفافة</p>
+    <img src="image.gif" width="100" alt="Original">
+    <img class="opacity" src="image.gif" width="100" alt="Opacity">
+
+    <p>resize - حاول تغيير حجم الحقلين</p>
+    <textarea>Normal textarea</textarea>
+    <textarea class="resize">resize: none</textarea>
+
+    <p>float و clear</p>
+    <div class="float-area">
+        <img class="float-right" src="image.gif" width="100" alt="Float">
+        <p>هذا النص يظهر بجانب الصورة.</p>
+        <p class="clear">هذا النص يظهر أسفل الصورة.</p>
+    </div>
+
+    <p>z-index</p>
+    <div class="layers">
+        <div class="layer-one">z-index: 5</div>
+        <div class="layer-two">z-index: 1</div>
+    </div>
+
+    <!-- 8. Position -->
+    <h2>8. تحديد موقع العنصر</h2>
+    <div class="position-area">
+        <div class="relative">relative</div>
+        <p>عنصر بعد relative</p>
+    </div>
+    <div class="position-area">
+        <div class="absolute">absolute</div>
+        <p>عنصر بعد absolute</p>
+    </div>
+    <div class="fixed"><a href="">position: fixed</a></div>
+
+    <!-- 9. Directions -->
+    <h2>9. اتجاهات إزاحة العنصر</h2>
+    <div class="position-area">
+        <div class="offset-top">top</div>
+    </div>
+    <div class="position-area">
+        <div class="offset-bottom">bottom</div>
+    </div>
+    <div class="position-area">
+        <div class="offset-right">right</div>
+    </div>
+    <div class="position-area">
+        <div class="offset-left">left</div>
+    </div>
+
+    <!-- 10. Overflow -->
+    <h2>10. المحتوى الزائد</h2>
+    <p>overflow: scroll</p>
+    <div class="overflow-box scroll">
+        HTML is used to build web pages. CSS is used to style web pages.
+        We can change colors, images, backgrounds and many other properties.
+    </div>
+    <p>overflow: hidden</p>
+    <div class="overflow-box hidden">
+        HTML is used to build web pages. CSS is used to style web pages.
+        We can change colors, images, backgrounds and many other properties.
+    </div>
+
+    <!-- 11. Cursor -->
+    <h2>11. مؤشر الفأرة</h2>
+    <p>مرر الفأرة فوق كل زر</p>
+    <button class="cursor-pointer">pointer</button>
+    <button class="cursor-auto">auto</button>
+    <button class="cursor-progress">progress</button>
+    <button class="cursor-default">default</button>
+    <button class="cursor-image">url()</button>
+    <button class="cursor-none">none</button>
+
+    <!-- 12. Display and Visibility -->
+    <h2>12. عرض العناصر وإخفاؤها</h2>
+    <p>display: block</p>
+    <span class="block">One</span>
+    <span class="block">Two</span>
+    <p>display: inline</p>
+    <div class="inline">One</div>
+    <div class="inline">Two</div>
+    <p>display: none (Two مختفي دون ترك فراغ)</p>
+    <div>One</div>
+    <div class="display-none">Two</div>
+    <div>Three</div>
+    <p>visibility: hidden (Two مختفي مع ترك فراغ)</p>
+    <div>One</div>
+    <div class="visibility-hidden">Two</div>
+    <div>Three</div>
+</body>
+</html>

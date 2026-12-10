@@ -1,0 +1,42 @@
+/* هذا تعليق للتوضيح ولا يظهر في الصفحة */
+
+p {
+    font-family: Tahoma;
+    font-size: 20px;
+}
+
+.activity {
+    color: green;
+    background-color: lightyellow;
+}
+
+#notice {
+    color: blueviolet;
+    border: 2px dotted blueviolet;
+}
+
+h2, p {
+    text-align: right;
+}
+
+/*------ وحدات القياس والألوان ------*/
+
+/* h1 {
+    font-size: 30px;
+    width: 80%;
+    margin: 2em;
+} */
+
+/* يمكن كتابة اللون بعدة طرق: */
+
+/* h1 {
+    color: red;
+}
+
+p {
+    color: rgb(255, 0, 0);
+}
+
+.activity {
+    color: #FF0000;
+} */
