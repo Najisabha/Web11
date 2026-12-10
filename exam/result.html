@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>نتيجة الامتحان | مختبر الويب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-exam-page="result">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="مختبر الويب - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>مختبر الويب</span>
+    </a>
+    <a class="topbar-link" href="index.html">قائمة الامتحانات</a>
+  </header>
+
+  <main class="exam-shell result-shell">
+    <section class="result-fallback panel" id="resultFallback" hidden>
+      <span class="empty-icon" aria-hidden="true">!</span>
+      <h1>لا توجد نتيجة لعرضها</h1>
+      <p>أكمل امتحاناً أولاً، وستظهر نتيجتك هنا.</p>
+      <a class="exam-button primary-button" href="index.html">ابدأ امتحاناً</a>
+    </section>
+
+    <div id="resultContent" hidden>
+      <section class="result-hero" aria-labelledby="resultTitle">
+        <p class="section-kicker">اكتملت المحاولة</p>
+        <h1 id="resultTitle">نتيجة الامتحان</h1>
+        <p id="resultSubtitle"></p>
+        <div class="result-score">
+          <strong id="scoreValue"></strong>
+          <span id="percentageValue"></span>
+        </div>
+        <p class="performance-rating" id="performanceRating"></p>
+      </section>
+
+      <section class="result-stats" aria-label="ملخص النتيجة">
+        <article class="stat-card correct-stat">
+          <span>إجابات صحيحة</span><strong id="correctCount"></strong>
+        </article>
+        <article class="stat-card wrong-stat">
+          <span>إجابات خاطئة</span><strong id="wrongCount"></strong>
+        </article>
+        <article class="stat-card unanswered-stat">
+          <span>غير مجاب عنها</span><strong id="unansweredCount"></strong>
+        </article>
+        <article class="stat-card time-stat">
+          <span>الوقت المستغرق</span><strong id="elapsedTime"></strong>
+        </article>
+      </section>
+
+      <section class="panel review-panel" aria-labelledby="reviewTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">تعلّم من إجاباتك</p>
+            <h2 id="reviewTitle">مراجعة الأسئلة</h2>
+          </div>
+          <span class="review-count" id="reviewCount"></span>
+        </div>
+        <div class="review-list" id="reviewList"></div>
+      </section>
+
+      <div class="result-actions">
+        <button class="exam-button primary-button" id="retryExam" type="button">إعادة الامتحان بأسئلة جديدة</button>
+        <a class="exam-button secondary-button" href="index.html">العودة إلى قائمة الامتحانات</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>مختبر الويب</span>
+        </a>
+        <p>مساحة تعليمية عملية تساعدك على بناء أساسك في تطوير الويب، درساً بعد درس.</p>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <h2>روابط سريعة</h2>
+        <div class="footer-nav-links">
+          <a href="../index.html#lessons">الدروس</a>
+          <a href="index.html">الامتحانات</a>
+          <a href="../index.html#projects">المشاريع</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <p>© مختبر الويب</p>
+        <p>تعلّم، جرّب، واصنع شيئاً جميلاً.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="result.js"></script>
+</body>
+</html>

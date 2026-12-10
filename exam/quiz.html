@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>الامتحان | مختبر الويب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-exam-page="quiz">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="مختبر الويب - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>مختبر الويب</span>
+    </a>
+    <a class="topbar-link" href="index.html">قائمة الامتحانات</a>
+  </header>
+
+  <main class="exam-shell quiz-shell">
+    <p class="form-message" id="quizError" role="alert" hidden></p>
+    <section class="quiz-fallback panel" id="quizFallback" hidden>
+      <span class="empty-icon" aria-hidden="true">!</span>
+      <h1>لا يوجد امتحان جارٍ</h1>
+      <p>ابدأ امتحاناً جديداً من صفحة الإعدادات.</p>
+      <a class="exam-button primary-button" href="index.html">العودة إلى الامتحانات</a>
+    </section>
+
+    <div id="quizContent" hidden>
+      <section class="quiz-heading">
+        <div>
+          <a class="back-link" href="index.html"><span aria-hidden="true">→</span> قائمة الامتحانات</a>
+          <p class="section-kicker" id="quizSubject"></p>
+          <h1 id="quizTitle"></h1>
+        </div>
+        <div class="timer-card" id="timerCard" aria-live="polite">
+          <span class="timer-icon" aria-hidden="true">◷</span>
+          <span id="timerValue">00:00</span>
+        </div>
+      </section>
+
+      <section class="panel question-panel" aria-labelledby="questionText">
+        <div class="quiz-progress-heading">
+          <span id="questionCounter"></span>
+          <span id="progressPercent"></span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="تقدم الامتحان" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+          <span id="progressBar"></span>
+        </div>
+        <p class="question-label">السؤال</p>
+        <h2 class="question-text" id="questionText"></h2>
+        <div class="answer-options" id="answerOptions"></div>
+        <div class="question-navigation">
+          <button class="exam-button secondary-button" id="previousQuestion" type="button">السابق</button>
+          <button class="exam-button secondary-button" id="nextQuestion" type="button">التالي</button>
+        </div>
+      </section>
+
+      <section class="panel question-map-panel" aria-labelledby="questionMapTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">تنقّل سريع</p>
+            <h2 id="questionMapTitle">أسئلة الامتحان</h2>
+          </div>
+          <div class="map-legend" aria-label="دليل الحالات">
+            <span><i class="legend-dot answered"></i> مجاب</span>
+            <span><i class="legend-dot"></i> غير مجاب</span>
+          </div>
+        </div>
+        <div class="question-map" id="questionMap"></div>
+      </section>
+
+      <div class="quiz-actions">
+        <p id="unansweredCount" aria-live="polite"></p>
+        <button class="exam-button danger-button" id="finishExam" type="button">إنهاء الامتحان</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="dialog-backdrop" id="finishDialog" hidden>
+    <section class="confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="finishDialogTitle" aria-describedby="finishDialogText">
+      <span class="dialog-icon" aria-hidden="true">?</span>
+      <h2 id="finishDialogTitle">إنهاء الامتحان؟</h2>
+      <p id="finishDialogText"></p>
+      <div class="dialog-actions">
+        <button class="exam-button secondary-button" id="cancelFinish" type="button">متابعة الامتحان</button>
+        <button class="exam-button danger-button" id="confirmFinish" type="button">إنهاء وتسليم</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>مختبر الويب</span>
+        </a>
+        <p>مساحة تعليمية عملية تساعدك على بناء أساسك في تطوير الويب، درساً بعد درس.</p>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <h2>روابط سريعة</h2>
+        <div class="footer-nav-links">
+          <a href="../index.html#lessons">الدروس</a>
+          <a href="index.html">الامتحانات</a>
+          <a href="../index.html#projects">المشاريع</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <p>© مختبر الويب</p>
+        <p>تعلّم، جرّب، واصنع شيئاً جميلاً.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="exam.js"></script>
+</body>
+</html>

@@ -1,0 +1,1230 @@
+{
+  "subjectId": "javascript",
+  "subject": "JavaScript",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "الدرس الأول: أساسيات لغة جافا سكربت",
+      "questions": [
+        {
+          "id": "javascript-1-01",
+          "lesson": 1,
+          "question": "أي وسم يُستخدم لربط ملف JavaScript خارجي اسمه script.js بصفحة HTML؟",
+          "options": ["<script src=\"script.js\"></script>", "<style src=\"script.js\"></style>", "<link href=\"script.js\">", "<javascript>script.js</javascript>"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يُربط الملف الخارجي باستخدام وسم script والخاصية src."
+        },
+        {
+          "id": "javascript-1-02",
+          "lesson": 1,
+          "question": "في المثال، أين يوضع كود JavaScript للتضمين الداخلي في head؟",
+          "options": ["داخل وسم script ضمن head", "داخل وسم style ضمن body", "داخل تعليق HTML", "داخل وسم title"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "مثال التضمين الداخلي يضع وسم script داخل قسم head."
+        },
+        {
+          "id": "javascript-1-03",
+          "lesson": 1,
+          "question": "أين تظهر الرسالة التي يطبعها console.log؟",
+          "options": ["في Console", "داخل عنوان الصفحة تلقائياً", "في حقل النموذج", "في نافذة prompt"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يوضح الدرس أن رسالة console.log تظهر في Console."
+        },
+        {
+          "id": "javascript-1-04",
+          "lesson": 1,
+          "question": "ما الناتج الذي يطبعه console.log(10 + 20)؟",
+          "options": ["30", "1020", "10", "20"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "علامة الجمع بين عددين تنفذ الجمع الحسابي، والناتج 30."
+        },
+        {
+          "id": "javascript-1-05",
+          "lesson": 1,
+          "question": "ما ناتج التعبير (10 + 2) * 3 / 2؟",
+          "options": ["18", "16", "36", "12"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يُحسب ما داخل القوس أولاً: 12، ثم 12 * 3 / 2 يساوي 18."
+        },
+        {
+          "id": "javascript-1-06",
+          "lesson": 1,
+          "question": "ما وظيفة document.write في الأمثلة؟",
+          "options": ["كتابة محتوى في صفحة الويب", "إظهار رسالة في Console فقط", "قراءة قيمة حقل", "إيقاف تنفيذ البرنامج"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يستخدم الدرس document.write لعرض النص والمحتوى في الصفحة."
+        },
+        {
+          "id": "javascript-1-07",
+          "lesson": 1,
+          "question": "أي عبارة صحيحة عن document.write كما يوضح الدرس؟",
+          "options": ["استخدامه بعد تحميل الصفحة قد يمحو محتواها", "لا يمكنه كتابة نص في الصفحة", "يكتب دائماً في Console", "يحوّل كل النصوص إلى أرقام"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "ينبه المثال إلى أن document.write بعد اكتمال تحميل الصفحة قد يمحوها."
+        },
+        {
+          "id": "javascript-1-08",
+          "lesson": 1,
+          "question": "أي صيغة تمثل تعليقاً متعدد الأسطر في JavaScript؟",
+          "options": ["/* تعليق */", "// تعليق متعدد الأسطر", "<!-- تعليق -->", "# تعليق #"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يبدأ التعليق متعدد الأسطر بـ /* وينتهي بـ */."
+        },
+        {
+          "id": "javascript-1-09",
+          "lesson": 1,
+          "question": "ما قيمة studentAge بعد تنفيذ var studentAge; ثم studentAge = 17;؟",
+          "options": ["17", "0", "undefined", "النص \"17\""],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "أُسنِدت القيمة العددية 17 إلى المتغير."
+        },
+        {
+          "id": "javascript-1-10",
+          "lesson": 1,
+          "question": "ماذا يوضح المثال الذي يستخدم studentName و studentname؟",
+          "options": ["JavaScript تميّز بين الأحرف الكبيرة والصغيرة في أسماء المتغيرات", "الاسمان يشيران دائماً إلى متغير واحد", "المتغيرات لا تقبل الحروف", "يجب أن يبدأ كل اسم بحرف كبير"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "اختلاف حالة الحرف N وn يجعل الاسمين مختلفين."
+        },
+        {
+          "id": "javascript-1-11",
+          "lesson": 1,
+          "question": "أي اسم مما يلي مستخدم في الدرس بوصفه اسماً صالحاً لمتغير؟",
+          "options": ["_school", "1myName", "My name", "if"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يوضح الدرس أن الاسم يمكن أن يبدأ بشرطة سفلية، بينما الأمثلة الأخرى غير صالحة."
+        },
+        {
+          "id": "javascript-1-12",
+          "lesson": 1,
+          "question": "ما نوع القيمة المخزنة في المتغير passed عند إسناد true إليه؟",
+          "options": ["قيمة منطقية", "نص", "عدد عشري", "مصفوفة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "القيمة true قيمة منطقية."
+        },
+        {
+          "id": "javascript-1-13",
+          "lesson": 1,
+          "question": "ما ناتج 5 % 2؟",
+          "options": ["1", "2", "2.5", "0"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يعيد العامل % باقي القسمة، وباقي قسمة 5 على 2 هو 1."
+        },
+        {
+          "id": "javascript-1-14",
+          "lesson": 1,
+          "question": "إذا كانت قيمة y تساوي 5 ثم نُفذت y++، فما قيمة y بعدها؟",
+          "options": ["6", "5", "4", "10"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "عامل الزيادة يزيد قيمة المتغير بمقدار واحد."
+        },
+        {
+          "id": "javascript-1-15",
+          "lesson": 1,
+          "question": "إذا كانت y تساوي 5، فما نتيجة y >= 5؟",
+          "options": ["true", "false", "5", "undefined"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "العدد 5 يساوي 5، لذلك يتحقق شرط أكبر من أو يساوي."
+        },
+        {
+          "id": "javascript-1-16",
+          "lesson": 1,
+          "question": "إذا كان x = 6 و y = 3، فما نتيجة (x < 10 && y > 1)؟",
+          "options": ["true", "false", "6", "3"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الشرطان صحيحان، والعامل && يتطلب صحة الشرطين."
+        },
+        {
+          "id": "javascript-1-17",
+          "lesson": 1,
+          "question": "إذا كان x = 6 و y = 3، فما نتيجة (x == 6 || y == 5)؟",
+          "options": ["true", "false", "9", "لا ينتج قيمة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يكفي أن يكون أحد الشرطين صحيحاً؛ والشرط الأول صحيح."
+        },
+        {
+          "id": "javascript-1-18",
+          "lesson": 1,
+          "question": "إذا كان x = 6 و y = 3، فما نتيجة !(x == y)؟",
+          "options": ["true", "false", "6", "3"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المقارنة x == y خاطئة، والعامل ! يعكسها إلى true."
+        },
+        {
+          "id": "javascript-1-19",
+          "lesson": 1,
+          "question": "ما ناتج \"50\" + \"20\" في مثال جمع النصوص؟",
+          "options": ["5020", "70", "50", "20"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "القيمتان نصيتان، لذا يجمعهما + بوصلهما إلى النص 5020."
+        },
+        {
+          "id": "javascript-1-20",
+          "lesson": 1,
+          "question": "إذا كان x = 5 و y = 10، فما قيمة x بعد تنفيذ x += y؟",
+          "options": ["15", "10", "5", "50"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "x += y تعادل x = x + y، فتكون القيمة 15."
+        },
+        {
+          "id": "javascript-1-21",
+          "lesson": 1,
+          "question": "ما ناتج 2 + 3 * 4 وفق أولوية العمليات؟",
+          "options": ["14", "20", "24", "10"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تُنفذ عملية الضرب قبل الجمع: 3 * 4 = 12 ثم يضاف 2."
+        },
+        {
+          "id": "javascript-1-22",
+          "lesson": 1,
+          "question": "ما ناتج (2 + 3) * 4؟",
+          "options": ["20", "14", "24", "9"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تُحسب الأقواس أولاً، فيصبح التعبير 5 * 4."
+        },
+        {
+          "id": "javascript-1-23",
+          "lesson": 1,
+          "question": "ما القيمتان اللتان يعرضهما التعبير a++ ثم a عندما تكون a = 1؟",
+          "options": ["يعرض 1 أولاً ثم تصبح a تساوي 2", "يعرض 2 أولاً ثم تصبح a تساوي 1", "يعرض 1 وتبقى a تساوي 1", "يعرض 0 ثم تصبح a تساوي 0"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الزيادة البعدية تعيد القيمة القديمة في التعبير ثم تزيد المتغير."
+        },
+        {
+          "id": "javascript-1-24",
+          "lesson": 1,
+          "question": "ما القيمتان اللتان يعرضهما التعبير ++a ثم a عندما تكون a = 1؟",
+          "options": ["يعرض 2 ثم تبقى a تساوي 2", "يعرض 1 ثم تصبح a تساوي 2", "يعرض 1 وتبقى a تساوي 1", "يعرض 0 ثم تصبح a تساوي 1"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الزيادة القبلية تزيد المتغير قبل إرجاع قيمته."
+        },
+        {
+          "id": "javascript-1-25",
+          "lesson": 1,
+          "question": "ما ناتج Number(\"12.5\")؟",
+          "options": ["12.5", "12", "125", "NaN"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "Number يحول النص العددي إلى عدد، بما فيه الجزء العشري."
+        },
+        {
+          "id": "javascript-1-26",
+          "lesson": 1,
+          "question": "ما ناتج parseInt(\"12.5\")؟",
+          "options": ["12", "12.5", "125", "NaN"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "parseInt يعيد الجزء الصحيح من النص العددي في هذا المثال."
+        },
+        {
+          "id": "javascript-1-27",
+          "lesson": 1,
+          "question": "أي دالة في الأمثلة تحوّل النص \"12.5\" إلى عدد مع الاحتفاظ بالجزء العشري؟",
+          "options": ["parseFloat", "parseInt", "document.write", "confirm"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يستخدم المثال parseFloat لتحويل النص إلى عدد عشري."
+        },
+        {
+          "id": "javascript-1-28",
+          "lesson": 1,
+          "question": "إذا أدخل المستخدم 50 و20 في prompt ثم جُمعت القيمتان دون تحويل، ماذا يحدث في مثال الدرس؟",
+          "options": ["تُلصق القيمتان النصيتان فتكون النتيجة 5020", "تكون النتيجة 70 دائماً", "تكون النتيجة 1000", "يحدث خطأ لأن prompt لا يعيد قيمة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يعرض المثال الجمع قبل التحويل لتوضيح أن مدخلات prompt نصوص."
+        },
+        {
+          "id": "javascript-1-29",
+          "lesson": 1,
+          "question": "ما مساحة مثلث قاعدته 10 وارتفاعه 5 وفق صيغة الدرس؟",
+          "options": ["25", "50", "15", "30"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "مساحة المثلث تساوي 0.5 * القاعدة * الارتفاع، أي 25."
+        },
+        {
+          "id": "javascript-1-30",
+          "lesson": 1,
+          "question": "فاتورة قيمتها 100، والخصم 10%، والضريبة 15% بعد الخصم. ما الإجمالي في دالة bill؟",
+          "options": ["103.5", "115", "105", "90"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "بعد خصم 10 تصبح القيمة 90، وضريبتها 13.5، فيكون الإجمالي 103.5."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "الدرس الثاني: الجمل الشرطية",
+      "questions": [
+        {
+          "id": "javascript-2-01",
+          "lesson": 2,
+          "question": "متى تنفذ الأوامر الموجودة داخل if؟",
+          "options": ["عندما يكون الشرط صحيحاً", "عندما يكون الشرط خاطئاً فقط", "في كل الحالات مرتين", "قبل فحص الشرط"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تنفذ كتلة if عند تحقق الشرط."
+        },
+        {
+          "id": "javascript-2-02",
+          "lesson": 2,
+          "question": "في المثال if (age > 18)، ما النتيجة إذا كان age يساوي 18؟",
+          "options": ["لا يتحقق الشرط", "يتحقق الشرط", "يتحول age إلى 19", "تُنفذ كتلة else رغم عدم وجودها"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المقارنة > تستبعد المساواة، لذا 18 ليس أكبر من 18."
+        },
+        {
+          "id": "javascript-2-03",
+          "lesson": 2,
+          "question": "ما وظيفة else في تركيب if / else؟",
+          "options": ["تنفيذ مسار بديل عندما لا يتحقق شرط if", "إعادة فحص الشرط إلى الأبد", "إنهاء البرنامج دائماً", "تعريف متغير جديد"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تُستخدم else للمسار البديل عند عدم تحقق شرط if."
+        },
+        {
+          "id": "javascript-2-04",
+          "lesson": 2,
+          "question": "في مثال evenOdd، كيف يُفحص كون العدد زوجياً؟",
+          "options": ["n % 2 == 0", "n / 2 == 0", "n + 2 == 0", "n * 2 == 0"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ."
+        },
+        {
+          "id": "javascript-2-05",
+          "lesson": 2,
+          "question": "ماذا تعرض evenOdd عند إدخال العدد 7؟",
+          "options": ["فردي", "زوجي", "عدد غير صالح", "7 زوجي"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "باقي قسمة 7 على 2 هو 1، لذلك ينفذ مسار فردي."
+        },
+        {
+          "id": "javascript-2-06",
+          "lesson": 2,
+          "question": "في المثال، ما عاصمة فلسطين التي تعرضها capitalIf؟",
+          "options": ["القدس", "القاهرة", "بغداد", "عمّان"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "فرع الدولة فلسطين يعرض القدس."
+        },
+        {
+          "id": "javascript-2-07",
+          "lesson": 2,
+          "question": "ما عاصمة مصر في أمثلة if و switch؟",
+          "options": ["القاهرة", "القدس", "بغداد", "دمشق"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "فرع مصر في المثال يعرض القاهرة."
+        },
+        {
+          "id": "javascript-2-08",
+          "lesson": 2,
+          "question": "ما عاصمة العراق التي يعرضها المثال؟",
+          "options": ["بغداد", "القاهرة", "القدس", "بيروت"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "فرع العراق يعرض بغداد."
+        },
+        {
+          "id": "javascript-2-09",
+          "lesson": 2,
+          "question": "ما وظيفة else if في سلسلة الشروط؟",
+          "options": ["فحص شرط آخر إذا لم يتحقق الشرط السابق", "تنفيذ كل الفروع دون فحص", "إنشاء حلقة تكرار", "تحديد قيمة افتراضية للمصفوفة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تتيح else if فحص حالات إضافية بالتتابع."
+        },
+        {
+          "id": "javascript-2-10",
+          "lesson": 2,
+          "question": "ماذا تعرض capitalIf إذا أُدخلت دولة غير فلسطين ومصر والعراق؟",
+          "options": ["الدولة غير معرفة لدي", "القدس", "القاهرة", "بغداد"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الحالة غير المطابقة تصل إلى else الأخيرة."
+        },
+        {
+          "id": "javascript-2-11",
+          "lesson": 2,
+          "question": "في switch، ما وظيفة case؟",
+          "options": ["تحديد قيمة محتملة للمقارنة", "تحويل القيمة إلى نص", "تكرار الأوامر حتى الإلغاء", "إعلان دالة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يمثل كل case حالة من حالات قيمة switch."
+        },
+        {
+          "id": "javascript-2-12",
+          "lesson": 2,
+          "question": "لماذا يستخدم المثال break بعد حالة مطابقة في switch؟",
+          "options": ["لإنهاء تنفيذ الحالة وعدم متابعة الحالات التالية", "لإعادة تشغيل switch", "لطباعة قيمة case", "لتحويل النص إلى رقم"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "break ينهي تنفيذ switch بعد معالجة الحالة المطلوبة."
+        },
+        {
+          "id": "javascript-2-13",
+          "lesson": 2,
+          "question": "متى ينفذ فرع default في switch؟",
+          "options": ["إذا لم تطابق القيمة أي case", "قبل فحص أول case", "بعد كل case حتى مع break", "فقط إذا كانت القيمة صفراً"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "default هو المسار الاحتياطي عند عدم تطابق أي حالة."
+        },
+        {
+          "id": "javascript-2-14",
+          "lesson": 2,
+          "question": "ماذا يعرض monthDays للشهر رقم 2؟",
+          "options": ["28 يوماً في السنة العادية و29 في الكبيسة", "30 يوماً", "31 يوماً", "رقم شهر غير صحيح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خصص المثال للشهر 2 رسالة تذكر 28 أو 29 يوماً."
+        },
+        {
+          "id": "javascript-2-15",
+          "lesson": 2,
+          "question": "ماذا يعرض monthDays عند إدخال الشهر 4؟",
+          "options": ["30 يوماً", "31 يوماً", "28 يوماً دائماً", "رقم شهر غير صحيح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الشهر 4 ضمن حالات الأشهر ذات 30 يوماً."
+        },
+        {
+          "id": "javascript-2-16",
+          "lesson": 2,
+          "question": "أي مجموعة من الأشهر يضعها المثال في حالة 31 يوماً؟",
+          "options": ["1 و3 و5 و7 و8 و10 و12", "2 و4 و6 و9 و11", "2 و3 و4 و5", "4 و6 و9 و11 فقط"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "هذه هي الأرقام المدرجة معاً في أول حالة من switch."
+        },
+        {
+          "id": "javascript-2-17",
+          "lesson": 2,
+          "question": "ما شرط النجاح في دالة passFail؟",
+          "options": ["أن يكون متوسط العلامات الثلاث أكبر من أو يساوي 50", "أن تكون كل علامة أكبر من 90", "أن يكون مجموعها أقل من 50", "أن تكون العلامة الأولى وحدها 50"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تُحسب قيمة avg ثم يُقارن avg >= 50."
+        },
+        {
+          "id": "javascript-2-18",
+          "lesson": 2,
+          "question": "ما متوسط العلامات 80 و70 و90 في passFail؟",
+          "options": ["80", "70", "90", "240"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "مجموع العلامات 240، وقسمته على 3 تعطي 80."
+        },
+        {
+          "id": "javascript-2-19",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 90؟",
+          "options": ["ممتاز", "جيد جداً", "جيد", "ناجح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "أول حد في سلم التقدير هو avg >= 90."
+        },
+        {
+          "id": "javascript-2-20",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 85؟",
+          "options": ["جيد جداً", "ممتاز", "جيد", "متوسط"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المعدل 85 أقل من 90 وأكبر من أو يساوي 80."
+        },
+        {
+          "id": "javascript-2-21",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 75؟",
+          "options": ["جيد", "جيد جداً", "متوسط", "ناجح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المعدل 75 يقع بين 70 و80، فيطابق فرع جيد."
+        },
+        {
+          "id": "javascript-2-22",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 65؟",
+          "options": ["متوسط", "جيد", "ناجح", "راسب"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المعدل 65 يحقق avg >= 60 ولا يحقق avg >= 70."
+        },
+        {
+          "id": "javascript-2-23",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 50؟",
+          "options": ["ناجح", "راسب", "متوسط", "معدل غير صحيح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الحد الأدنى للنجاح في سلم الدرجات هو 50."
+        },
+        {
+          "id": "javascript-2-24",
+          "lesson": 2,
+          "question": "ماذا تعرض grade للمعدل 49؟",
+          "options": ["راسب", "ناجح", "متوسط", "معدل غير صحيح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المعدل أقل من 50، لذلك ينفذ الفرع الأخير."
+        },
+        {
+          "id": "javascript-2-25",
+          "lesson": 2,
+          "question": "ما الذي يحدث للمعدل 101 في grade؟",
+          "options": ["تظهر رسالة معدل غير صحيح", "يظهر ممتاز", "يظهر راسب", "يُعدّل إلى 100 تلقائياً"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تفحص الدالة أن المعدل لا يتجاوز 100."
+        },
+        {
+          "id": "javascript-2-26",
+          "lesson": 2,
+          "question": "أي تعبير يستخدمه المثال لفحص أن القيمة ليست رقماً؟",
+          "options": ["isNaN(avg)", "avg.length", "avg.sort()", "Number.isEven(avg)"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يستخدم المثال isNaN لفحص الإدخال غير العددي."
+        },
+        {
+          "id": "javascript-2-27",
+          "lesson": 2,
+          "question": "ماذا تتحقق العبارة num != Math.trunc(num) في نشاط كتابة العدد بالحروف؟",
+          "options": ["أن العدد ليس كسرياً", "أن العدد زوجي", "أن العدد يساوي 20", "أن المدخل نص فارغ"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "تقارن القيمة بالجزء الصحيح منها لاكتشاف العدد الكسري."
+        },
+        {
+          "id": "javascript-2-28",
+          "lesson": 2,
+          "question": "ما العبارة التي يكوّنها النشاط للعدد 48؟",
+          "options": ["ثمانية وأربعون", "أربعة وثمانون", "أربعون وثمانية", "ثمانون وأربعة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الآحاد 8 تعطي ثمانية، والعشرات 4 تعطي أربعون، ويربطهما المثال بواو."
+        },
+        {
+          "id": "javascript-2-29",
+          "lesson": 2,
+          "question": "ما العبارة التي يعرضها النشاط للعدد 40؟",
+          "options": ["أربعون", "أربعون وصفر", "صفر وأربعون", "أربعة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "عندما تكون خانة الآحاد صفراً يعرض النشاط نص العشرات وحده."
+        },
+        {
+          "id": "javascript-2-30",
+          "lesson": 2,
+          "question": "ما الخطأ في هذا الفرع إذا كان المطلوب أن يتوقف switch بعد عرض القدس؟ case \"فلسطين\": alert(\"القدس\");",
+          "options": ["غياب break قد يسمح بمتابعة تنفيذ الحالات التالية", "ينقصه else بعد alert", "يجب تحويل alert إلى prompt", "لا يسمح switch بالنصوص"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يستخدم الدرس break لإنهاء الحالة ومنع الاستمرار إلى الحالة التالية."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "الدرس الثالث: حلقات التكرار والمصفوفات والدوال",
+      "questions": [
+        {
+          "id": "javascript-3-01",
+          "lesson": 3,
+          "question": "كم مرة تتكرر الحلقة for (var i = 20; i <= 40; i++)؟",
+          "options": ["21 مرة", "20 مرة", "40 مرة", "من دون تكرار"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تشمل الحلقة الأعداد من 20 إلى 40، أي 21 قيمة."
+        },
+        {
+          "id": "javascript-3-02",
+          "lesson": 3,
+          "question": "ما مجموع الأعداد الزوجية من 30 إلى 60 التي تجمعها الحلقة؟",
+          "options": ["720", "690", "750", "60"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "هناك 16 عدداً زوجياً من 30 إلى 60 ومجموعها 720."
+        },
+        {
+          "id": "javascript-3-03",
+          "lesson": 3,
+          "question": "ما الأعداد التي تطبعها حلقة while التي تبدأ i فيها من 1 وتستمر حتى i <= 5؟",
+          "options": ["1 2 3 4 5", "0 1 2 3 4", "1 2 3 4", "2 3 4 5"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تطبع الحلقة القيمة قبل زيادتها، وتستمر حتى 5."
+        },
+        {
+          "id": "javascript-3-04",
+          "lesson": 3,
+          "question": "ما الفرق المذكور بين do while و while؟",
+          "options": ["do while تنفذ جسم الحلقة مرة واحدة على الأقل", "while تنفذ دائماً مرة أكثر", "do while لا تحتاج إلى شرط", "while لا تقبل زيادة متغير"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يُنفذ جسم do while قبل فحص الشرط لأول مرة."
+        },
+        {
+          "id": "javascript-3-05",
+          "lesson": 3,
+          "question": "في المثال i = 10 ثم do ... while (i < 5)، كم مرة ينفذ الجسم؟",
+          "options": ["مرة واحدة", "صفر مرة", "خمس مرات", "عشر مرات"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "do while تنفذ الجسم مرة قبل فحص الشرط الذي يكون خاطئاً."
+        },
+        {
+          "id": "javascript-3-06",
+          "lesson": 3,
+          "question": "ما قيمة books[0] بعد تنفيذ books[0] = \"العلوم\"؟",
+          "options": ["العلوم", "الرياضيات", "اللغة العربية", "الحاسوب"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإسناد إلى الفهرس 0 يستبدل العنصر الأول."
+        },
+        {
+          "id": "javascript-3-07",
+          "lesson": 3,
+          "question": "ما فهرس أول عنصر في المصفوفة في الأمثلة؟",
+          "options": ["0", "1", "-1", "يعتمد على اسم المصفوفة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تبدأ فهارس العناصر في أمثلة الدرس من الصفر."
+        },
+        {
+          "id": "javascript-3-08",
+          "lesson": 3,
+          "question": "ما قيمة fruit.length للمصفوفة [\"Apple\", \"Banana\", \"Orange\"] قبل أي تعديل؟",
+          "options": ["3", "2", "4", "0"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تحتوي المصفوفة على ثلاثة عناصر."
+        },
+        {
+          "id": "javascript-3-09",
+          "lesson": 3,
+          "question": "ما أثر fruit.push(\"Grapes\")؟",
+          "options": ["إضافة Grapes إلى نهاية المصفوفة", "حذف أول عنصر", "إضافة Grapes إلى بدايتها", "ترتيب المصفوفة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "push تضيف العنصر في نهاية المصفوفة."
+        },
+        {
+          "id": "javascript-3-10",
+          "lesson": 3,
+          "question": "ما أثر fruit.pop()؟",
+          "options": ["حذف وإرجاع آخر عنصر", "حذف أول عنصر", "إضافة عنصر إلى النهاية", "عكس ترتيب العناصر"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "pop تزيل العنصر الأخير وتعيد قيمته."
+        },
+        {
+          "id": "javascript-3-11",
+          "lesson": 3,
+          "question": "ما أثر fruit.unshift(\"Mango\")؟",
+          "options": ["إضافة Mango إلى بداية المصفوفة", "إضافة Mango إلى نهايتها", "حذف Mango", "ترتيبها تنازلياً"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "unshift تضيف عنصراً في بداية المصفوفة."
+        },
+        {
+          "id": "javascript-3-12",
+          "lesson": 3,
+          "question": "ما أثر fruit.shift()؟",
+          "options": ["حذف وإرجاع أول عنصر", "حذف آخر عنصر", "إضافة عنصر إلى البداية", "دمج مصفوفتين"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "shift تزيل العنصر الأول وتعيده."
+        },
+        {
+          "id": "javascript-3-13",
+          "lesson": 3,
+          "question": "ماذا تفعل fruit.splice(1, 0, \"Kiwi\", \"Peach\") في المثال؟",
+          "options": ["تضيف Kiwi وPeach ابتداءً من الفهرس 1 دون حذف عناصر", "تحذف عنصرين من الفهرس 1", "تحذف المصفوفة كلها", "تضيف العنصرين في نهاية مصفوفة أخرى"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "وسيط الحذف 0 يعني عدم حذف عناصر، ثم تضاف القيم عند الفهرس المحدد."
+        },
+        {
+          "id": "javascript-3-14",
+          "lesson": 3,
+          "question": "ماذا تفعل fruit.concat(more) في المثال؟",
+          "options": ["تنشئ مصفوفة تضم عناصر fruit ثم عناصر more", "تحذف more", "تعكس fruit", "تضيف more إلى بداية fruit مباشرة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "concat تستخدم لضم المصفوفتين في مصفوفة جديدة."
+        },
+        {
+          "id": "javascript-3-15",
+          "lesson": 3,
+          "question": "ما وظيفة names.reverse() في المثال بعد sort؟",
+          "options": ["عكس ترتيب عناصر المصفوفة", "حذف العناصر المكررة", "جمع عناصرها", "إضافة اسم إلى آخرها"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "reverse تعكس الترتيب الحالي للعناصر."
+        },
+        {
+          "id": "javascript-3-16",
+          "lesson": 3,
+          "question": "أي استدعاء sort يرتب المصفوفة العددية تصاعدياً وفق المثال؟",
+          "options": ["numbers.sort(function(a, b) { return a - b; })", "numbers.sort(function(a, b) { return b - a; })", "numbers.reverse(a - b)", "numbers.concat(a - b)"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يعيد a - b ترتيب الأعداد تصاعدياً في دالة المقارنة."
+        },
+        {
+          "id": "javascript-3-17",
+          "lesson": 3,
+          "question": "ما قيمة Math.min في الأعداد [83, 62, 75, 100, 9]؟",
+          "options": ["9", "100", "62", "83"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "أصغر قيمة في المصفوفة هي 9."
+        },
+        {
+          "id": "javascript-3-18",
+          "lesson": 3,
+          "question": "ما قيمة Math.max في الأعداد [83, 62, 75, 100, 9]؟",
+          "options": ["100", "9", "83", "75"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "أكبر قيمة في المصفوفة هي 100."
+        },
+        {
+          "id": "javascript-3-19",
+          "lesson": 3,
+          "question": "لماذا يستخدم مثال المرور على fruit الشرط i < fruit.length؟",
+          "options": ["لزيارة الفهارس من 0 حتى آخر فهرس موجود", "لإضافة عنصر بعد نهاية المصفوفة", "لتخطي العنصر الأول", "لجعل الحلقة تتكرر بلا نهاية"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "آخر فهرس هو length - 1، لذا يستمر الشرط ما دام i أقل من length."
+        },
+        {
+          "id": "javascript-3-20",
+          "lesson": 3,
+          "question": "ما وظيفة الكلمة return في الدالة add(a, b)؟",
+          "options": ["إرجاع ناتج a + b إلى موضع الاستدعاء", "طباعة الناتج تلقائياً في الصفحة", "إيقاف المتصفح", "إضافة a وb إلى مصفوفة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تعيد return قيمة الجمع التي تنتجها الدالة."
+        },
+        {
+          "id": "javascript-3-21",
+          "lesson": 3,
+          "question": "ما ناتج استدعاء add(5, 3)؟",
+          "options": ["8", "15", "2", "53"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الدالة add تعيد مجموع وسيطيها."
+        },
+        {
+          "id": "javascript-3-22",
+          "lesson": 3,
+          "question": "كم سطراً من نتائج جدول الضرب تنشئ multiplication عندما يدخل المستخدم 5؟",
+          "options": ["10", "5", "9", "11"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تتكرر الحلقة من 1 إلى 10 شاملة."
+        },
+        {
+          "id": "javascript-3-23",
+          "lesson": 3,
+          "question": "ما ناتج مضروب العدد 5 في factorialWhile؟",
+          "options": ["120", "25", "15", "5"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المضروب يحسب 1 * 2 * 3 * 4 * 5 ويساوي 120."
+        },
+        {
+          "id": "javascript-3-24",
+          "lesson": 3,
+          "question": "ما نتيجة factorialRecursive(0) وفق حالة الإيقاف؟",
+          "options": ["1", "0", "لا نهائي", "عدد غير صالح"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تعيد الدالة 1 عندما يكون n مساوياً للصفر أو الواحد."
+        },
+        {
+          "id": "javascript-3-25",
+          "lesson": 3,
+          "question": "ما المقصود بحالة الإيقاف في دالة factorial؟",
+          "options": ["شرط يعيد قيمة مباشرة وينهي الاستدعاءات المتكررة", "حلقة تزيد n إلى الأبد", "حذف الدالة من البرنامج", "طباعة كل القيم دون إرجاع"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "توقف حالة n == 0 أو n == 1 استمرار الاستدعاء الذاتي."
+        },
+        {
+          "id": "javascript-3-26",
+          "lesson": 3,
+          "question": "في searchPhone، ما الذي يحدث إذا لم يطابق الاسم أي عنصر في names؟",
+          "options": ["تظهر رسالة الاسم غير موجود", "يضاف الاسم إلى المصفوفة", "تعرض الدالة أول رقم", "تتوقف الصفحة عن التحميل"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "بعد انتهاء الحلقة دون تطابق تظهر رسالة الاسم غير موجود."
+        },
+        {
+          "id": "javascript-3-27",
+          "lesson": 3,
+          "question": "كيف يحسب averageFive المعدل بعد إدخال العلامات؟",
+          "options": ["يجمع عناصر marks ثم يقسم المجموع على marks.length", "يضرب العلامات الخمس", "يقسم أول علامة على 5", "يرتب العلامات ويأخذ آخر عنصر"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تجمع الحلقة قيم المصفوفة ثم يقسم المجموع على عدد عناصرها."
+        },
+        {
+          "id": "javascript-3-28",
+          "lesson": 3,
+          "question": "ما الخطأ في حلقة for التي لا تغيّر i مع بقاء الشرط i <= 5؟",
+          "options": ["قد تستمر بلا نهاية لأن قيمة الشرط لا تتغير", "تتحول i تلقائياً إلى مصفوفة", "لن تنفذ حتى مرة", "يصبح الشرط صحيحاً مرة واحدة فقط"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "تحديث i ضروري للتقدم نحو انتهاء شرط الحلقة."
+        },
+        {
+          "id": "javascript-3-29",
+          "lesson": 3,
+          "question": "أي صيغة تستخدمها الدالة factorialRecursive لاستدعاء نفسها؟",
+          "options": ["return n * factorial(n - 1);", "return n + factorial(n);", "factorial = n - 1;", "return n / 0;"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "تضرب الدالة n في نتيجة استدعائها للقيمة السابقة n - 1."
+        },
+        {
+          "id": "javascript-3-30",
+          "lesson": 3,
+          "question": "في tenNumbers، كم قيمة يدخلها المستخدم قبل حساب المجموع والمعدل والأكبر والأصغر؟",
+          "options": ["10", "5", "20", "3"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تتكرر حلقة الإدخال عشر مرات."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "الدرس الرابع: استخدام JavaScript مع نماذج HTML",
+      "questions": [
+        {
+          "id": "javascript-4-01",
+          "lesson": 4,
+          "question": "كيف تصل testResults إلى النص المكتوب في حقل اسمه inputbox؟",
+          "options": ["form.inputbox.value", "form.inputbox.text", "inputbox.form.name", "form.value.inputbox"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تستخدم الدالة النموذج ثم اسم الحقل ثم خاصية value."
+        },
+        {
+          "id": "javascript-4-02",
+          "lesson": 4,
+          "question": "ما وظيفة this.form في معالجات الأزرار الموجودة بالنماذج؟",
+          "options": ["تمرير النموذج الذي ينتمي إليه الزر إلى الدالة", "إعادة تحميل كل الدروس", "قراءة ملف JavaScript", "إلغاء جميع الحقول"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تمرير this.form يتيح للدالة قراءة حقول النموذج نفسه."
+        },
+        {
+          "id": "javascript-4-03",
+          "lesson": 4,
+          "question": "ما التحويل الذي تستخدمه sumAlert لقراءة الرقمين من الحقول؟",
+          "options": ["parseInt", "parseFloat", "String", "Boolean"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تستدعي الدالة parseInt على قيمة كل حقل."
+        },
+        {
+          "id": "javascript-4-04",
+          "lesson": 4,
+          "question": "أين تضع sumOutput ناتج جمع الرقمين؟",
+          "options": ["في قيمة الحقل form.output.value", "في عنوان الصفحة", "في اسم النموذج", "في خاصية readonly للنص"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تسند الدالة الناتج إلى خاصية value للحقل output."
+        },
+        {
+          "id": "javascript-4-05",
+          "lesson": 4,
+          "question": "ما الذي تفعله validateStudent إذا كان حقل اسم الطالب فارغاً؟",
+          "options": ["تعرض تنبيهاً وتعيد false", "ترسل النموذج مباشرة", "تملأ الاسم تلقائياً", "تحول الاسم إلى رقم"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يفحص أول شرط السلسلة الفارغة، ثم يعرض التنبيه ويعيد false."
+        },
+        {
+          "id": "javascript-4-06",
+          "lesson": 4,
+          "question": "ما طول تاريخ الميلاد الذي يقبله شرط المثال؟",
+          "options": ["من 8 إلى 10 أحرف", "من 1 إلى 4 أحرف", "16 حرفاً بالضبط", "أكثر من 20 حرفاً"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يقارن المثال طول النص بالحدين 8 و10."
+        },
+        {
+          "id": "javascript-4-07",
+          "lesson": 4,
+          "question": "ما المجال المقبول للعمر في validateStudent؟",
+          "options": ["من 6 إلى 18", "من 1 إلى 5", "من 18 إلى 99", "من 0 إلى 100"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "شرط العمر يرفض ما دون 6 وما فوق 18."
+        },
+        {
+          "id": "javascript-4-08",
+          "lesson": 4,
+          "question": "ما الدالة المستخدمة للبحث عن موضع الرمز @ في البريد؟",
+          "options": ["indexOf", "parseInt", "sort", "concat"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تستخدم الدالة indexOf للعثور على موضع الرمز في النص."
+        },
+        {
+          "id": "javascript-4-09",
+          "lesson": 4,
+          "question": "وفق الفحص التدريبي في validateStudent، أين يجب أن يظهر موضع النقطة مقارنة بموضع @؟",
+          "options": ["بعد @", "قبل @", "في الموضع نفسه", "لا تبحث الدالة عن نقطة"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يبدأ البحث عن النقطة بعد الموضع الذي وُجدت فيه @."
+        },
+        {
+          "id": "javascript-4-10",
+          "lesson": 4,
+          "question": "ماذا تعيد validateStudent في نهاية المثال المحلي حتى عند نجاح الفحوص؟",
+          "options": ["false لمنع الإرسال الفعلي", "true لإرسال البيانات إلى خادم", "قيمة العمر", "اسم الطالب"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يعيد المثال false عمداً لأن المشروع محلي ولا يرسل البيانات."
+        },
+        {
+          "id": "javascript-4-11",
+          "lesson": 4,
+          "question": "أي حدث يستدعيه زر عرض التاريخ في الصفحة؟",
+          "options": ["onclick", "onreset", "onblur", "onchange"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الزر يربط استدعاء showDate بحدث onclick."
+        },
+        {
+          "id": "javascript-4-12",
+          "lesson": 4,
+          "question": "ما الذي تعرضه الدالة showDate؟",
+          "options": ["قيمة new Date() في alert", "مجموع حقلي النموذج", "اسم الدولة", "قيمة حقل مخفي"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تستدعي الدالة alert(new Date())."
+        },
+        {
+          "id": "javascript-4-13",
+          "lesson": 4,
+          "question": "أي حدث يربطه المثال بالقائمة المنسدلة عند تغيير اختيارها؟",
+          "options": ["onchange", "onreset", "onsubmit", "onselect"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يستخدم عنصر select الحدث onchange."
+        },
+        {
+          "id": "javascript-4-14",
+          "lesson": 4,
+          "question": "ما الحدث الذي يوضّح مغادرة التركيز عن حقل أو زر؟",
+          "options": ["onblur", "onfocus", "onclick", "onsubmit"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تربط الأمثلة onblur بترك العنصر للتركيز."
+        },
+        {
+          "id": "javascript-4-15",
+          "lesson": 4,
+          "question": "أي خاصية تضبطها eventMessage لعرض نص الحدث في الصفحة؟",
+          "options": ["textContent", "src", "length", "checked"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تسند الدالة النص إلى textContent للعنصر eventResult."
+        },
+        {
+          "id": "javascript-4-16",
+          "lesson": 4,
+          "question": "أي معالج مرتبط بإعادة ضبط نموذج الأحداث في الصفحة؟",
+          "options": ["onreset", "onfocus", "onblur", "onclick"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يستدعي وسم النموذج eventMessage عبر onreset."
+        },
+        {
+          "id": "javascript-4-17",
+          "lesson": 4,
+          "question": "ما الذي يحدث إذا كان اليوم أو الشهر خارج الحدود المحددة في birthday؟",
+          "options": ["تظهر رسالة تاريخ غير صحيح وتتوقف الدالة", "يُحسب اليوم تلقائياً على أنه 1", "تتغير السنة إلى 2000", "تُرسل البيانات إلى الخادم"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تفحص الدالة المدخلات وتعرض رسالة ثم تنفذ return عند عدم صلاحيتها."
+        },
+        {
+          "id": "javascript-4-18",
+          "lesson": 4,
+          "question": "وفق فحص الأيام في birthday، ما الحد الأقصى لعدد أيام شهر 2 في سنة كبيسة؟",
+          "options": ["29", "28", "30", "31"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يحدد المثال maxDay بقيمة 29 لشهر 2 في السنة الكبيسة."
+        },
+        {
+          "id": "javascript-4-19",
+          "lesson": 4,
+          "question": "لماذا يزيد birthday قيمة الشهر بمقدار 12 إذا كان 1 أو 2؟",
+          "options": ["لتهيئة الشهر والسنة قبل تطبيق معادلة حساب اليوم", "لرفض إدخال يناير وفبراير", "لزيادة عدد أيام الشهر", "لتحويل الشهر إلى نص"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "تطبّق المعادلة بعد تعديل الشهر والسنة وفق الخطوات المبينة في الكود."
+        },
+        {
+          "id": "javascript-4-20",
+          "lesson": 4,
+          "question": "ما الخاصية التي يقرأ منها calculate العملية المختارة في مجموعة أزرار radio؟",
+          "options": ["form.op.value", "form.op.textContent", "form.op.length", "form.op.checked.value"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يقرأ المثال قيمة مجموعة عناصر العملية عبر form.op.value."
+        },
+        {
+          "id": "javascript-4-21",
+          "lesson": 4,
+          "question": "أي العمليات الحسابية يتضمنها مشروع الآلة الحاسبة؟",
+          "options": ["الجمع والطرح والضرب", "القسمة والأس والجذر", "الجمع والقسمة فقط", "الطرح والقسمة والأس"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تحتوي خيارات النموذج على + و- و*."
+        },
+        {
+          "id": "javascript-4-22",
+          "lesson": 4,
+          "question": "ماذا تفعل calculate إذا لم يختر المستخدم عملية؟",
+          "options": ["تعرض اختر العملية ثم تعود", "تنفذ الجمع تلقائياً", "تبدل الرقمين", "تعتبر الناتج صفراً"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يفحص الكود أن op ليست سلسلة فارغة قبل الحساب."
+        },
+        {
+          "id": "javascript-4-23",
+          "lesson": 4,
+          "question": "ما وظيفة المتغير temp في btnSwap؟",
+          "options": ["حفظ قيمة الحقل الأول مؤقتاً أثناء تبديل القيمتين", "جمع الرقمين", "فحص البريد الإلكتروني", "تخزين ناتج التاريخ"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يحفظ temp القيمة الأولى كي لا تضيع عند إسناد الثانية إلى الحقل الأول."
+        },
+        {
+          "id": "javascript-4-24",
+          "lesson": 4,
+          "question": "إذا كانت قيمة الحقل الأول 10 والثاني 5 ثم استدعيت btnSwap، ماذا تصبح القيمتان؟",
+          "options": ["الأول 5 والثاني 10", "الأول 10 والثاني 5", "الأول 15 والثاني 0", "الأول 50 والثاني 10"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "تبدّل الدالة قيمتي الحقلين باستخدام متغير مؤقت."
+        },
+        {
+          "id": "javascript-4-25",
+          "lesson": 4,
+          "question": "كم خانة تشترط checkDigits في قيمة digits؟",
+          "options": ["16", "10", "8 إلى 10", "12"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يفحص التمرين أن طول السلسلة يساوي 16."
+        },
+        {
+          "id": "javascript-4-26",
+          "lesson": 4,
+          "question": "كيف يكتشف checkDigits وجود محرف ليس رقماً في السلسلة؟",
+          "options": ["يفحص أن كل محرف يقع بين \"0\" و\"9\"", "يستخدم parseInt على طول السلسلة", "يرتب المحارف أبجدياً", "يقارن السلسلة باسم الحقل"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يتحقق الشرط من كل محرف بمقارنته بحدي المحارف الرقمية."
+        },
+        {
+          "id": "javascript-4-27",
+          "lesson": 4,
+          "question": "ما الذي تجمعه checkDigits أثناء المرور على السلسلة؟",
+          "options": ["القيم العددية لكل خانة", "أطوال جميع حقول الصفحة", "مواضع علامات الترقيم", "قيم أزرار النموذج"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "تحوّل كل خانة إلى Number ثم تضيفها إلى sum."
+        },
+        {
+          "id": "javascript-4-28",
+          "lesson": 4,
+          "question": "وفق شرط التمرين، ماذا يحدث إذا كانت الخانات الست عشرة كلها متطابقة؟",
+          "options": ["لا تتحقق شروط التمرين", "تظهر رسالة تحققت الشروط", "يُعاد ترتيب الخانات", "يُقص النص إلى ثماني خانات"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يرفض التمرين السلسلة عندما تبقى different مساوية لـ false."
+        },
+        {
+          "id": "javascript-4-29",
+          "lesson": 4,
+          "question": "وفق شرط checkDigits، أي قيمة لخانة النهاية تجعل شرط النهاية زوجياً؟",
+          "options": ["8", "7", "5", "3"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الشرط يرفض إذا كان باقي قسمة الخانة الأخيرة على 2 لا يساوي صفراً، لذا 8 مقبولة لهذا الشرط."
+        },
+        {
+          "id": "javascript-4-30",
+          "lesson": 4,
+          "question": "أي عبارة تصف بدقة تمرين checkDigits كما تنبه الصفحة؟",
+          "options": ["تطبيق تعليمي لشروط سلسلة رقمية وليس تحققاً مصرفياً", "خدمة لإرسال بيانات المستخدم إلى خادم", "طريقة لتشفير كلمة المرور", "فحص حقيقي لبطاقة دفع"],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "توضح الصفحة والكود أن الفحص تمرين تعليمي محلي وليس تحققاً لبطاقة حقيقية."
+        }
+      ]
+    }
+  ]
+}

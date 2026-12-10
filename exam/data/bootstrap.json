@@ -1,0 +1,5193 @@
+{
+  "subjectId": "bootstrap",
+  "subject": "Bootstrap 4.3.1",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "ربط المكتبة والتجاوب",
+      "questions": [
+        {
+          "id": "bootstrap-1-01",
+          "lesson": 1,
+          "question": "ما ملف CSS المحلي الذي تربطه صفحة الدرس؟",
+          "options": [
+            "js/bootstrap.min.js",
+            "js/jquery-3.7.1.min.js",
+            "css/bootstrap.min.css",
+            "index.html"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: css/bootstrap.min.css."
+        },
+        {
+          "id": "bootstrap-1-02",
+          "lesson": 1,
+          "question": "أين يوجد وسم link الخاص بملف CSS؟",
+          "options": [
+            "بعد body",
+            "داخل nav",
+            "داخل footer",
+            "داخل الرأس"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: داخل الرأس."
+        },
+        {
+          "id": "bootstrap-1-03",
+          "lesson": 1,
+          "question": "ما قيمة name في وسم viewport؟",
+          "options": [
+            "viewport",
+            "screen",
+            "mobile",
+            "bootstrap"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: viewport."
+        },
+        {
+          "id": "bootstrap-1-04",
+          "lesson": 1,
+          "question": "ما قيمة width في viewport؟",
+          "options": [
+            "600px",
+            "device-width",
+            "1200px",
+            "auto"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: device-width."
+        },
+        {
+          "id": "bootstrap-1-05",
+          "lesson": 1,
+          "question": "ما قيمة initial-scale؟",
+          "options": [
+            "0",
+            "4",
+            "1",
+            "12"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 1."
+        },
+        {
+          "id": "bootstrap-1-06",
+          "lesson": 1,
+          "question": "ما قيمة shrink-to-fit المعروضة؟",
+          "options": [
+            "0",
+            "600px",
+            "1200px",
+            "1"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 1."
+        },
+        {
+          "id": "bootstrap-1-07",
+          "lesson": 1,
+          "question": "أي فئة تجعل الشريط داكناً؟",
+          "options": [
+            "navbar-dark bg-dark",
+            "navbar-light bg-warning",
+            "alert-danger",
+            "bg-success"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-dark bg-dark."
+        },
+        {
+          "id": "bootstrap-1-08",
+          "lesson": 1,
+          "question": "ما فئة اسم الموقع «مدرستي»؟",
+          "options": [
+            "navbar-toggler",
+            "navbar-brand",
+            "nav-item",
+            "nav-link"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-brand."
+        },
+        {
+          "id": "bootstrap-1-09",
+          "lesson": 1,
+          "question": "ما فئة توسع الشريط في المثال؟",
+          "options": [
+            "navbar-expand-sm",
+            "navbar-expand-lg",
+            "navbar-expand-md",
+            "navbar-expand-xl"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-expand-md."
+        },
+        {
+          "id": "bootstrap-1-10",
+          "lesson": 1,
+          "question": "ما فئة زر القائمة؟",
+          "options": [
+            "navbar-brand",
+            "navbar-nav",
+            "nav-item",
+            "navbar-toggler"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-toggler."
+        },
+        {
+          "id": "bootstrap-1-11",
+          "lesson": 1,
+          "question": "ما فئة أيقونة زر القائمة؟",
+          "options": [
+            "navbar-toggler-icon",
+            "navbar-collapse",
+            "navbar-expand-md",
+            "nav-link"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-toggler-icon."
+        },
+        {
+          "id": "bootstrap-1-12",
+          "lesson": 1,
+          "question": "إلى أي هدف يشير زر القائمة؟",
+          "options": [
+            "href=\"#home\"",
+            "data-target=\"#menu\"",
+            "href=\"#contact\"",
+            "href=\"#products\""
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: data-target=\"#menu\"."
+        },
+        {
+          "id": "bootstrap-1-13",
+          "lesson": 1,
+          "question": "أي عنصر يحمل id=\"menu\"؟",
+          "options": [
+            "زر القائمة",
+            "اسم الموقع",
+            "div.collapse.navbar-collapse",
+            "قائمة navbar-nav"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: div.collapse.navbar-collapse."
+        },
+        {
+          "id": "bootstrap-1-14",
+          "lesson": 1,
+          "question": "ما قيمة data-toggle في الزر؟",
+          "options": [
+            "dropdown",
+            "tab",
+            "button",
+            "collapse"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: collapse."
+        },
+        {
+          "id": "bootstrap-1-15",
+          "lesson": 1,
+          "question": "ما فئة قائمة الروابط؟",
+          "options": [
+            "navbar-nav",
+            "navbar-brand",
+            "navbar-toggler-icon",
+            "container-fluid"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-nav."
+        },
+        {
+          "id": "bootstrap-1-16",
+          "lesson": 1,
+          "question": "أي رابط يقود إلى المنتجات؟",
+          "options": [
+            "href=\"#home\"",
+            "href=\"#products\"",
+            "href=\"#contact\"",
+            "href=\"index.html\""
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: href=\"#products\"."
+        },
+        {
+          "id": "bootstrap-1-17",
+          "lesson": 1,
+          "question": "ما البريد الظاهر في قسم التواصل؟",
+          "options": [
+            "omar@example.com",
+            "ali@example.com",
+            "school@example.com",
+            "m@example.com"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: school@example.com."
+        },
+        {
+          "id": "bootstrap-1-18",
+          "lesson": 1,
+          "question": "أي ملف JavaScript يجب تحميله أولاً وفق تعليق الصفحة؟",
+          "options": [
+            "bootstrap.min.js",
+            "bootstrap.min.css",
+            "school.svg",
+            "jQuery"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: jQuery."
+        },
+        {
+          "id": "bootstrap-1-19",
+          "lesson": 1,
+          "question": "ما ترتيب ملفي JavaScript؟",
+          "options": [
+            "jQuery ثم bootstrap.min.js",
+            "bootstrap.min.js ثم jQuery",
+            "CSS ثم jQuery",
+            "index.html ثم bootstrap.min.js"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: jQuery ثم bootstrap.min.js."
+        },
+        {
+          "id": "bootstrap-1-20",
+          "lesson": 1,
+          "question": "ماذا يقترح التدريب لتجربة القائمة؟",
+          "options": [
+            "حذف ملف CSS",
+            "تصغير عرض المتصفح ثم الضغط على زر القائمة",
+            "تغيير عنوان الصفحة",
+            "تغيير البريد الإلكتروني"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: تصغير عرض المتصفح ثم الضغط على زر القائمة."
+        },
+        {
+          "id": "bootstrap-1-21",
+          "lesson": 1,
+          "question": "أي فئة تخفي محتوى القائمة حتى يتم طيه أو إظهاره؟",
+          "options": [
+            "navbar-brand navbar-dark",
+            "nav-item nav-link",
+            "collapse navbar-collapse",
+            "container py-4"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: collapse navbar-collapse."
+        },
+        {
+          "id": "bootstrap-1-22",
+          "lesson": 1,
+          "question": "ما معرّف قسم المنتجات؟",
+          "options": [
+            "menu",
+            "home",
+            "contact",
+            "products"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: products."
+        },
+        {
+          "id": "bootstrap-1-23",
+          "lesson": 1,
+          "question": "ما معرّف قسم التواصل؟",
+          "options": [
+            "contact",
+            "products",
+            "home",
+            "menu"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: contact."
+        },
+        {
+          "id": "bootstrap-1-24",
+          "lesson": 1,
+          "question": "ما معرّف عنوان «مرحباً بكم»؟",
+          "options": [
+            "contact",
+            "home",
+            "menu",
+            "products"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: home."
+        },
+        {
+          "id": "bootstrap-1-25",
+          "lesson": 1,
+          "question": "ما وصف المنتجات في المثال؟",
+          "options": [
+            "مدرستي",
+            "رابط القائمة",
+            "كتب وأقلام",
+            "مرحباً بكم"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: كتب وأقلام."
+        },
+        {
+          "id": "bootstrap-1-26",
+          "lesson": 1,
+          "question": "أي فئة على عنصر li في القائمة؟",
+          "options": [
+            "nav-link",
+            "navbar-brand",
+            "navbar-toggler",
+            "nav-item"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: nav-item."
+        },
+        {
+          "id": "bootstrap-1-27",
+          "lesson": 1,
+          "question": "أي فئة على رابط داخل القائمة؟",
+          "options": [
+            "nav-link",
+            "nav-item",
+            "navbar-nav",
+            "navbar-brand"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: nav-link."
+        },
+        {
+          "id": "bootstrap-1-28",
+          "lesson": 1,
+          "question": "أي إعداد viewport يحافظ على مقياس ابتدائي واحد؟",
+          "options": [
+            "width=600px",
+            "initial-scale=1",
+            "shrink-to-fit=0",
+            "height=device-height"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: initial-scale=1."
+        },
+        {
+          "id": "bootstrap-1-29",
+          "lesson": 1,
+          "question": "ما فئة الحاوية الرئيسية؟",
+          "options": [
+            "container-fluid",
+            "row",
+            "container",
+            "col"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: container."
+        },
+        {
+          "id": "bootstrap-1-30",
+          "lesson": 1,
+          "question": "ما عنصر أيقونة القائمة؟",
+          "options": [
+            "a.navbar-brand",
+            "ul.navbar-nav",
+            "p.text-muted",
+            "span.navbar-toggler-icon"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: span.navbar-toggler-icon."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "الحاويات ونظام الشبكة",
+      "questions": [
+        {
+          "id": "bootstrap-2-01",
+          "lesson": 2,
+          "question": "ما فئة الحاوية الأولى؟",
+          "options": [
+            "container-fluid",
+            "row",
+            "col",
+            "container"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: container."
+        },
+        {
+          "id": "bootstrap-2-02",
+          "lesson": 2,
+          "question": "ما فئة الحاوية الممتدة؟",
+          "options": [
+            "container-fluid",
+            "container",
+            "col-md-3",
+            "table-responsive"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: container-fluid."
+        },
+        {
+          "id": "bootstrap-2-03",
+          "lesson": 2,
+          "question": "كم عموداً في الشبكة؟",
+          "options": [
+            "10",
+            "12",
+            "6",
+            "4"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 12."
+        },
+        {
+          "id": "bootstrap-2-04",
+          "lesson": 2,
+          "question": "ما مجموع الأعمدة في المثال غير المتساوي؟",
+          "options": [
+            "2 + 3 + 5",
+            "3 + 3 + 4",
+            "3 + 4 + 5",
+            "4 + 4 + 5"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 3 + 4 + 5."
+        },
+        {
+          "id": "bootstrap-2-05",
+          "lesson": 2,
+          "question": "ما فئة العمود بعرض 3 في المثال؟",
+          "options": [
+            "col-md-4",
+            "col-md-5",
+            "col-md-2",
+            "col-md-3"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-md-3."
+        },
+        {
+          "id": "bootstrap-2-06",
+          "lesson": 2,
+          "question": "ما فئة العمود بعرض 4؟",
+          "options": [
+            "col-md-4",
+            "col-md-3",
+            "col-md-5",
+            "col-md-8"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-md-4."
+        },
+        {
+          "id": "bootstrap-2-07",
+          "lesson": 2,
+          "question": "ما فئة العمود بعرض 5؟",
+          "options": [
+            "col-md-4",
+            "col-md-5",
+            "col-md-3",
+            "col-md-2"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-md-5."
+        },
+        {
+          "id": "bootstrap-2-08",
+          "lesson": 2,
+          "question": "ما تسلسل الأرقام في نشاط أربعة أعمدة؟",
+          "options": [
+            "3 و4 و5 و1",
+            "1 و2 و3 و4",
+            "2 و3 و2 و5",
+            "2 و2 و2 و2"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 2 و3 و2 و5."
+        },
+        {
+          "id": "bootstrap-2-09",
+          "lesson": 2,
+          "question": "ما عرض نقطة التوقف sm؟",
+          "options": [
+            "600px",
+            "768px",
+            "992px",
+            "576px"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 576px."
+        },
+        {
+          "id": "bootstrap-2-10",
+          "lesson": 2,
+          "question": "ما عرض نقطة التوقف md؟",
+          "options": [
+            "768px",
+            "576px",
+            "992px",
+            "1200px"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 768px."
+        },
+        {
+          "id": "bootstrap-2-11",
+          "lesson": 2,
+          "question": "ما عرض نقطة التوقف lg؟",
+          "options": [
+            "768px",
+            "992px",
+            "576px",
+            "1200px"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 992px."
+        },
+        {
+          "id": "bootstrap-2-12",
+          "lesson": 2,
+          "question": "ما عرض نقطة التوقف xl؟",
+          "options": [
+            "992px",
+            "768px",
+            "1200px",
+            "576px"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 1200px."
+        },
+        {
+          "id": "bootstrap-2-13",
+          "lesson": 2,
+          "question": "ما فئة العمود لكل الأحجام؟",
+          "options": [
+            "col-sm-6",
+            "col-md-3",
+            "col-xl-2",
+            "col"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col."
+        },
+        {
+          "id": "bootstrap-2-14",
+          "lesson": 2,
+          "question": "أي فئة تعني ستة أعمدة عند sm؟",
+          "options": [
+            "col-sm-6",
+            "col-md-8",
+            "col-lg-9",
+            "col-xl-10"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-sm-6."
+        },
+        {
+          "id": "bootstrap-2-15",
+          "lesson": 2,
+          "question": "أي فئة من المثال تمثل 3 أعمدة عند lg؟",
+          "options": [
+            "col-md-3",
+            "col-lg-3",
+            "col-sm-6",
+            "col-xl-2"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-lg-3."
+        },
+        {
+          "id": "bootstrap-2-16",
+          "lesson": 2,
+          "question": "أي فئة تمثل عمودين عند xl؟",
+          "options": [
+            "col-lg-3",
+            "col-md-8",
+            "col-xl-2",
+            "col-sm-6"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-xl-2."
+        },
+        {
+          "id": "bootstrap-2-17",
+          "lesson": 2,
+          "question": "ما فئة الصف في الشبكة؟",
+          "options": [
+            "container",
+            "col",
+            "bg-primary",
+            "row"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: row."
+        },
+        {
+          "id": "bootstrap-2-18",
+          "lesson": 2,
+          "question": "ما مجموع الأعمدة الذي ينصح التدريب بمراعاته للمقاسات العددية؟",
+          "options": [
+            "12",
+            "10",
+            "8",
+            "6"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 12."
+        },
+        {
+          "id": "bootstrap-2-19",
+          "lesson": 2,
+          "question": "أي فئة تستخدم لعمود كامل العرض في المثال؟",
+          "options": [
+            "col-sm-6",
+            "col-12",
+            "col-lg-3",
+            "col-xl-2"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-12."
+        },
+        {
+          "id": "bootstrap-2-20",
+          "lesson": 2,
+          "question": "ما فئة العمود ذات الرقم 8 عند md؟",
+          "options": [
+            "col-md-3",
+            "col-lg-9",
+            "col-md-8",
+            "col-xl-10"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: col-md-8."
+        },
+        {
+          "id": "bootstrap-2-21",
+          "lesson": 2,
+          "question": "ما الفئة المتجاوبة التي تجمع col-12 ثم sm ثم lg ثم xl؟",
+          "options": [
+            "col-3 col-sm-12 col-lg-6 col-xl-4",
+            "col-md-12 col-sm-6 col-xl-3",
+            "col-12 col-md-12 col-lg-12 col-xl-12",
+            "col-12 col-sm-6 col-lg-3 col-xl-2"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: col-12 col-sm-6 col-lg-3 col-xl-2."
+        },
+        {
+          "id": "bootstrap-2-22",
+          "lesson": 2,
+          "question": "أي قيمة sm معروضة في تسلسل الأعمدة؟",
+          "options": [
+            "6 أعمدة",
+            "3 أعمدة",
+            "9 أعمدة",
+            "10 أعمدة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: 6 أعمدة."
+        },
+        {
+          "id": "bootstrap-2-23",
+          "lesson": 2,
+          "question": "أي قيمة lg في تسلسل الأعمدة؟",
+          "options": [
+            "6 أعمدة",
+            "3 أعمدة",
+            "8 أعمدة",
+            "12 عموداً"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: 3 أعمدة."
+        },
+        {
+          "id": "bootstrap-2-24",
+          "lesson": 2,
+          "question": "أي قيمة xl في تسلسل الأعمدة؟",
+          "options": [
+            "3 أعمدة",
+            "6 أعمدة",
+            "عمودان",
+            "10 أعمدة"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: عمودان."
+        },
+        {
+          "id": "bootstrap-2-25",
+          "lesson": 2,
+          "question": "أي فئة لون خلفية تظهر في مثال الحاويات؟",
+          "options": [
+            "bg-danger",
+            "bg-warning",
+            "bg-primary",
+            "bg-info"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: bg-info."
+        },
+        {
+          "id": "bootstrap-2-26",
+          "lesson": 2,
+          "question": "ما لون النص الظاهر مع مثال bg-info؟",
+          "options": [
+            "text-white",
+            "text-dark",
+            "text-muted",
+            "text-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: text-white."
+        },
+        {
+          "id": "bootstrap-2-27",
+          "lesson": 2,
+          "question": "أي فئة مسافة داخلية ترافق مثال الحاوية؟",
+          "options": [
+            "py-4",
+            "p-2",
+            "mt-4",
+            "mb-3"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: p-2."
+        },
+        {
+          "id": "bootstrap-2-28",
+          "lesson": 2,
+          "question": "أي عبارة يشرحها التدريب عن المقاسات العددية؟",
+          "options": [
+            "مجموعها 10 في الصف",
+            "يجب أن تكون متساوية",
+            "مجموعها 12 في الصف",
+            "تستخدم مع nav فقط"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: مجموعها 12 في الصف."
+        },
+        {
+          "id": "bootstrap-2-29",
+          "lesson": 2,
+          "question": "ما نقطة التوقف التي تأتي بعد md في القائمة؟",
+          "options": [
+            "sm",
+            "xl",
+            "col",
+            "lg"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: lg."
+        },
+        {
+          "id": "bootstrap-2-30",
+          "lesson": 2,
+          "question": "ما الفئة ذات الرقم 9 في مثال الأعمدة؟",
+          "options": [
+            "col-lg-9",
+            "col-md-8",
+            "col-lg-3",
+            "col-xl-2"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: col-lg-9."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Media Queries",
+      "questions": [
+        {
+          "id": "bootstrap-3-01",
+          "lesson": 3,
+          "question": "ما لون body قبل شرط 600px؟",
+          "options": [
+            "lightblue",
+            "lightgreen",
+            "bg-primary",
+            "bg-success"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: lightblue."
+        },
+        {
+          "id": "bootstrap-3-02",
+          "lesson": 3,
+          "question": "ما شرط الوسيط المعروض؟",
+          "options": [
+            "@media (max-width: 600px)",
+            "@media (min-width: 600px)",
+            "@media (min-width: 1200px)",
+            "@media (max-width: 576px)"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: @media (min-width: 600px)."
+        },
+        {
+          "id": "bootstrap-3-03",
+          "lesson": 3,
+          "question": "ما اللون عند عرض 600px فأكثر؟",
+          "options": [
+            "lightblue",
+            "dark",
+            "lightgreen",
+            "أبيض"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: lightgreen."
+        },
+        {
+          "id": "bootstrap-3-04",
+          "lesson": 3,
+          "question": "ما اللون تحت 600px؟",
+          "options": [
+            "lightgreen",
+            "bg-danger",
+            "bg-info",
+            "lightblue"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: lightblue."
+        },
+        {
+          "id": "bootstrap-3-05",
+          "lesson": 3,
+          "question": "عند 599px، ما اللون المتوقع؟",
+          "options": [
+            "lightblue",
+            "lightgreen",
+            "bg-success",
+            "لا يتغير"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: lightblue."
+        },
+        {
+          "id": "bootstrap-3-06",
+          "lesson": 3,
+          "question": "ما الرقم الذي يقترح التدريب تغييره إلى 800؟",
+          "options": [
+            "576",
+            "600",
+            "768",
+            "1200"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 600."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "النصوص والعناوين",
+      "questions": [
+        {
+          "id": "bootstrap-4-01",
+          "lesson": 4,
+          "question": "ما مستويات العناوين القياسية المعروضة؟",
+          "options": [
+            "h1 إلى h4",
+            "h1 إلى h6",
+            "h2 إلى h5",
+            "h3 إلى h6"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: h1 إلى h6."
+        },
+        {
+          "id": "bootstrap-4-02",
+          "lesson": 4,
+          "question": "كم مستوى Display heading في المثال؟",
+          "options": [
+            "ستة",
+            "ثلاثة",
+            "أربعة",
+            "خمسة"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أربعة."
+        },
+        {
+          "id": "bootstrap-4-03",
+          "lesson": 4,
+          "question": "ما آخر مستوى Display heading؟",
+          "options": [
+            "Display 6",
+            "Display 5",
+            "Display 3",
+            "Display 4"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Display 4."
+        },
+        {
+          "id": "bootstrap-4-04",
+          "lesson": 4,
+          "question": "أي عنصر يظلل كلمة وفق التدريب؟",
+          "options": [
+            "mark",
+            "small",
+            "abbr",
+            "h4"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: mark."
+        },
+        {
+          "id": "bootstrap-4-05",
+          "lesson": 4,
+          "question": "أي عنصر يظهر ضمن مجموعة small/mark/abbr؟",
+          "options": [
+            "button",
+            "abbr",
+            "card",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: abbr."
+        },
+        {
+          "id": "bootstrap-4-06",
+          "lesson": 4,
+          "question": "أي عنصر من المجموعة نفسها يظهر في الدرس؟",
+          "options": [
+            "navbar-toggler",
+            "progress-bar",
+            "small",
+            "page-item"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: small."
+        },
+        {
+          "id": "bootstrap-4-07",
+          "lesson": 4,
+          "question": "أي فئة عنوان تظهر في المثال؟",
+          "options": [
+            "display-6",
+            "text-muted",
+            "mark",
+            "h4"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: h4."
+        },
+        {
+          "id": "bootstrap-4-08",
+          "lesson": 4,
+          "question": "أي نص يتضمن Bootstrap؟",
+          "options": [
+            "أتعلم Bootstrap.",
+            "HTML لغة ترميز.",
+            "نتعلم معاً",
+            "محتوى HTML"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أتعلم Bootstrap.."
+        },
+        {
+          "id": "bootstrap-4-09",
+          "lesson": 4,
+          "question": "ماذا يطلب تدريب الطالب؟",
+          "options": [
+            "إنشاء جدول من ثلاثة صفوف",
+            "كتابة عنوان ونص ثانوي وتظليل كلمة",
+            "إضافة رابط رابع",
+            "إنشاء نموذج تسجيل"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: كتابة عنوان ونص ثانوي وتظليل كلمة."
+        },
+        {
+          "id": "bootstrap-4-10",
+          "lesson": 4,
+          "question": "أي مجموعة أسماء هي Display headings؟",
+          "options": [
+            "display-1 إلى display-6",
+            "h1 إلى h4",
+            "display-1 إلى display-4",
+            "small وmark وabbr"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: display-1 إلى display-4."
+        },
+        {
+          "id": "bootstrap-4-11",
+          "lesson": 4,
+          "question": "أي نص يرد مثالاً للاختصار؟",
+          "options": [
+            "رسائل جديد",
+            "عمر والخليل",
+            "محتوى CSS",
+            "HTML لغة ترميز."
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: HTML لغة ترميز.."
+        },
+        {
+          "id": "bootstrap-4-12",
+          "lesson": 4,
+          "question": "كم مستوى عنوان HTML قياسي؟",
+          "options": [
+            "ستة",
+            "أربعة",
+            "خمسة",
+            "ثلاثة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: ستة."
+        },
+        {
+          "id": "bootstrap-4-13",
+          "lesson": 4,
+          "question": "أي عنصر من h1 إلى h6 هو المستوى السادس؟",
+          "options": [
+            "h4",
+            "h6",
+            "h2",
+            "h1"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: h6."
+        },
+        {
+          "id": "bootstrap-4-14",
+          "lesson": 4,
+          "question": "أي عنصر من h1 إلى h6 هو المستوى الأول؟",
+          "options": [
+            "h6",
+            "h4",
+            "h1",
+            "h5"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: h1."
+        },
+        {
+          "id": "bootstrap-4-15",
+          "lesson": 4,
+          "question": "ما العنصر الذي يعرض نصاً صغيراً ضمن موضوع الدرس؟",
+          "options": [
+            "mark",
+            "abbr",
+            "h1",
+            "small"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: small."
+        },
+        {
+          "id": "bootstrap-4-16",
+          "lesson": 4,
+          "question": "ما العنصر الذي يمثل اختصار HTML في المثال؟",
+          "options": [
+            "abbr",
+            "small",
+            "mark",
+            "h4"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: abbr."
+        },
+        {
+          "id": "bootstrap-4-17",
+          "lesson": 4,
+          "question": "أي مستوى يأتي بعد Display 2؟",
+          "options": [
+            "Display 1",
+            "Display 3",
+            "Display 4",
+            "Display 6"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: Display 3."
+        },
+        {
+          "id": "bootstrap-4-18",
+          "lesson": 4,
+          "question": "ما العبارة التي يطلب التدريب تظليلها؟",
+          "options": [
+            "عنوان كامل",
+            "فقرة كاملة",
+            "كلمة واحدة",
+            "رابط"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: كلمة واحدة."
+        },
+        {
+          "id": "bootstrap-4-19",
+          "lesson": 4,
+          "question": "ما نوع النص المصاحب للعنوان في التدريب؟",
+          "options": [
+            "رابط صفحة",
+            "شارة عددية",
+            "محتوى قابل للطي",
+            "نص ثانوي"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: نص ثانوي."
+        },
+        {
+          "id": "bootstrap-4-20",
+          "lesson": 4,
+          "question": "أي نص وارد كمثال على HTML؟",
+          "options": [
+            "HTML لغة ترميز.",
+            "أتعلم Bootstrap.",
+            "نتعلم في المدرسة كل يوم.",
+            "تواصل: school@example.com"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: HTML لغة ترميز.."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ألوان النصوص والخلفيات",
+      "questions": [
+        {
+          "id": "bootstrap-5-01",
+          "lesson": 5,
+          "question": "أي فئة تمثل النص قليل الأهمية؟",
+          "options": [
+            "text-primary",
+            "bg-muted",
+            "text-muted",
+            "alert-muted"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-muted."
+        },
+        {
+          "id": "bootstrap-5-02",
+          "lesson": 5,
+          "question": "ما فئة النص الأساسي؟",
+          "options": [
+            "bg-primary",
+            "text-success",
+            "text-info",
+            "text-primary"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-primary."
+        },
+        {
+          "id": "bootstrap-5-03",
+          "lesson": 5,
+          "question": "ما فئة نص النجاح؟",
+          "options": [
+            "text-success",
+            "bg-success",
+            "text-warning",
+            "text-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-success."
+        },
+        {
+          "id": "bootstrap-5-04",
+          "lesson": 5,
+          "question": "ما فئة نص المعلومات؟",
+          "options": [
+            "bg-info",
+            "text-info",
+            "text-primary",
+            "text-danger"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-info."
+        },
+        {
+          "id": "bootstrap-5-05",
+          "lesson": 5,
+          "question": "ما فئة نص التحذير؟",
+          "options": [
+            "bg-warning",
+            "text-success",
+            "text-warning",
+            "text-muted"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-warning."
+        },
+        {
+          "id": "bootstrap-5-06",
+          "lesson": 5,
+          "question": "ما فئة نص الخطر؟",
+          "options": [
+            "bg-danger",
+            "text-warning",
+            "text-info",
+            "text-danger"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-danger."
+        },
+        {
+          "id": "bootstrap-5-07",
+          "lesson": 5,
+          "question": "ما فئة خلفية النجاح؟",
+          "options": [
+            "bg-success",
+            "text-success",
+            "bg-warning",
+            "bg-info"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-success."
+        },
+        {
+          "id": "bootstrap-5-08",
+          "lesson": 5,
+          "question": "ما فئة خلفية المعلومات؟",
+          "options": [
+            "text-info",
+            "bg-info",
+            "bg-primary",
+            "bg-danger"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-info."
+        },
+        {
+          "id": "bootstrap-5-09",
+          "lesson": 5,
+          "question": "ما فئة خلفية التحذير؟",
+          "options": [
+            "text-warning",
+            "bg-success",
+            "bg-warning",
+            "bg-danger"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-warning."
+        },
+        {
+          "id": "bootstrap-5-10",
+          "lesson": 5,
+          "question": "ما فئة خلفية الخطر؟",
+          "options": [
+            "text-danger",
+            "bg-info",
+            "bg-primary",
+            "bg-danger"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-danger."
+        },
+        {
+          "id": "bootstrap-5-11",
+          "lesson": 5,
+          "question": "ما الفئة النصية البيضاء في أمثلة الخلفيات؟",
+          "options": [
+            "text-white",
+            "text-dark",
+            "text-muted",
+            "text-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-white."
+        },
+        {
+          "id": "bootstrap-5-12",
+          "lesson": 5,
+          "question": "ما الفئة النصية الداكنة الظاهرة؟",
+          "options": [
+            "text-white",
+            "text-dark",
+            "text-primary",
+            "text-info"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: text-dark."
+        },
+        {
+          "id": "bootstrap-5-13",
+          "lesson": 5,
+          "question": "ما فئة الخلفية الأساسية؟",
+          "options": [
+            "text-primary",
+            "bg-success",
+            "bg-primary",
+            "text-danger"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: bg-primary."
+        },
+        {
+          "id": "bootstrap-5-14",
+          "lesson": 5,
+          "question": "ما زوج الفئات الذي يميز النص والخلفية؟",
+          "options": [
+            "text-info وtext-warning",
+            "bg-danger وbg-primary",
+            "text-muted وtext-primary",
+            "text-success وbg-success"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: text-success وbg-success."
+        },
+        {
+          "id": "bootstrap-5-15",
+          "lesson": 5,
+          "question": "أي لون نص أقل أهمية وفق قائمة الدرس؟",
+          "options": [
+            "text-muted",
+            "text-danger",
+            "text-warning",
+            "text-info"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: text-muted."
+        },
+        {
+          "id": "bootstrap-5-16",
+          "lesson": 5,
+          "question": "ما عدد ألوان النص الدلالية المذكورة دون muted؟",
+          "options": [
+            "أربعة",
+            "خمسة",
+            "ستة",
+            "ثلاثة"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: خمسة."
+        },
+        {
+          "id": "bootstrap-5-17",
+          "lesson": 5,
+          "question": "ما عنوان مجموعة فئات bg-primary وbg-success؟",
+          "options": [
+            "ألوان النصوص",
+            "رسائل التحذير",
+            "ألوان الخلفيات",
+            "ألوان الجداول"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: ألوان الخلفيات."
+        },
+        {
+          "id": "bootstrap-5-18",
+          "lesson": 5,
+          "question": "ما عنوان مجموعة text-primary وtext-danger؟",
+          "options": [
+            "ألوان الخلفيات",
+            "أشرطة التقدم",
+            "الشارات",
+            "ألوان النصوص"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: ألوان النصوص."
+        },
+        {
+          "id": "bootstrap-5-19",
+          "lesson": 5,
+          "question": "أي فئة خلفية تتوافق مع لون النص warning؟",
+          "options": [
+            "bg-warning",
+            "bg-danger",
+            "bg-info",
+            "bg-success"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: bg-warning."
+        },
+        {
+          "id": "bootstrap-5-20",
+          "lesson": 5,
+          "question": "أي فئة نصية تتوافق مع خلفية danger؟",
+          "options": [
+            "text-info",
+            "text-danger",
+            "text-primary",
+            "text-muted"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: text-danger."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "رسائل التحذير Alerts",
+      "questions": [
+        {
+          "id": "bootstrap-6-01",
+          "lesson": 6,
+          "question": "ما الفئة الأساسية للتنبيه؟",
+          "options": [
+            "badge",
+            "progress",
+            "card",
+            "alert"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert."
+        },
+        {
+          "id": "bootstrap-6-02",
+          "lesson": 6,
+          "question": "ما تركيبة تنبيه النجاح؟",
+          "options": [
+            "alert alert-success",
+            "alert alert-danger",
+            "alert alert-info",
+            "btn btn-success"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert alert-success."
+        },
+        {
+          "id": "bootstrap-6-03",
+          "lesson": 6,
+          "question": "ما تركيبة تنبيه المعلومات؟",
+          "options": [
+            "alert alert-warning",
+            "alert alert-info",
+            "alert alert-success",
+            "text-info"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert alert-info."
+        },
+        {
+          "id": "bootstrap-6-04",
+          "lesson": 6,
+          "question": "ما تركيبة تنبيه التحذير؟",
+          "options": [
+            "alert alert-danger",
+            "alert alert-info",
+            "alert alert-warning",
+            "bg-warning"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert alert-warning."
+        },
+        {
+          "id": "bootstrap-6-05",
+          "lesson": 6,
+          "question": "ما تركيبة تنبيه الخطر؟",
+          "options": [
+            "alert alert-success",
+            "alert alert-warning",
+            "text-danger",
+            "alert alert-danger"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert alert-danger."
+        },
+        {
+          "id": "bootstrap-6-06",
+          "lesson": 6,
+          "question": "كم نوع تنبيه تعرض الصفحة؟",
+          "options": [
+            "أربعة",
+            "خمسة",
+            "ثلاثة",
+            "ستة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أربعة."
+        },
+        {
+          "id": "bootstrap-6-07",
+          "lesson": 6,
+          "question": "ما المطلوب في التدريب؟",
+          "options": [
+            "زر كبير وزر صغير",
+            "رسالة نجاح ورسالة خطأ",
+            "تنبيه قابل للطي",
+            "شارة عنوان"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: رسالة نجاح ورسالة خطأ."
+        },
+        {
+          "id": "bootstrap-6-08",
+          "lesson": 6,
+          "question": "أي فئة غير موجودة في أمثلة التنبيه؟",
+          "options": [
+            "alert-success",
+            "alert-info",
+            "alert-primary",
+            "alert-danger"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: alert-primary."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "الجداول",
+      "questions": [
+        {
+          "id": "bootstrap-7-01",
+          "lesson": 7,
+          "question": "ما الفئة الأساسية للجدول؟",
+          "options": [
+            "table",
+            "table-grid",
+            "grid-table",
+            "row"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table."
+        },
+        {
+          "id": "bootstrap-7-02",
+          "lesson": 7,
+          "question": "أي فئة تضيف صفوفاً متناوبة؟",
+          "options": [
+            "table-bordered",
+            "table-striped",
+            "table-hover",
+            "table-dark"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-striped."
+        },
+        {
+          "id": "bootstrap-7-03",
+          "lesson": 7,
+          "question": "أي فئة تضيف حدوداً؟",
+          "options": [
+            "table-striped",
+            "table-borderless",
+            "table-bordered",
+            "table-active"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-bordered."
+        },
+        {
+          "id": "bootstrap-7-04",
+          "lesson": 7,
+          "question": "أي فئة تتفاعل مع مرور المؤشر؟",
+          "options": [
+            "table-striped",
+            "table-dark",
+            "table-responsive",
+            "table-hover"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-hover."
+        },
+        {
+          "id": "bootstrap-7-05",
+          "lesson": 7,
+          "question": "أي فئة تعطي مظهراً داكناً؟",
+          "options": [
+            "table-dark",
+            "table-bordered",
+            "table-striped",
+            "table-borderless"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-dark."
+        },
+        {
+          "id": "bootstrap-7-06",
+          "lesson": 7,
+          "question": "أي فئة تزيل الحدود؟",
+          "options": [
+            "table-bordered",
+            "table-borderless",
+            "table-hover",
+            "table-active"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-borderless."
+        },
+        {
+          "id": "bootstrap-7-07",
+          "lesson": 7,
+          "question": "ما فئة الجدول المتجاوب؟",
+          "options": [
+            "table-hover",
+            "table-dark",
+            "table-responsive",
+            "table-striped"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-responsive."
+        },
+        {
+          "id": "bootstrap-7-08",
+          "lesson": 7,
+          "question": "ما عناوين أعمدة جدول الأشخاص؟",
+          "options": [
+            "الدولة والعاصمة والقارة",
+            "الاسم والعمر والصف",
+            "المنتج والسعر والعدد",
+            "الاسم والمدينة والبريد الإلكتروني"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الاسم والمدينة والبريد الإلكتروني."
+        },
+        {
+          "id": "bootstrap-7-09",
+          "lesson": 7,
+          "question": "أي مدينة لعمر؟",
+          "options": [
+            "الخليل",
+            "جنين",
+            "رام الله",
+            "طولكرم"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الخليل."
+        },
+        {
+          "id": "bootstrap-7-10",
+          "lesson": 7,
+          "question": "أي بريد لعلي؟",
+          "options": [
+            "omar@example.com",
+            "ali@example.com",
+            "lina@example.com",
+            "sara@example.com"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: ali@example.com."
+        },
+        {
+          "id": "bootstrap-7-11",
+          "lesson": 7,
+          "question": "أي مدينة للينا؟",
+          "options": [
+            "جنين",
+            "الخليل",
+            "رام الله",
+            "نابلس"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: رام الله."
+        },
+        {
+          "id": "bootstrap-7-12",
+          "lesson": 7,
+          "question": "من ترتبط بطولكرم؟",
+          "options": [
+            "علي",
+            "عمر",
+            "محمد",
+            "سارة"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: سارة."
+        },
+        {
+          "id": "bootstrap-7-13",
+          "lesson": 7,
+          "question": "أي بريد لمحمد؟",
+          "options": [
+            "m@example.com",
+            "sara@example.com",
+            "ali@example.com",
+            "omar@example.com"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: m@example.com."
+        },
+        {
+          "id": "bootstrap-7-14",
+          "lesson": 7,
+          "question": "ما عاصمة المغرب في الجدول؟",
+          "options": [
+            "القدس",
+            "الرباط",
+            "مدينة الكويت",
+            "نابلس"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الرباط."
+        },
+        {
+          "id": "bootstrap-7-15",
+          "lesson": 7,
+          "question": "ما عاصمة الكويت؟",
+          "options": [
+            "الرباط",
+            "القدس",
+            "مدينة الكويت",
+            "الخليل"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: مدينة الكويت."
+        },
+        {
+          "id": "bootstrap-7-16",
+          "lesson": 7,
+          "question": "أي دولة عاصمتها القدس؟",
+          "options": [
+            "المغرب",
+            "الكويت",
+            "الأردن",
+            "فلسطين"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: فلسطين."
+        },
+        {
+          "id": "bootstrap-7-17",
+          "lesson": 7,
+          "question": "ما الفئة المعروضة لصف نشط؟",
+          "options": [
+            "table-active",
+            "table-responsive",
+            "table-borderless",
+            "table-hover"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-active."
+        },
+        {
+          "id": "bootstrap-7-18",
+          "lesson": 7,
+          "question": "ما زوج الفئات المقترح جمعهما؟",
+          "options": [
+            "table-dark وtable-borderless",
+            "table-striped وtable-hover",
+            "table-info وalert-info",
+            "table-responsive وbadge"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: table-striped وtable-hover."
+        },
+        {
+          "id": "bootstrap-7-19",
+          "lesson": 7,
+          "question": "ما المطلوب في تدريب الطالب؟",
+          "options": [
+            "جدول من ثلاثة أعمدة فقط",
+            "رابط رابع",
+            "جدول علامات بثلاثة صفوف",
+            "خلفية صفحة"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: جدول علامات بثلاثة صفوف."
+        },
+        {
+          "id": "bootstrap-7-20",
+          "lesson": 7,
+          "question": "ما نظام الحكم المذكور للكويت؟",
+          "options": [
+            "ملكي",
+            "رئاسي",
+            "جمهوري",
+            "أميري"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أميري."
+        },
+        {
+          "id": "bootstrap-7-21",
+          "lesson": 7,
+          "question": "أي اسم يرد في جدول الأشخاص مع جنين؟",
+          "options": [
+            "علي",
+            "عمر",
+            "لينا",
+            "سارة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: علي."
+        },
+        {
+          "id": "bootstrap-7-22",
+          "lesson": 7,
+          "question": "أي مدينة مرتبطة بعلي؟",
+          "options": [
+            "الخليل",
+            "جنين",
+            "رام الله",
+            "طولكرم"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: جنين."
+        },
+        {
+          "id": "bootstrap-7-23",
+          "lesson": 7,
+          "question": "أي اسم يرتبط بنابلس؟",
+          "options": [
+            "سارة",
+            "علي",
+            "محمد",
+            "لينا"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: محمد."
+        },
+        {
+          "id": "bootstrap-7-24",
+          "lesson": 7,
+          "question": "أي فئة تلوين صف مذكورة ضمن أمثلة الجدول؟",
+          "options": [
+            "badge-success",
+            "alert-success",
+            "text-success",
+            "table-success"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: table-success."
+        },
+        {
+          "id": "bootstrap-7-25",
+          "lesson": 7,
+          "question": "أي فئة تلوين صف للمعلومات؟",
+          "options": [
+            "table-info",
+            "table-primary",
+            "table-dark",
+            "table-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: table-info."
+        },
+        {
+          "id": "bootstrap-7-26",
+          "lesson": 7,
+          "question": "أي فئة تلوين صف للتحذير؟",
+          "options": [
+            "table-success",
+            "table-warning",
+            "table-hover",
+            "table-striped"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: table-warning."
+        },
+        {
+          "id": "bootstrap-7-27",
+          "lesson": 7,
+          "question": "أي فئة تلوين صف للخطر؟",
+          "options": [
+            "table-info",
+            "table-dark",
+            "table-danger",
+            "table-active"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: table-danger."
+        },
+        {
+          "id": "bootstrap-7-28",
+          "lesson": 7,
+          "question": "ما قارة فلسطين في جدول الدول؟",
+          "options": [
+            "أفريقيا",
+            "أوروبا",
+            "أمريكا",
+            "آسيا"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: آسيا."
+        },
+        {
+          "id": "bootstrap-7-29",
+          "lesson": 7,
+          "question": "ما قارة المغرب في الجدول؟",
+          "options": [
+            "أفريقيا",
+            "آسيا",
+            "أوروبا",
+            "أمريكا"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: أفريقيا."
+        },
+        {
+          "id": "bootstrap-7-30",
+          "lesson": 7,
+          "question": "ما نظام الحكم المذكور لفلسطين؟",
+          "options": [
+            "ملكي",
+            "رئاسي",
+            "أميري",
+            "جمهوري"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: رئاسي."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "النماذج",
+      "questions": [
+        {
+          "id": "bootstrap-8-01",
+          "lesson": 8,
+          "question": "ما فئة مجموعة عناصر النموذج؟",
+          "options": [
+            "form-check",
+            "form-group",
+            "input-group",
+            "form-inline"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-group."
+        },
+        {
+          "id": "bootstrap-8-02",
+          "lesson": 8,
+          "question": "ما فئة حقل النص؟",
+          "options": [
+            "form-text",
+            "form-check-input",
+            "form-control",
+            "btn-primary"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-control."
+        },
+        {
+          "id": "bootstrap-8-03",
+          "lesson": 8,
+          "question": "ما فئة حقل الملف؟",
+          "options": [
+            "form-control",
+            "form-text",
+            "form-check-label",
+            "form-control-file"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-control-file."
+        },
+        {
+          "id": "bootstrap-8-04",
+          "lesson": 8,
+          "question": "ما فئة النص المساعد؟",
+          "options": [
+            "form-text",
+            "form-control-file",
+            "form-check",
+            "input-group-text"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-text."
+        },
+        {
+          "id": "bootstrap-8-05",
+          "lesson": 8,
+          "question": "ما الفئة الخاصة بمربع التحقق؟",
+          "options": [
+            "form-group",
+            "form-check",
+            "form-inline",
+            "input-group"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-check."
+        },
+        {
+          "id": "bootstrap-8-06",
+          "lesson": 8,
+          "question": "ما فئة عنصر checkbox أو radio؟",
+          "options": [
+            "form-check-label",
+            "form-control",
+            "form-check-input",
+            "form-text"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-check-input."
+        },
+        {
+          "id": "bootstrap-8-07",
+          "lesson": 8,
+          "question": "ما فئة التسمية للـ checkbox أو radio؟",
+          "options": [
+            "form-check-input",
+            "form-control-file",
+            "input-group-prepend",
+            "form-check-label"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-check-label."
+        },
+        {
+          "id": "bootstrap-8-08",
+          "lesson": 8,
+          "question": "ما اسم النموذج الذي يرتب الحقول عمودياً؟",
+          "options": [
+            "النموذج المكدّس",
+            "النموذج السطري",
+            "Input group",
+            "قوائم الاختيار"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: النموذج المكدّس."
+        },
+        {
+          "id": "bootstrap-8-09",
+          "lesson": 8,
+          "question": "ما الحقلان في النموذج المكدّس؟",
+          "options": [
+            "الاسم والعمر",
+            "البريد الإلكتروني وكلمة المرور",
+            "المدينة والبريد",
+            "اسم المستخدم والهوايات"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: البريد الإلكتروني وكلمة المرور."
+        },
+        {
+          "id": "bootstrap-8-10",
+          "lesson": 8,
+          "question": "ما تسمية مربع الاختيار؟",
+          "options": [
+            "إرسال",
+            "معطل",
+            "تذكرني",
+            "اختيار معطل"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: تذكرني."
+        },
+        {
+          "id": "bootstrap-8-11",
+          "lesson": 8,
+          "question": "ما الاسم الظاهر للنموذج السطري؟",
+          "options": [
+            "خيارات معطلة فقط",
+            "قائمة دول",
+            "علامات تبويب",
+            "الاسم وكلمة المرور وإرسال"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الاسم وكلمة المرور وإرسال."
+        },
+        {
+          "id": "bootstrap-8-12",
+          "lesson": 8,
+          "question": "ما خيارات checkbox؟",
+          "options": [
+            "HTML وCSS وJS",
+            "HTML وBootstrap وPHP",
+            "CSS وPython وJS",
+            "HTML وCSS وSQL"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: HTML وCSS وJS."
+        },
+        {
+          "id": "bootstrap-8-13",
+          "lesson": 8,
+          "question": "ما خيارا radio؟",
+          "options": [
+            "أول ابتدائي وثاني ابتدائي",
+            "أول ثانوي وثاني ثانوي",
+            "10-15 و16-20",
+            "HTML وCSS"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أول ثانوي وثاني ثانوي."
+        },
+        {
+          "id": "bootstrap-8-14",
+          "lesson": 8,
+          "question": "ما اختصار اختيار عدة عناصر؟",
+          "options": [
+            "Alt / Tab",
+            "Shift / Enter",
+            "Ctrl / Shift",
+            "Ctrl / Alt"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Ctrl / Shift."
+        },
+        {
+          "id": "bootstrap-8-15",
+          "lesson": 8,
+          "question": "ما فئتا أحجام الحقول؟",
+          "options": [
+            "form-control-xs وform-control-xl",
+            "input-sm وinput-lg",
+            "form-sm وform-lg",
+            "form-control-sm وform-control-lg"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: form-control-sm وform-control-lg."
+        },
+        {
+          "id": "bootstrap-8-16",
+          "lesson": 8,
+          "question": "ما فئة مجموعة الإدخال؟",
+          "options": [
+            "input-group",
+            "form-group",
+            "form-inline",
+            "form-check"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: input-group."
+        },
+        {
+          "id": "bootstrap-8-17",
+          "lesson": 8,
+          "question": "أي فئة تظهر حول الرمز @؟",
+          "options": [
+            "form-text",
+            "input-group-text",
+            "form-control-file",
+            "btn"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: input-group-text."
+        },
+        {
+          "id": "bootstrap-8-18",
+          "lesson": 8,
+          "question": "ما الفئة المستخدمة لبداية مجموعة الإدخال؟",
+          "options": [
+            "input-group-append",
+            "form-check-input",
+            "input-group-prepend",
+            "form-control-sm"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: input-group-prepend."
+        },
+        {
+          "id": "bootstrap-8-19",
+          "lesson": 8,
+          "question": "ما الفئة المستخدمة لنهاية مجموعة الإدخال؟",
+          "options": [
+            "input-group-prepend",
+            "form-group",
+            "form-text",
+            "input-group-append"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: input-group-append."
+        },
+        {
+          "id": "bootstrap-8-20",
+          "lesson": 8,
+          "question": "ما المطلوب في نموذج تدريب الطالب؟",
+          "options": [
+            "تسجيل طالب بالاسم والبريد والصف والهوايات",
+            "تسجيل دخول فقط",
+            "جدول علامات",
+            "شريط تنقل"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: تسجيل طالب بالاسم والبريد والصف والهوايات."
+        },
+        {
+          "id": "bootstrap-8-21",
+          "lesson": 8,
+          "question": "ما نوع قائمة الاختيار الأولى؟",
+          "options": [
+            "عدة عناصر",
+            "عنصر واحد",
+            "عنصر معطل",
+            "راديو معطل"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: عنصر واحد."
+        },
+        {
+          "id": "bootstrap-8-22",
+          "lesson": 8,
+          "question": "ما المفتاحان المذكوران لاختيار عدة عناصر؟",
+          "options": [
+            "Alt وTab",
+            "Shift وEnter",
+            "Ctrl وShift",
+            "Ctrl وAlt"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: Ctrl وShift."
+        },
+        {
+          "id": "bootstrap-8-23",
+          "lesson": 8,
+          "question": "ما اسم حقل المستخدم في النشاط؟",
+          "options": [
+            "EmailAddress",
+            "Password",
+            "StudentName",
+            "UserName"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: UserName."
+        },
+        {
+          "id": "bootstrap-8-24",
+          "lesson": 8,
+          "question": "ما الخيار الأول في قائمة الفئة العمرية؟",
+          "options": [
+            "10-15",
+            "16-20",
+            "21-25",
+            "26-30"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: 10-15."
+        },
+        {
+          "id": "bootstrap-8-25",
+          "lesson": 8,
+          "question": "ما الخيار الأخير في قائمة الفئة العمرية؟",
+          "options": [
+            "10-15",
+            "26-30",
+            "16-20",
+            "21-25"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: 26-30."
+        },
+        {
+          "id": "bootstrap-8-26",
+          "lesson": 8,
+          "question": "ما الهواية المذكورة بجانب الإنترنت؟",
+          "options": [
+            "القراءة",
+            "الرسم",
+            "السباحة",
+            "كرة القدم"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: السباحة."
+        },
+        {
+          "id": "bootstrap-8-27",
+          "lesson": 8,
+          "question": "أي عنصرين معطلين تعرضهما الصفحة؟",
+          "options": [
+            "زرين كبيرين",
+            "صورتين",
+            "جدولين",
+            "اختيار وراديو"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: اختيار وراديو."
+        },
+        {
+          "id": "bootstrap-8-28",
+          "lesson": 8,
+          "question": "ما الرمز الظاهر في مجموعة البريد؟",
+          "options": [
+            "@",
+            "&",
+            "#",
+            "%"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: @."
+        },
+        {
+          "id": "bootstrap-8-29",
+          "lesson": 8,
+          "question": "أي فئة تظهر على حقل الإدخال الصغير؟",
+          "options": [
+            "form-control-lg",
+            "form-control-sm",
+            "form-control-file",
+            "form-text"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: form-control-sm."
+        },
+        {
+          "id": "bootstrap-8-30",
+          "lesson": 8,
+          "question": "أي فئة تظهر على حقل الإدخال الكبير؟",
+          "options": [
+            "form-control-sm",
+            "form-check-input",
+            "form-control-lg",
+            "input-group-text"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: form-control-lg."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "الأزرار",
+      "questions": [
+        {
+          "id": "bootstrap-9-01",
+          "lesson": 9,
+          "question": "ما الفئة الأساسية للزر؟",
+          "options": [
+            "button",
+            "badge",
+            "btn",
+            "nav-link"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn."
+        },
+        {
+          "id": "bootstrap-9-02",
+          "lesson": 9,
+          "question": "ما تركيبة زر primary؟",
+          "options": [
+            "btn btn-outline-primary",
+            "badge badge-primary",
+            "alert alert-primary",
+            "btn btn-primary"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn btn-primary."
+        },
+        {
+          "id": "bootstrap-9-03",
+          "lesson": 9,
+          "question": "ما فئة الزر المفرغ primary؟",
+          "options": [
+            "btn-outline-primary",
+            "btn-primary",
+            "btn-outline-success",
+            "btn-link"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-outline-primary."
+        },
+        {
+          "id": "bootstrap-9-04",
+          "lesson": 9,
+          "question": "ما فئة زر success؟",
+          "options": [
+            "table-success",
+            "btn-success",
+            "alert-success",
+            "badge-success"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-success."
+        },
+        {
+          "id": "bootstrap-9-05",
+          "lesson": 9,
+          "question": "ما فئة زر info؟",
+          "options": [
+            "btn-warning",
+            "btn-dark",
+            "btn-info",
+            "btn-link"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-info."
+        },
+        {
+          "id": "bootstrap-9-06",
+          "lesson": 9,
+          "question": "ما فئة زر الرابط؟",
+          "options": [
+            "nav-link",
+            "btn-light",
+            "btn-outline-dark",
+            "btn-link"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-link."
+        },
+        {
+          "id": "bootstrap-9-07",
+          "lesson": 9,
+          "question": "ما فئة الزر الكبير؟",
+          "options": [
+            "btn-lg",
+            "btn-sm",
+            "btn-block",
+            "btn-md"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-lg."
+        },
+        {
+          "id": "bootstrap-9-08",
+          "lesson": 9,
+          "question": "ما فئة الزر الصغير؟",
+          "options": [
+            "btn-lg",
+            "btn-sm",
+            "btn-block",
+            "btn-xs"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-sm."
+        },
+        {
+          "id": "bootstrap-9-09",
+          "lesson": 9,
+          "question": "ما فئة الزر كامل العرض؟",
+          "options": [
+            "btn-lg",
+            "btn-sm",
+            "btn-block",
+            "btn-link"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-block."
+        },
+        {
+          "id": "bootstrap-9-10",
+          "lesson": 9,
+          "question": "ما فئة المؤشر الدوار؟",
+          "options": [
+            "spinner-grow",
+            "progress-bar",
+            "badge-pill",
+            "spinner-border"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: spinner-border."
+        },
+        {
+          "id": "bootstrap-9-11",
+          "lesson": 9,
+          "question": "ما فئة المؤشر الدوار الصغير؟",
+          "options": [
+            "spinner-border-sm",
+            "spinner-sm",
+            "btn-sm",
+            "progress-sm"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: spinner-border-sm."
+        },
+        {
+          "id": "bootstrap-9-12",
+          "lesson": 9,
+          "question": "ما النص المرافق للمؤشر؟",
+          "options": [
+            "إرسال",
+            "جاري التحميل",
+            "تحميل ملف",
+            "انتظر"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: جاري التحميل."
+        },
+        {
+          "id": "bootstrap-9-13",
+          "lesson": 9,
+          "question": "ما الفئة المفرغة لزر النجاح؟",
+          "options": [
+            "btn-success",
+            "btn-outline-warning",
+            "btn-outline-success",
+            "btn-outline-primary"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-outline-success."
+        },
+        {
+          "id": "bootstrap-9-14",
+          "lesson": 9,
+          "question": "ما الفئة المفرغة لزر الخطر؟",
+          "options": [
+            "btn-danger",
+            "btn-outline-dark",
+            "btn-outline-info",
+            "btn-outline-danger"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-outline-danger."
+        },
+        {
+          "id": "bootstrap-9-15",
+          "lesson": 9,
+          "question": "أي لون من ألوان الأزرار العادية يظهر؟",
+          "options": [
+            "btn-secondary",
+            "table-secondary",
+            "alert-secondary",
+            "badge-secondary"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-secondary."
+        },
+        {
+          "id": "bootstrap-9-16",
+          "lesson": 9,
+          "question": "أي فئة زر عادي داكن؟",
+          "options": [
+            "btn-outline-dark",
+            "btn-dark",
+            "text-dark",
+            "badge-dark"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-dark."
+        },
+        {
+          "id": "bootstrap-9-17",
+          "lesson": 9,
+          "question": "ما الذي يطلبه تدريب الطالب؟",
+          "options": [
+            "فتح وإغلاق وطباعة",
+            "نسخ ولصق وحفظ",
+            "أزرار إضافة وتعديل وحذف",
+            "سابق وتالٍ ورئيسية"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أزرار إضافة وتعديل وحذف."
+        },
+        {
+          "id": "bootstrap-9-18",
+          "lesson": 9,
+          "question": "ما فئة زر outline فاتح؟",
+          "options": [
+            "btn-light",
+            "text-light",
+            "bg-light",
+            "btn-outline-light"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-outline-light."
+        },
+        {
+          "id": "bootstrap-9-19",
+          "lesson": 9,
+          "question": "ما فئة زر secondary المفرغ؟",
+          "options": [
+            "btn-outline-secondary",
+            "btn-secondary",
+            "btn-outline-info",
+            "btn-link"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-outline-secondary."
+        },
+        {
+          "id": "bootstrap-9-20",
+          "lesson": 9,
+          "question": "ما فئة زر info المفرغ؟",
+          "options": [
+            "btn-info",
+            "btn-outline-info",
+            "btn-outline-warning",
+            "btn-outline-dark"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-outline-info."
+        },
+        {
+          "id": "bootstrap-9-21",
+          "lesson": 9,
+          "question": "ما فئة زر warning المفرغ؟",
+          "options": [
+            "btn-warning",
+            "btn-outline-primary",
+            "btn-outline-warning",
+            "btn-outline-light"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-outline-warning."
+        },
+        {
+          "id": "bootstrap-9-22",
+          "lesson": 9,
+          "question": "ما فئة زر dark المفرغ؟",
+          "options": [
+            "btn-dark",
+            "btn-outline-light",
+            "btn-outline-info",
+            "btn-outline-dark"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-outline-dark."
+        },
+        {
+          "id": "bootstrap-9-23",
+          "lesson": 9,
+          "question": "ما فئة زر light المفرغ؟",
+          "options": [
+            "btn-outline-light",
+            "btn-light",
+            "btn-outline-dark",
+            "btn-outline-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-outline-light."
+        },
+        {
+          "id": "bootstrap-9-24",
+          "lesson": 9,
+          "question": "أي فئة زر عادي للخطر؟",
+          "options": [
+            "btn-outline-danger",
+            "btn-danger",
+            "alert-danger",
+            "badge-danger"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-danger."
+        },
+        {
+          "id": "bootstrap-9-25",
+          "lesson": 9,
+          "question": "أي فئة زر عادي للتحذير؟",
+          "options": [
+            "btn-outline-warning",
+            "table-warning",
+            "btn-warning",
+            "bg-warning"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-warning."
+        },
+        {
+          "id": "bootstrap-9-26",
+          "lesson": 9,
+          "question": "أي فئة زر عادي للون الفاتح؟",
+          "options": [
+            "btn-outline-light",
+            "text-light",
+            "bg-light",
+            "btn-light"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-light."
+        },
+        {
+          "id": "bootstrap-9-27",
+          "lesson": 9,
+          "question": "ما نوع الأزرار بعد العادية؟",
+          "options": [
+            "الأزرار المفرغة",
+            "أزرار التنقل",
+            "أزرار معطلة",
+            "أزرار الجداول"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: الأزرار المفرغة."
+        },
+        {
+          "id": "bootstrap-9-28",
+          "lesson": 9,
+          "question": "ما زوج الألوان لفئتي الزر العادي والمفرغ؟",
+          "options": [
+            "btn-dark وbadge-dark",
+            "btn-primary وbtn-outline-primary",
+            "alert-info وbtn-info",
+            "bg-success وtext-success"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: btn-primary وbtn-outline-primary."
+        },
+        {
+          "id": "bootstrap-9-29",
+          "lesson": 9,
+          "question": "أي تسمية تظهر على الزر الذي يوضح الحجم الكبير؟",
+          "options": [
+            "متوسط",
+            "صغير",
+            "كبير",
+            "كامل العرض"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: كبير."
+        },
+        {
+          "id": "bootstrap-9-30",
+          "lesson": 9,
+          "question": "أي تسمية تظهر لزر العرض الكامل؟",
+          "options": [
+            "كبير",
+            "متوسط",
+            "صغير",
+            "كامل العرض"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: كامل العرض."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "الصور",
+      "questions": [
+        {
+          "id": "bootstrap-10-01",
+          "lesson": 10,
+          "question": "ما فئة الصورة المتجاوبة؟",
+          "options": [
+            "img-responsive",
+            "fluid-img",
+            "table-responsive",
+            "img-fluid"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: img-fluid."
+        },
+        {
+          "id": "bootstrap-10-02",
+          "lesson": 10,
+          "question": "ما فئة الزوايا المستديرة؟",
+          "options": [
+            "rounded",
+            "rounded-circle",
+            "img-thumbnail",
+            "float-right"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: rounded."
+        },
+        {
+          "id": "bootstrap-10-03",
+          "lesson": 10,
+          "question": "ما فئة الصورة الدائرية؟",
+          "options": [
+            "rounded",
+            "rounded-circle",
+            "img-fluid",
+            "img-thumbnail"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: rounded-circle."
+        },
+        {
+          "id": "bootstrap-10-04",
+          "lesson": 10,
+          "question": "ما فئة الصورة المصغرة؟",
+          "options": [
+            "rounded",
+            "rounded-circle",
+            "img-thumbnail",
+            "clearfix"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: img-thumbnail."
+        },
+        {
+          "id": "bootstrap-10-05",
+          "lesson": 10,
+          "question": "ما فئة المحاذاة لليمين؟",
+          "options": [
+            "float-left",
+            "mx-auto",
+            "img-fluid",
+            "float-right"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: float-right."
+        },
+        {
+          "id": "bootstrap-10-06",
+          "lesson": 10,
+          "question": "ما فئة المحاذاة لليسار؟",
+          "options": [
+            "float-left",
+            "float-right",
+            "d-block",
+            "rounded"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: float-left."
+        },
+        {
+          "id": "bootstrap-10-07",
+          "lesson": 10,
+          "question": "ما فئتا توسيط الصورة؟",
+          "options": [
+            "float-left وfloat-right",
+            "mx-auto وd-block",
+            "img-fluid وrounded",
+            "rounded-circle وimg-thumbnail"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: mx-auto وd-block."
+        },
+        {
+          "id": "bootstrap-10-08",
+          "lesson": 10,
+          "question": "ما موضوع آخر تعرضه الصفحة بجانب الأشكال؟",
+          "options": [
+            "ألوان الصفوف",
+            "قوائم الاختيار",
+            "محاذاة الصور",
+            "ترقيم الصفحات"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: محاذاة الصور."
+        },
+        {
+          "id": "bootstrap-10-09",
+          "lesson": 10,
+          "question": "ماذا يطلب التدريب؟",
+          "options": [
+            "تغيير صورة إلى جدول",
+            "إنشاء خمس صور",
+            "إضافة رابط",
+            "تغيير الفئات على صورة واحدة"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: تغيير الفئات على صورة واحدة."
+        },
+        {
+          "id": "bootstrap-10-10",
+          "lesson": 10,
+          "question": "أي فئة تظهر مع أمثلة محاذاة الصور؟",
+          "options": [
+            "clearfix",
+            "card-footer",
+            "form-inline",
+            "page-item"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: clearfix."
+        },
+        {
+          "id": "bootstrap-10-11",
+          "lesson": 10,
+          "question": "أي اسم موضوع يرد أولاً في درس الصور؟",
+          "options": [
+            "جدول متجاوب",
+            "صورة متجاوبة",
+            "قائمة أفقية",
+            "نموذج سطري"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: صورة متجاوبة."
+        },
+        {
+          "id": "bootstrap-10-12",
+          "lesson": 10,
+          "question": "أي فئة تمثل محاذاة إلى اليسار؟",
+          "options": [
+            "float-right",
+            "rounded",
+            "float-left",
+            "img-fluid"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: float-left."
+        },
+        {
+          "id": "bootstrap-10-13",
+          "lesson": 10,
+          "question": "أي فئة تمثل محاذاة إلى اليمين؟",
+          "options": [
+            "float-left",
+            "rounded-circle",
+            "img-thumbnail",
+            "float-right"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: float-right."
+        },
+        {
+          "id": "bootstrap-10-14",
+          "lesson": 10,
+          "question": "ما الفئة التي تتوسط الصورة مع d-block؟",
+          "options": [
+            "mx-auto",
+            "clearfix",
+            "img-fluid",
+            "float-left"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: mx-auto."
+        },
+        {
+          "id": "bootstrap-10-15",
+          "lesson": 10,
+          "question": "أي فئة تجعل الصورة كتلة؟",
+          "options": [
+            "float-right",
+            "d-block",
+            "rounded",
+            "img-thumbnail"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: d-block."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "البطاقات Cards",
+      "questions": [
+        {
+          "id": "bootstrap-11-01",
+          "lesson": 11,
+          "question": "ما الفئة الأساسية للبطاقة؟",
+          "options": [
+            "card",
+            "panel",
+            "box",
+            "container"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card."
+        },
+        {
+          "id": "bootstrap-11-02",
+          "lesson": 11,
+          "question": "ما فئة رأس البطاقة؟",
+          "options": [
+            "card-title",
+            "card-header",
+            "card-body",
+            "card-footer"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-header."
+        },
+        {
+          "id": "bootstrap-11-03",
+          "lesson": 11,
+          "question": "ما فئة جسم البطاقة؟",
+          "options": [
+            "card-header",
+            "card-footer",
+            "card-body",
+            "card-img-top"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-body."
+        },
+        {
+          "id": "bootstrap-11-04",
+          "lesson": 11,
+          "question": "ما فئة عنوان البطاقة؟",
+          "options": [
+            "card-text",
+            "card-body",
+            "card-header",
+            "card-title"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-title."
+        },
+        {
+          "id": "bootstrap-11-05",
+          "lesson": 11,
+          "question": "ما فئة نص البطاقة؟",
+          "options": [
+            "card-text",
+            "card-title",
+            "card-footer",
+            "card-img-bottom"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-text."
+        },
+        {
+          "id": "bootstrap-11-06",
+          "lesson": 11,
+          "question": "ما فئة الصورة أعلى البطاقة؟",
+          "options": [
+            "card-img-bottom",
+            "card-img-top",
+            "img-thumbnail",
+            "card-header"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-img-top."
+        },
+        {
+          "id": "bootstrap-11-07",
+          "lesson": 11,
+          "question": "ما فئة الصورة أسفل البطاقة؟",
+          "options": [
+            "card-img-top",
+            "card-footer",
+            "card-img-bottom",
+            "card-body"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-img-bottom."
+        },
+        {
+          "id": "bootstrap-11-08",
+          "lesson": 11,
+          "question": "من الطالب في البطاقة؟",
+          "options": [
+            "عمر",
+            "علي",
+            "محمد",
+            "أحمد"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أحمد."
+        },
+        {
+          "id": "bootstrap-11-09",
+          "lesson": 11,
+          "question": "ما وصف أحمد؟",
+          "options": [
+            "طالب في الصف الأول الثانوي.",
+            "طالب في الصف الثاني الثانوي.",
+            "معلم في المدرسة.",
+            "طالب في الجامعة."
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: طالب في الصف الأول الثانوي.."
+        },
+        {
+          "id": "bootstrap-11-10",
+          "lesson": 11,
+          "question": "ما نص زر البطاقة؟",
+          "options": [
+            "إرسال",
+            "المزيد",
+            "تعلم",
+            "الرئيسية"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: المزيد."
+        },
+        {
+          "id": "bootstrap-11-11",
+          "lesson": 11,
+          "question": "ما عنوان البطاقة التي تتناول البيئة؟",
+          "options": [
+            "الطالب",
+            "علم الصناعة",
+            "المدرسة",
+            "مدرستي"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: المدرسة."
+        },
+        {
+          "id": "bootstrap-11-12",
+          "lesson": 11,
+          "question": "أي فئة حد بلون النجاح؟",
+          "options": [
+            "border-primary",
+            "border-dark",
+            "border-light",
+            "border-success"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: border-success."
+        },
+        {
+          "id": "bootstrap-11-13",
+          "lesson": 11,
+          "question": "ما فئة التذييل في البطاقة؟",
+          "options": [
+            "card-footer",
+            "card-header",
+            "card-title",
+            "card-text"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: card-footer."
+        },
+        {
+          "id": "bootstrap-11-14",
+          "lesson": 11,
+          "question": "أي لون حدود ورد ضمن أمثلة البطاقات؟",
+          "options": [
+            "table-warning",
+            "border-warning",
+            "alert-warning",
+            "text-warning"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: border-warning."
+        },
+        {
+          "id": "bootstrap-11-15",
+          "lesson": 11,
+          "question": "أي فئة حد أساسية للبطاقة؟",
+          "options": [
+            "border-danger",
+            "border-light",
+            "border-primary",
+            "border-secondary"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: border-primary."
+        },
+        {
+          "id": "bootstrap-11-16",
+          "lesson": 11,
+          "question": "أي فئة تحدد عمود البطاقة عند sm؟",
+          "options": [
+            "col-md-4",
+            "col-12",
+            "col-xl-2",
+            "col-sm-6"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: col-sm-6."
+        },
+        {
+          "id": "bootstrap-11-17",
+          "lesson": 11,
+          "question": "أي فئة تحدد عمود البطاقة عند md؟",
+          "options": [
+            "col-md-4",
+            "col-sm-6",
+            "col-12",
+            "col-lg-9"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: col-md-4."
+        },
+        {
+          "id": "bootstrap-11-18",
+          "lesson": 11,
+          "question": "ما عناصر بطاقة المنتج التي يقترحها التدريب؟",
+          "options": [
+            "عنوان ورابط فقط",
+            "صورة وسعر وزر",
+            "صورة وجدول",
+            "اسم وبريد"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: صورة وسعر وزر."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "الشارات",
+      "questions": [
+        {
+          "id": "bootstrap-12-01",
+          "lesson": 12,
+          "question": "ما الفئة الأساسية للشارة؟",
+          "options": [
+            "label",
+            "badge",
+            "tag",
+            "alert"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge."
+        },
+        {
+          "id": "bootstrap-12-02",
+          "lesson": 12,
+          "question": "ما فئة شارة المعلومات؟",
+          "options": [
+            "badge-primary",
+            "badge-success",
+            "badge-info",
+            "badge-dark"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge-info."
+        },
+        {
+          "id": "bootstrap-12-03",
+          "lesson": 12,
+          "question": "ما فئة شارة النجاح؟",
+          "options": [
+            "badge-danger",
+            "badge-warning",
+            "badge-secondary",
+            "badge-success"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge-success."
+        },
+        {
+          "id": "bootstrap-12-04",
+          "lesson": 12,
+          "question": "ما فئة شارة التحذير؟",
+          "options": [
+            "badge-warning",
+            "badge-info",
+            "badge-primary",
+            "badge-light"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge-warning."
+        },
+        {
+          "id": "bootstrap-12-05",
+          "lesson": 12,
+          "question": "ما فئة شارة الخطر؟",
+          "options": [
+            "badge-success",
+            "badge-danger",
+            "badge-warning",
+            "badge-dark"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge-danger."
+        },
+        {
+          "id": "bootstrap-12-06",
+          "lesson": 12,
+          "question": "ما فئة الشكل الحبي؟",
+          "options": [
+            "badge-rounded",
+            "rounded-circle",
+            "badge-pill",
+            "badge-circle"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: badge-pill."
+        },
+        {
+          "id": "bootstrap-12-07",
+          "lesson": 12,
+          "question": "ما عدد الإشعارات؟",
+          "options": [
+            "24",
+            "14",
+            "65",
+            "4"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 4."
+        },
+        {
+          "id": "bootstrap-12-08",
+          "lesson": 12,
+          "question": "أي عدد بجانب Files؟",
+          "options": [
+            "24",
+            "14",
+            "12",
+            "8"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 24."
+        },
+        {
+          "id": "bootstrap-12-09",
+          "lesson": 12,
+          "question": "أي عدد بجانب Drafts؟",
+          "options": [
+            "12",
+            "8",
+            "14",
+            "65"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 8."
+        },
+        {
+          "id": "bootstrap-12-10",
+          "lesson": 12,
+          "question": "ماذا يقترح التدريب بجانب عنوان الصف؟",
+          "options": [
+            "شريط تقدم",
+            "خلية جدول",
+            "شارة عدد الطلاب",
+            "رابط جديد"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: شارة عدد الطلاب."
+        },
+        {
+          "id": "bootstrap-12-11",
+          "lesson": 12,
+          "question": "أي شارة لون أساسي؟",
+          "options": [
+            "badge-muted",
+            "badge-outline",
+            "badge-responsive",
+            "badge-primary"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: badge-primary."
+        },
+        {
+          "id": "bootstrap-12-12",
+          "lesson": 12,
+          "question": "أي شارة لون فاتح؟",
+          "options": [
+            "badge-light",
+            "badge-dark",
+            "badge-warning",
+            "badge-primary"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: badge-light."
+        },
+        {
+          "id": "bootstrap-12-13",
+          "lesson": 12,
+          "question": "أي شارة لون داكن؟",
+          "options": [
+            "badge-light",
+            "badge-dark",
+            "badge-info",
+            "badge-success"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: badge-dark."
+        },
+        {
+          "id": "bootstrap-12-14",
+          "lesson": 12,
+          "question": "أي عدد يظهر بجانب Sent؟",
+          "options": [
+            "24",
+            "12",
+            "14",
+            "65"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: 14."
+        },
+        {
+          "id": "bootstrap-12-15",
+          "lesson": 12,
+          "question": "أي عدد يظهر بجانب Spam؟",
+          "options": [
+            "8",
+            "14",
+            "24",
+            "12"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: 12."
+        },
+        {
+          "id": "bootstrap-12-16",
+          "lesson": 12,
+          "question": "أي عدد يظهر بجانب Deleted؟",
+          "options": [
+            "65",
+            "24",
+            "14",
+            "12"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: 65."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "أشرطة التقدم",
+      "questions": [
+        {
+          "id": "bootstrap-13-01",
+          "lesson": 13,
+          "question": "ما فئة الحاوية الخارجية؟",
+          "options": [
+            "progress-bar",
+            "badge",
+            "progress",
+            "collapse"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: progress."
+        },
+        {
+          "id": "bootstrap-13-02",
+          "lesson": 13,
+          "question": "ما فئة الجزء المتقدم؟",
+          "options": [
+            "progress",
+            "bar-progress",
+            "progress-item",
+            "progress-bar"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: progress-bar."
+        },
+        {
+          "id": "bootstrap-13-03",
+          "lesson": 13,
+          "question": "ما ارتفاع الشريط المذكور؟",
+          "options": [
+            "20px",
+            "12px",
+            "40px",
+            "70px"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 20px."
+        },
+        {
+          "id": "bootstrap-13-04",
+          "lesson": 13,
+          "question": "ما النسبة المكتوبة داخل الشريط؟",
+          "options": [
+            "40%",
+            "70%",
+            "25%",
+            "100%"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 70%."
+        },
+        {
+          "id": "bootstrap-13-05",
+          "lesson": 13,
+          "question": "ما نسبة المثال الملون؟",
+          "options": [
+            "70%",
+            "25%",
+            "40%",
+            "100%"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 40%."
+        },
+        {
+          "id": "bootstrap-13-06",
+          "lesson": 13,
+          "question": "ما فئة لون الشريط؟",
+          "options": [
+            "bg-primary",
+            "bg-danger",
+            "bg-warning",
+            "bg-success"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-success."
+        },
+        {
+          "id": "bootstrap-13-07",
+          "lesson": 13,
+          "question": "ما النسب التي يطلب التدريب تجربتها؟",
+          "options": [
+            "25% و75% و100%",
+            "20% و40% و70%",
+            "10% و50% و90%",
+            "30% و60% و80%"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 25% و75% و100%."
+        },
+        {
+          "id": "bootstrap-13-08",
+          "lesson": 13,
+          "question": "أي عنوان يصف مثال النسبة 70%؟",
+          "options": [
+            "شريط ملون",
+            "النسبة داخل الشريط",
+            "ارتفاع 20px",
+            "شريط افتراضي"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: النسبة داخل الشريط."
+        },
+        {
+          "id": "bootstrap-13-09",
+          "lesson": 13,
+          "question": "ما النسبة الأعلى التي يطلب التدريب تجربتها؟",
+          "options": [
+            "75%",
+            "70%",
+            "100%",
+            "40%"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: 100%."
+        },
+        {
+          "id": "bootstrap-13-10",
+          "lesson": 13,
+          "question": "ما النسبة الوسطى التي يقترحها التدريب؟",
+          "options": [
+            "25%",
+            "40%",
+            "70%",
+            "75%"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: 75%."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "ترقيم الصفحات",
+      "questions": [
+        {
+          "id": "bootstrap-14-01",
+          "lesson": 14,
+          "question": "ما فئة الحاوية للترقيم؟",
+          "options": [
+            "page-list",
+            "nav-tabs",
+            "breadcrumb",
+            "pagination"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: pagination."
+        },
+        {
+          "id": "bootstrap-14-02",
+          "lesson": 14,
+          "question": "ما فئة عنصر الصفحة؟",
+          "options": [
+            "page-item",
+            "page-link",
+            "pagination",
+            "nav-item"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: page-item."
+        },
+        {
+          "id": "bootstrap-14-03",
+          "lesson": 14,
+          "question": "ما فئة رابط الصفحة؟",
+          "options": [
+            "page-item",
+            "page-link",
+            "pagination",
+            "nav-link"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: page-link."
+        },
+        {
+          "id": "bootstrap-14-04",
+          "lesson": 14,
+          "question": "ما نص الرابط السابق؟",
+          "options": [
+            "Back",
+            "السابق",
+            "Previous",
+            "Start"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Previous."
+        },
+        {
+          "id": "bootstrap-14-05",
+          "lesson": 14,
+          "question": "ما نص الرابط التالي؟",
+          "options": [
+            "Forward",
+            "التالي",
+            "End",
+            "Next"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Next."
+        },
+        {
+          "id": "bootstrap-14-06",
+          "lesson": 14,
+          "question": "كم رابطاً مرقماً بين Previous وNext؟",
+          "options": [
+            "ثلاثة",
+            "اثنان",
+            "أربعة",
+            "خمسة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: ثلاثة."
+        },
+        {
+          "id": "bootstrap-14-07",
+          "lesson": 14,
+          "question": "ما أرقام الصفحات الظاهرة؟",
+          "options": [
+            "1 و2 و4",
+            "1 و2 و3",
+            "2 و3 و4",
+            "1 و3 و5"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: 1 و2 و3."
+        },
+        {
+          "id": "bootstrap-14-08",
+          "lesson": 14,
+          "question": "ماذا يطلب التدريب إضافته؟",
+          "options": [
+            "صفحة خامسة",
+            "زر حذف",
+            "رابط رابع",
+            "عنصر قابل للطي"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: رابط رابع."
+        },
+        {
+          "id": "bootstrap-14-09",
+          "lesson": 14,
+          "question": "أي عنصر يحتوي روابط الصفحات؟",
+          "options": [
+            "page-item",
+            "page-link",
+            "nav-tabs",
+            "pagination"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: pagination."
+        },
+        {
+          "id": "bootstrap-14-10",
+          "lesson": 14,
+          "question": "أي رابط يأتي قبل الأرقام؟",
+          "options": [
+            "Previous",
+            "Next",
+            "1",
+            "3"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: Previous."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "المحتوى القابل للطي",
+      "questions": [
+        {
+          "id": "bootstrap-15-01",
+          "lesson": 15,
+          "question": "ما اسم مكون الإظهار والإخفاء؟",
+          "options": [
+            "Collapse",
+            "Pagination",
+            "Badges",
+            "Progress"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Collapse."
+        },
+        {
+          "id": "bootstrap-15-02",
+          "lesson": 15,
+          "question": "ما نص زر المثال؟",
+          "options": [
+            "إرسال",
+            "انقر هنا",
+            "تعلم",
+            "المزيد"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: انقر هنا."
+        },
+        {
+          "id": "bootstrap-15-03",
+          "lesson": 15,
+          "question": "ما الذي يحدث للنص عند الضغط؟",
+          "options": [
+            "يتغير لون الخلفية",
+            "تضاف صفحة",
+            "يظهر المحتوى القابل للطي",
+            "يختفي الشريط"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: يظهر المحتوى القابل للطي."
+        },
+        {
+          "id": "bootstrap-15-04",
+          "lesson": 15,
+          "question": "ما اسم نمط البطاقات في النشاط؟",
+          "options": [
+            "Navbar",
+            "Pagination",
+            "Input group",
+            "Accordion"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: Accordion."
+        },
+        {
+          "id": "bootstrap-15-05",
+          "lesson": 15,
+          "question": "ما عنوان اللوحة الأولى؟",
+          "options": [
+            "HTML",
+            "Bootstrap",
+            "الصور",
+            "الجداول"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: HTML."
+        },
+        {
+          "id": "bootstrap-15-06",
+          "lesson": 15,
+          "question": "ما عنوان اللوحة الثانية؟",
+          "options": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Collapse"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: CSS."
+        },
+        {
+          "id": "bootstrap-15-07",
+          "lesson": 15,
+          "question": "ما عنوان اللوحة الثالثة؟",
+          "options": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Bootstrap"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: JavaScript."
+        },
+        {
+          "id": "bootstrap-15-08",
+          "lesson": 15,
+          "question": "ما محتوى لوحة HTML؟",
+          "options": [
+            "تنسيق الصفحة",
+            "محتوى CSS",
+            "تفاعل الصفحة",
+            "محتوى HTML"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: محتوى HTML."
+        },
+        {
+          "id": "bootstrap-15-09",
+          "lesson": 15,
+          "question": "ما العنصران في نشاط 14؟",
+          "options": [
+            "صورة ونموذج",
+            "جدول وشارة",
+            "زر وعنوان",
+            "قائمة وصورة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: صورة ونموذج."
+        },
+        {
+          "id": "bootstrap-15-10",
+          "lesson": 15,
+          "question": "ما نص زر النموذج في النشاط؟",
+          "options": [
+            "Previous",
+            "إرسال",
+            "التالي",
+            "المزيد"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: إرسال."
+        },
+        {
+          "id": "bootstrap-15-11",
+          "lesson": 15,
+          "question": "أي فئة على رابط عنوان لوحة accordion؟",
+          "options": [
+            "navbar-brand",
+            "page-link",
+            "btn-link",
+            "badge"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn-link."
+        },
+        {
+          "id": "bootstrap-15-12",
+          "lesson": 15,
+          "question": "ما الذي يطلب التدريب إضافته؟",
+          "options": [
+            "رابط رابع",
+            "تغيير media query",
+            "شارة جديدة",
+            "بطاقة ثالثة"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: بطاقة ثالثة."
+        },
+        {
+          "id": "bootstrap-15-13",
+          "lesson": 15,
+          "question": "أي فئة بنيوية تحوي رأس بطاقة Accordion؟",
+          "options": [
+            "card-header",
+            "card-footer",
+            "card-title",
+            "card-text"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: card-header."
+        },
+        {
+          "id": "bootstrap-15-14",
+          "lesson": 15,
+          "question": "أي فئة تحوي محتوى بطاقة Accordion؟",
+          "options": [
+            "card-header",
+            "card-body",
+            "card-footer",
+            "card-img-top"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: card-body."
+        },
+        {
+          "id": "bootstrap-15-15",
+          "lesson": 15,
+          "question": "أي لوحة تعرض محتوى CSS؟",
+          "options": [
+            "لوحة HTML",
+            "لوحة JavaScript",
+            "لوحة CSS",
+            "لوحة الصورة"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: لوحة CSS."
+        },
+        {
+          "id": "bootstrap-15-16",
+          "lesson": 15,
+          "question": "أي لوحة تعرض محتوى JavaScript؟",
+          "options": [
+            "لوحة HTML",
+            "لوحة CSS",
+            "لوحة النموذج",
+            "لوحة JavaScript"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: لوحة JavaScript."
+        },
+        {
+          "id": "bootstrap-15-17",
+          "lesson": 15,
+          "question": "ما النص الذي يظهر عند الضغط على زر Collapse؟",
+          "options": [
+            "هذا النص يظهر عند الضغط على الزر.",
+            "HTML لغة ترميز.",
+            "نتعلم معاً",
+            "مدرستي"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: هذا النص يظهر عند الضغط على الزر.."
+        },
+        {
+          "id": "bootstrap-15-18",
+          "lesson": 15,
+          "question": "أي فئة صورة تظهر في نشاط الصورة والنموذج؟",
+          "options": [
+            "table-responsive",
+            "img-fluid",
+            "navbar-toggler-icon",
+            "spinner-border"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: img-fluid."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "القوائم وأشرطة التنقل",
+      "questions": [
+        {
+          "id": "bootstrap-16-01",
+          "lesson": 16,
+          "question": "ما الفئة الأساسية للقائمة؟",
+          "options": [
+            "navbar",
+            "nav",
+            "nav-item",
+            "nav-link"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: nav."
+        },
+        {
+          "id": "bootstrap-16-02",
+          "lesson": 16,
+          "question": "ما فئة عنصر القائمة؟",
+          "options": [
+            "nav-link",
+            "navbar-nav",
+            "nav-item",
+            "navbar-brand"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: nav-item."
+        },
+        {
+          "id": "bootstrap-16-03",
+          "lesson": 16,
+          "question": "ما فئة الرابط؟",
+          "options": [
+            "nav-item",
+            "navbar-toggler",
+            "nav-tabs",
+            "nav-link"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: nav-link."
+        },
+        {
+          "id": "bootstrap-16-04",
+          "lesson": 16,
+          "question": "ما فئة المحاذاة للوسط؟",
+          "options": [
+            "justify-content-center",
+            "justify-content-end",
+            "flex-column",
+            "navbar-expand-sm"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: justify-content-center."
+        },
+        {
+          "id": "bootstrap-16-05",
+          "lesson": 16,
+          "question": "ما فئة المحاذاة للنهاية؟",
+          "options": [
+            "justify-content-center",
+            "justify-content-end",
+            "flex-column",
+            "nav-tabs"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: justify-content-end."
+        },
+        {
+          "id": "bootstrap-16-06",
+          "lesson": 16,
+          "question": "ما فئة القائمة العمودية؟",
+          "options": [
+            "justify-content-center",
+            "navbar-nav",
+            "flex-column",
+            "nav-tabs"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: flex-column."
+        },
+        {
+          "id": "bootstrap-16-07",
+          "lesson": 16,
+          "question": "كم رابطاً في القائمة الأفقية؟",
+          "options": [
+            "ثلاثة",
+            "خمسة",
+            "اثنان",
+            "أربعة"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: أربعة."
+        },
+        {
+          "id": "bootstrap-16-08",
+          "lesson": 16,
+          "question": "ما فئة علامات التبويب؟",
+          "options": [
+            "nav-tabs",
+            "nav-item",
+            "navbar-light",
+            "nav-link"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: nav-tabs."
+        },
+        {
+          "id": "bootstrap-16-09",
+          "lesson": 16,
+          "question": "ما فئة التبويب النشط؟",
+          "options": [
+            "disabled",
+            "active",
+            "show",
+            "fade"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: active."
+        },
+        {
+          "id": "bootstrap-16-10",
+          "lesson": 16,
+          "question": "ما فئة محتوى التبويبات؟",
+          "options": [
+            "tab-pane",
+            "nav-tabs",
+            "tab-content",
+            "navbar-nav"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: tab-content."
+        },
+        {
+          "id": "bootstrap-16-11",
+          "lesson": 16,
+          "question": "ما فئة كل لوحة تبويب؟",
+          "options": [
+            "tab-content",
+            "nav-link",
+            "nav-item",
+            "tab-pane"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: tab-pane."
+        },
+        {
+          "id": "bootstrap-16-12",
+          "lesson": 16,
+          "question": "ما فئة الرابط غير الفعال؟",
+          "options": [
+            "disabled",
+            "active",
+            "show",
+            "fade"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: disabled."
+        },
+        {
+          "id": "bootstrap-16-13",
+          "lesson": 16,
+          "question": "ما الفئة التي توسع navbar عند sm؟",
+          "options": [
+            "navbar-expand-md",
+            "navbar-expand-sm",
+            "navbar-expand-lg",
+            "navbar-expand-xl"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-expand-sm."
+        },
+        {
+          "id": "bootstrap-16-14",
+          "lesson": 16,
+          "question": "ما خلفية navbar الأساسية؟",
+          "options": [
+            "bg-dark",
+            "bg-success",
+            "bg-warning",
+            "bg-primary"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: bg-warning."
+        },
+        {
+          "id": "bootstrap-16-15",
+          "lesson": 16,
+          "question": "ما الفئة الفاتحة في navbar؟",
+          "options": [
+            "navbar-dark",
+            "nav-light",
+            "navbar-warning",
+            "navbar-light"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-light."
+        },
+        {
+          "id": "bootstrap-16-16",
+          "lesson": 16,
+          "question": "ما فئة العلامة التجارية؟",
+          "options": [
+            "navbar-brand",
+            "nav-link",
+            "nav-item",
+            "navbar-toggler"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-brand."
+        },
+        {
+          "id": "bootstrap-16-17",
+          "lesson": 16,
+          "question": "ما اسم العلامة التجارية؟",
+          "options": [
+            "الرئيسية",
+            "مدرستي",
+            "عن الموقع",
+            "رابط 1"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: مدرستي."
+        },
+        {
+          "id": "bootstrap-16-18",
+          "lesson": 16,
+          "question": "ما فئة الشريط الداكن؟",
+          "options": [
+            "navbar-light bg-warning",
+            "navbar-expand-sm bg-warning",
+            "navbar-dark bg-dark",
+            "nav-tabs bg-dark"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-dark bg-dark."
+        },
+        {
+          "id": "bootstrap-16-19",
+          "lesson": 16,
+          "question": "ما عناوين المحتوى في التبويبات؟",
+          "options": [
+            "HTML وBootstrap وPHP",
+            "CSS وPython وJS",
+            "HTML وCSS وSQL",
+            "HTML وCSS وJS"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: HTML وCSS وJS."
+        },
+        {
+          "id": "bootstrap-16-20",
+          "lesson": 16,
+          "question": "ماذا يقترح التدريب تغييره؟",
+          "options": [
+            "navbar-expand-md إلى navbar-expand-lg",
+            "navbar-dark إلى navbar-light",
+            "nav-tabs إلى table",
+            "bg-warning إلى bg-danger"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: navbar-expand-md إلى navbar-expand-lg."
+        },
+        {
+          "id": "bootstrap-16-21",
+          "lesson": 16,
+          "question": "ما فئة زر تبديل شريط التنقل؟",
+          "options": [
+            "navbar-brand",
+            "navbar-toggler",
+            "navbar-nav",
+            "nav-tabs"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: navbar-toggler."
+        },
+        {
+          "id": "bootstrap-16-22",
+          "lesson": 16,
+          "question": "ما الفئة التي تضم محتوى navbar القابل للطي؟",
+          "options": [
+            "tab-content tab-pane",
+            "nav-item nav-link",
+            "collapse navbar-collapse",
+            "flex-column nav-tabs"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: collapse navbar-collapse."
+        },
+        {
+          "id": "bootstrap-16-23",
+          "lesson": 16,
+          "question": "ما فئة أيقونة زر التبديل؟",
+          "options": [
+            "navbar-expand-lg",
+            "navbar-brand",
+            "nav-tabs",
+            "navbar-toggler-icon"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: navbar-toggler-icon."
+        },
+        {
+          "id": "bootstrap-16-24",
+          "lesson": 16,
+          "question": "ما الترتيب المعروض لمواضيع التبويب؟",
+          "options": [
+            "HTML ثم CSS ثم JS",
+            "CSS ثم HTML ثم Bootstrap",
+            "HTML ثم Bootstrap ثم JS",
+            "JS ثم CSS ثم HTML"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: HTML ثم CSS ثم JS."
+        },
+        {
+          "id": "bootstrap-16-25",
+          "lesson": 16,
+          "question": "ما اسم navbar القابل للطي في المثال؟",
+          "options": [
+            "الرئيسية",
+            "مدرستي",
+            "عن الموقع",
+            "رابط 1"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: مدرستي."
+        },
+        {
+          "id": "bootstrap-16-26",
+          "lesson": 16,
+          "question": "أي فئة تضبط التمدد عند md؟",
+          "options": [
+            "navbar-expand-sm",
+            "navbar-expand-lg",
+            "navbar-expand-md",
+            "navbar-expand-xl"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: navbar-expand-md."
+        },
+        {
+          "id": "bootstrap-16-27",
+          "lesson": 16,
+          "question": "أي فئة تضبط التمدد عند lg؟",
+          "options": [
+            "navbar-expand-sm",
+            "navbar-expand-md",
+            "navbar-expand-xl",
+            "navbar-expand-lg"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: navbar-expand-lg."
+        },
+        {
+          "id": "bootstrap-16-28",
+          "lesson": 16,
+          "question": "ما اسم نوع القائمة التي تصطف في الوسط؟",
+          "options": [
+            "قائمة في الوسط",
+            "قائمة عمودية",
+            "قائمة أفقية",
+            "قائمة جهة النهاية"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: قائمة في الوسط."
+        },
+        {
+          "id": "bootstrap-16-29",
+          "lesson": 16,
+          "question": "ما اسم القائمة التي ترتب الروابط عمودياً؟",
+          "options": [
+            "قائمة في الوسط",
+            "قائمة عمودية",
+            "قائمة جهة النهاية",
+            "قائمة أفقية"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: قائمة عمودية."
+        },
+        {
+          "id": "bootstrap-16-30",
+          "lesson": 16,
+          "question": "ما عدد الروابط في قائمة النهاية؟",
+          "options": [
+            "ثلاثة",
+            "خمسة",
+            "أربعة",
+            "اثنان"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: أربعة."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "موقع تعليمي للأطفال",
+      "questions": [
+        {
+          "id": "bootstrap-17-01",
+          "lesson": 17,
+          "question": "ما اسم الموقع في الشريط؟",
+          "options": [
+            "نتعلم معاً",
+            "المدرسة",
+            "مدرستي",
+            "تعلم"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: مدرستي."
+        },
+        {
+          "id": "bootstrap-17-02",
+          "lesson": 17,
+          "question": "ما عنصرا القائمة؟",
+          "options": [
+            "الرئيسية والمنتجات",
+            "عن الموقع وتواصل",
+            "HTML وCSS",
+            "الرئيسية والدروس"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الرئيسية والدروس."
+        },
+        {
+          "id": "bootstrap-17-03",
+          "lesson": 17,
+          "question": "ما العبارة الرئيسية في الصفحة؟",
+          "options": [
+            "نتعلم معاً",
+            "مدرستي",
+            "تعلم",
+            "المدرسة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: نتعلم معاً."
+        },
+        {
+          "id": "bootstrap-17-04",
+          "lesson": 17,
+          "question": "كم بطاقة درس في المثال؟",
+          "options": [
+            "اثنتان",
+            "ثلاث",
+            "أربع",
+            "خمس"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: ثلاث."
+        },
+        {
+          "id": "bootstrap-17-05",
+          "lesson": 17,
+          "question": "ما فئة بطاقة الدرس؟",
+          "options": [
+            "alert",
+            "badge",
+            "card",
+            "progress"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card."
+        },
+        {
+          "id": "bootstrap-17-06",
+          "lesson": 17,
+          "question": "ما فئة صورة البطاقة؟",
+          "options": [
+            "card-img-bottom",
+            "img-thumbnail",
+            "rounded-circle",
+            "card-img-top"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: card-img-top."
+        },
+        {
+          "id": "bootstrap-17-07",
+          "lesson": 17,
+          "question": "ما عنوان درس عبارة «نتعلم في المدرسة كل يوم»؟",
+          "options": [
+            "المدرسة",
+            "الشجرة",
+            "الطالب",
+            "نتعلم"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: المدرسة."
+        },
+        {
+          "id": "bootstrap-17-08",
+          "lesson": 17,
+          "question": "أي درس يقول إن الشجرة تحتاج إلى الماء والضوء؟",
+          "options": [
+            "المدرسة",
+            "الشجرة",
+            "الطالب",
+            "مدرستي"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الشجرة."
+        },
+        {
+          "id": "bootstrap-17-09",
+          "lesson": 17,
+          "question": "أي درس يتناول تنظيم الوقت ومراجعة الدروس؟",
+          "options": [
+            "الشجرة",
+            "المدرسة",
+            "الطالب",
+            "نتعلم معاً"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: الطالب."
+        },
+        {
+          "id": "bootstrap-17-10",
+          "lesson": 17,
+          "question": "ما نص أزرار البطاقات؟",
+          "options": [
+            "المزيد",
+            "إرسال",
+            "الرئيسية",
+            "تعلم"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: تعلم."
+        },
+        {
+          "id": "bootstrap-17-11",
+          "lesson": 17,
+          "question": "ما فئة زر البطاقة؟",
+          "options": [
+            "btn btn-primary",
+            "btn btn-success",
+            "btn-outline-primary",
+            "badge badge-primary"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: btn btn-primary."
+        },
+        {
+          "id": "bootstrap-17-12",
+          "lesson": 17,
+          "question": "ماذا يقترح التدريب؟",
+          "options": [
+            "إضافة جدول وتجربة الطباعة",
+            "إضافة درس وتجربة العرض على الهاتف",
+            "إضافة رابط رابع",
+            "إضافة نموذج"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "يذكر مثال الدرس ذلك صراحة: إضافة درس وتجربة العرض على الهاتف."
+        },
+        {
+          "id": "bootstrap-17-13",
+          "lesson": 17,
+          "question": "ما فئة العمود الكامل في النشاط؟",
+          "options": [
+            "col-sm-6",
+            "col-md-4",
+            "col-12",
+            "col-lg-3"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: col-12."
+        },
+        {
+          "id": "bootstrap-17-14",
+          "lesson": 17,
+          "question": "ما فئة العمود عند sm؟",
+          "options": [
+            "col-12",
+            "col-md-4",
+            "col-xl-2",
+            "col-sm-6"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: col-sm-6."
+        },
+        {
+          "id": "bootstrap-17-15",
+          "lesson": 17,
+          "question": "ما فئة العمود عند md؟",
+          "options": [
+            "col-md-4",
+            "col-sm-6",
+            "col-12",
+            "col-xl-2"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: col-md-4."
+        },
+        {
+          "id": "bootstrap-17-16",
+          "lesson": 17,
+          "question": "ما العبارة في وصف درس المدرسة؟",
+          "options": [
+            "تحتاج الشجرة إلى الماء والضوء.",
+            "نتعلم في المدرسة كل يوم.",
+            "أنظم وقتي وأراجع دروسي.",
+            "مرحباً بكم"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "المثال المعروض في الدرس يذكر: نتعلم في المدرسة كل يوم.."
+        },
+        {
+          "id": "bootstrap-17-17",
+          "lesson": 17,
+          "question": "ما وصف درس الشجرة؟",
+          "options": [
+            "نتعلم في المدرسة كل يوم.",
+            "أنظم وقتي وأراجع دروسي.",
+            "تحتاج الشجرة إلى الماء والضوء.",
+            "مدرستي"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "المثال المعروض في الدرس يذكر: تحتاج الشجرة إلى الماء والضوء.."
+        },
+        {
+          "id": "bootstrap-17-18",
+          "lesson": 17,
+          "question": "ما وصف درس الطالب؟",
+          "options": [
+            "تحتاج الشجرة إلى الماء والضوء.",
+            "نتعلم في المدرسة كل يوم.",
+            "تعلم",
+            "أنظم وقتي وأراجع دروسي."
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "المثال المعروض في الدرس يذكر: أنظم وقتي وأراجع دروسي.."
+        }
+      ]
+    }
+  ]
+}

@@ -484,14 +484,6 @@ main {
 .feature-copy h2 { margin: 0; font-size: 23px; }
 .feature-copy p:last-child { margin: 5px 0 0; color: var(--muted); line-height: 1.7; }
 
-.exam-picker { width: min(520px, 100%); }
-.exam-picker-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
-.exam-field { display: flex; flex-direction: column; gap: 7px; color: #536078; font-weight: 700; }
-.exam-picker .form-control { min-width: 0; height: 48px; border-color: var(--line); border-radius: 10px; }
-.exam-picker .hero-button { min-height: 44px; justify-content: center; gap: 0; margin-top: 10px; border: 0; cursor: pointer; white-space: nowrap; }
-.exam-picker .form-control:disabled { background: #f3f5fa; color: #98a2b3; }
-.exam-selection { min-height: 22px; margin: 7px 0 0; color: var(--blue); font-size: 14px; }
-
 .projects-section { min-height: 140px; background: #fbfcff; }
 .coming-soon { padding: 8px 13px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font-size: 13px; font-weight: 800; white-space: nowrap; }
 
@@ -600,7 +592,6 @@ main {
   .card-description { min-height: 0; }
   .topic-list { min-height: 0; }
   .feature-section { align-items: stretch; flex-direction: column; gap: 17px; padding: 21px; }
-  .exam-picker-controls { grid-template-columns: 1fr; }
   .projects-section { min-height: 0; }
   .coming-soon { align-self: flex-start; }
   .footer { padding: 28px 18px 16px; }

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>الامتحانات | مختبر الويب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-exam-page="setup">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="مختبر الويب - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>مختبر الويب</span>
+    </a>
+    <nav class="topbar-nav" aria-label="التنقل الرئيسي">
+      <a class="topbar-link" href="../index.html#lessons">الدروس</a>
+      <a class="topbar-link" href="index.html" aria-current="page">الامتحانات</a>
+      <a class="topbar-link" href="../index.html#projects">المشاريع</a>
+    </nav>
+  </header>
+
+  <main class="exam-shell">
+    <a class="back-link" href="../index.html"><span aria-hidden="true">→</span> العودة إلى مختبر الويب</a>
+    <section class="exam-hero" aria-labelledby="examPageTitle">
+      <p class="section-kicker">تدرّب واختبر فهمك</p>
+      <h1 id="examPageTitle">الامتحانات الإلكترونية</h1>
+      <p>اختر المادة والدرس، خصّص امتحانك، ثم ابدأ. تُحفظ محاولتك على هذا الجهاز تلقائياً.</p>
+    </section>
+
+    <section class="resume-card" id="resumeNotice" hidden>
+      <div>
+        <h2>لديك امتحان غير مكتمل</h2>
+        <p id="resumeDescription">يمكنك المتابعة من حيث توقفت.</p>
+      </div>
+      <a class="exam-button secondary-button" href="quiz.html">متابعة الامتحان</a>
+    </section>
+
+    <section class="panel setup-panel" aria-labelledby="setupTitle">
+      <div class="panel-heading">
+        <div>
+          <p class="section-kicker">إعداد الامتحان</p>
+          <h2 id="setupTitle">حدّد خياراتك</h2>
+        </div>
+        <span class="panel-icon" aria-hidden="true">✓</span>
+      </div>
+      <form id="examSetupForm">
+        <div class="setup-grid">
+          <label class="form-field" for="subjectSelect">المادة
+            <select id="subjectSelect" required>
+              <option value="">اختر المادة</option>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="javascript">JavaScript</option>
+              <option value="bootstrap">Bootstrap 4.3.1</option>
+            </select>
+          </label>
+          <label class="form-field" for="lessonSelect">الدرس
+            <select id="lessonSelect" required disabled>
+              <option value="">اختر المادة أولاً</option>
+            </select>
+          </label>
+          <label class="form-field" for="questionCount">عدد الأسئلة
+            <select id="questionCount" required>
+              <option value="5">5 أسئلة</option>
+              <option value="10" selected>10 أسئلة</option>
+              <option value="15">15 سؤالاً</option>
+              <option value="20">20 سؤالاً</option>
+              <option value="30">30 سؤالاً</option>
+              <option value="50">50 سؤالاً</option>
+            </select>
+          </label>
+          <label class="form-field" for="difficultySelect">مستوى الصعوبة
+            <select id="difficultySelect" required>
+              <option value="mixed">مختلط</option>
+              <option value="easy">سهل</option>
+              <option value="medium">متوسط</option>
+              <option value="hard">صعب</option>
+            </select>
+          </label>
+        </div>
+        <div class="timer-settings">
+          <label class="toggle-field" for="timerEnabled">
+            <input id="timerEnabled" type="checkbox">
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span>تفعيل المؤقت</span>
+          </label>
+          <label class="form-field duration-field" for="durationMinutes">مدة الامتحان
+            <span class="duration-input">
+              <input id="durationMinutes" type="number" min="1" max="180" value="20" required disabled>
+              <span>دقيقة</span>
+            </span>
+          </label>
+        </div>
+        <p class="availability-message" id="availabilityMessage" aria-live="polite">اختر المادة والدرس لعرض عدد الأسئلة المتاحة.</p>
+        <p class="form-message" id="setupMessage" role="status"></p>
+        <button class="exam-button primary-button" type="submit">ابدأ الامتحان <span aria-hidden="true">←</span></button>
+      </form>
+    </section>
+
+    <section class="panel history-panel" aria-labelledby="historyTitle">
+      <div class="panel-heading history-heading">
+        <div>
+          <p class="section-kicker">نتائجك على هذا الجهاز</p>
+          <h2 id="historyTitle">سجل المحاولات</h2>
+        </div>
+        <button class="text-button" id="clearHistory" type="button">حذف السجل</button>
+      </div>
+      <div class="record-summary" id="recordSummary" aria-live="polite"></div>
+      <p class="history-message" id="historyMessage">لا توجد محاولات سابقة بعد.</p>
+      <div class="history-list" id="historyList"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>مختبر الويب</span>
+        </a>
+        <p>مساحة تعليمية عملية تساعدك على بناء أساسك في تطوير الويب، درساً بعد درس.</p>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <h2>روابط سريعة</h2>
+        <div class="footer-nav-links">
+          <a href="../index.html#lessons">الدروس</a>
+          <a href="index.html">الامتحانات</a>
+          <a href="../index.html#projects">المشاريع</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <p>© مختبر الويب</p>
+        <p>تعلّم، جرّب، واصنع شيئاً جميلاً.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="exam.js"></script>
+</body>
+</html>

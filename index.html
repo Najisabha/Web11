@@ -20,7 +20,7 @@
     </a>
     <nav class="topbar-nav" aria-label="التنقل الرئيسي">
       <a class="topbar-link" href="#lessons">دروس</a>
-      <a class="topbar-link" href="#exams">امتحانات</a>
+      <a class="topbar-link" href="exam/index.html">امتحانات</a>
       <a class="topbar-link" href="#projects">مشاريع</a>
     </nav>
   </header>
@@ -103,24 +103,9 @@
       <div class="feature-copy">
         <p class="section-kicker">اختبر معلوماتك</p>
         <h2 id="examsTitle">امتحانات الدروس</h2>
-        <p>اختر الدرس الذي تريد التدرّب عليه. سيتم تجهيز أسئلة الامتحانات لاحقاً.</p>
+        <p>اختر المادة والدرس، ثم خصّص عدد الأسئلة ومستوى الصعوبة والمؤقت قبل البدء.</p>
       </div>
-      <form class="exam-picker" id="examPicker">
-        <div class="exam-picker-controls">
-          <label class="exam-field" for="examUnit">الوحدة
-            <select class="form-control" id="examUnit" required>
-              <option value="">اختر الوحدة</option>
-            </select>
-          </label>
-          <label class="exam-field" for="examLesson">الدرس
-            <select class="form-control" id="examLesson" required disabled>
-              <option value="">اختر الوحدة أولاً</option>
-            </select>
-          </label>
-        </div>
-        <button class="hero-button exam-submit" type="submit">اختيار الدرس</button>
-        <p class="exam-selection" id="examSelection" aria-live="polite"></p>
-      </form>
+      <a class="hero-button exam-submit" href="exam/index.html">ابدأ الامتحان <span aria-hidden="true">←</span></a>
     </section>
 
     <section class="feature-section projects-section reveal-on-start" id="projects" aria-labelledby="projectsTitle" hidden>
@@ -154,7 +139,7 @@
         <h2>روابط سريعة</h2>
         <div class="footer-nav-links">
           <a href="#lessons">الدروس</a>
-          <a href="#exams">الامتحانات</a>
+          <a href="exam/index.html">الامتحانات</a>
           <a href="#projects">المشاريع</a>
         </div>
       </nav>
