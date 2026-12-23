@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بطاقة الخروج | متحف الورقة</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>متحف الورقة</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="rooms/paper.html">صناعة الورق</a> |
+      <a href="rooms/print.html">فن الطباعة</a> |
+      <a href="rooms/bind.html">تجليد الدفاتر</a> |
+      <a href="exit.html" aria-current="page">بطاقة الخروج</a>
+    </nav>
+    <h1>بطاقة الخروج</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="keys.html">
+      <fieldset>
+        <legend>ملاحظات الجولة</legend>
+        <p><label><input name="route" type="radio" value="short" required> السريع</label> <label><input name="route" type="radio" value="full" required> الكامل</label></p>
+        <p>أي قطعة تعتمد على مرور الماء؟ <label><input name="tool" type="radio" value="P" required> القالب الشبكي</label> <label><input name="tool" type="radio" value="B" required> الدفتر</label> <label><input name="tool" type="radio" value="T" required> لوح الحروف</label></p>
+        <p><label>اشرح كيف تحوّلت الورقة إلى جزء من دفتر<br><textarea name="notes" rows="4" cols="28" minlength="12" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مراجعة الأدلة</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

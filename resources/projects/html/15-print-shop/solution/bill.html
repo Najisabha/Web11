@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فاتورة مرجعية | مطبعة الحروف</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مطبعة الحروف</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="order/book.html">طلب كتيّبات</a> |
+      <a href="order/poster.html">طلب ملصقات</a> |
+      <a href="bill.html" aria-current="page">فاتورة مرجعية</a>
+    </nav>
+    <h1>فاتورة مرجعية</h1>
+  </header>
+  <hr>
+  <main>
+    <p>مثال ثابت لعضو في النادي. احسب طلبك على الورق وقارنه بخطوات المثال. لا يُرسل طلب للمطبعة.</p>
+    <table border="1">
+      <caption>12 كتيّبًا من 20 صفحة و30 ملصقًا</caption>
+      <thead><tr><th scope="col">البند</th><th scope="col">الحساب</th><th scope="col">قبل الخصم</th><th scope="col">الخصم</th><th scope="col">الصافي</th></tr></thead>
+      <tbody>
+        <tr id="books"><th scope="row"><a href="index.html#bulk">الكتيّبات</a></th><td>12 × 5 × 1.5</td><td>90</td><td>9</td><td>81</td></tr>
+        <tr><th scope="row">التجليد</th><td>12 × 3</td><td>36</td><td>0</td><td>36</td></tr>
+        <tr id="posters"><th scope="row"><a href="index.html#large">الملصقات</a></th><td>30 × 2</td><td>60</td><td>6</td><td>54</td></tr>
+      </tbody>
+      <tfoot><tr><th colspan="2" scope="row">الإجمالي</th><td>186</td><td>15</td><td>171</td></tr></tfoot>
+    </table>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

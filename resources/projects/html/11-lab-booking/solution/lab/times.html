@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جدول الاستخدام | مختبر العدسة</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مختبر العدسة</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="../index.html">الرئيسية</a> |
+      <a href="../lab/times.html" aria-current="page">جدول الاستخدام</a> |
+      <a href="../requests.html">الحجز والأعطال</a>
+    </nav>
+    <h1>جدول الاستخدام</h1>
+  </header>
+  <hr>
+  <main>
+    <table border="1">
+      <caption>مدة الحصة 90 دقيقة</caption>
+      <colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <thead>
+        <tr><th rowspan="2" scope="col">اليوم</th><th rowspan="2" scope="col">البدء</th><th scope="colgroup" colspan="2">برنامج القاعة</th></tr>
+        <tr><th scope="col">المجموعة</th><th scope="col">الجهاز</th></tr>
+      </thead>
+      <tbody>
+        <tr id="sun1"><th rowspan="2" scope="rowgroup">الأحد</th><td>08:00</td><td>S1 · بصريات</td><td><a href="../index.html#lens">عدسات</a></td></tr>
+        <tr id="sun2"><td>10:00</td><td>S2 · تصوير</td><td><a href="../index.html#camera">كاميرات</a></td></tr>
+      </tbody>
+      <tbody>
+        <tr><th rowspan="2" scope="rowgroup">الثلاثاء</th><td>08:00</td><td colspan="2">صيانة القاعة</td></tr>
+        <tr id="tue2"><td>10:00</td><td>T2 · بصريات</td><td><a href="../index.html#lens">عدسات</a></td></tr>
+      </tbody>
+      <tfoot><tr><th colspan="3" scope="row">فترات الحجز</th><td>3</td></tr></tfoot>
+    </table>
+    <p><a href="../requests.html#book">اختر رمز الفترة في طلب الحجز</a></p>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="../index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اختفاء حقل عند الإرسال | عيادة صفحات الويب</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>عيادة صفحات الويب</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="../index.html">الرئيسية</a> |
+      <a href="../cases/links.html">الرابط يفتح وجهة خاطئة</a> |
+      <a href="../cases/grid.html">ظهور عمود زائد</a> |
+      <a href="../cases/forms.html" aria-current="page">اختفاء حقل عند الإرسال</a> |
+      <a href="../lab.html">مختبر مصغّر</a> |
+      <a href="../report.html">توثيق الخلل</a>
+    </nav>
+    <h1>اختفاء حقل عند الإرسال</h1>
+  </header>
+  <hr>
+  <main>
+    <h2 id="question">هل يحمل الحقل اسمًا ويقع داخل النموذج الصحيح؟</h2>
+    <p><a href="#yes">نعم</a> · <a href="#no">لا</a></p>
+    <section id="yes">
+      <h3>إذا كانت الإجابة نعم</h3>
+      <p>افحص تعطيل الحقل وحالة التحديد في مربعات الاختيار.</p>
+      <a href="#question">إعادة التشخيص</a> · <a href="../report.html">توثيق الخلل</a>
+    </section>
+    <section id="no">
+      <h3>إذا كانت الإجابة لا</h3>
+      <p>أضف اسمًا للحقل واربطه بالنموذج المطلوب.</p>
+      <a href="#question">إعادة التشخيص</a> · <a href="../report.html">توثيق الخلل</a>
+    </section>
+    <h2>مثال على الصياغة</h2>
+    <pre dir="ltr"><code>&lt;form action="result.html" method="get"&gt;
+      &lt;input name="club" value="art"&gt; &lt;button&gt;جرّب&lt;/button&gt;&lt;/form&gt;</code></pre>
+    <a href="../lab.html#forms">تشغيل مثال من النوع نفسه</a>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="../index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

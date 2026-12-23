@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الحجز والأعطال | مختبر العدسة</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مختبر العدسة</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="lab/times.html">جدول الاستخدام</a> |
+      <a href="requests.html" aria-current="page">الحجز والأعطال</a>
+    </nav>
+    <h1>الحجز والأعطال</h1>
+  </header>
+  <hr>
+  <main>
+    <h2 id="book">حجز مجموعة</h2>
+    <form action="result.html#booking" method="get">
+      <fieldset>
+        <legend>الفريق والوقت</legend>
+        <p><label>رمز الفريق (حرفان كبيران ورقمان) <input name="team" pattern="[A-Z]{2}[0-9]{2}" placeholder="AB07" required dir="ltr"></label></p>
+        <label>الفترة
+          <select name="slot" required>
+            <option value="">اختر فترة</option>
+            <optgroup label="الأحد"><option value="S1">08:00 بصريات</option><option value="S2">10:00 تصوير</option></optgroup>
+            <optgroup label="الثلاثاء"><option value="T2">10:00 بصريات</option></optgroup>
+          </select>
+        </label>
+        <p><label>عدد الطلاب (أزواج) <input name="size" type="number" min="2" max="12" step="2" required></label></p>
+      </fieldset>
+      <fieldset>
+        <legend>الملحقات الاختيارية</legend>
+        <label><input type="checkbox" name="extra" value="stand"> حامل</label>
+        <label><input type="checkbox" name="extra" value="bag"> حقيبة</label>
+      </fieldset>
+      <fieldset>
+        <legend>طريقة الاستلام</legend>
+        <label><input type="radio" name="pickup" value="team" required> حضوري</label>
+        <label><input type="radio" name="pickup" value="mentor"> عبر المشرف</label>
+      </fieldset>
+      <button>عرض طلب الحجز</button> <button type="reset">مسح</button>
+    </form>
+    <h2 id="repair">بلاغ عطل</h2>
+    <form action="result.html#fault" method="get">
+      <label>الجهاز <select name="asset"><option>L2</option><option>C4</option></select></label>
+      <p><label>وصف العطل<br><textarea name="fault" minlength="8" required></textarea></label></p>
+      <button>عرض البلاغ</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

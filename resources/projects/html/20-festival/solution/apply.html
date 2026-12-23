@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طلبات الزيارة | مهرجان صُنّاع الغد</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مهرجان صُنّاع الغد</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="program.html">برنامج اليومين</a> |
+      <a href="rooms.html">دليل القاعات</a> |
+      <a href="apply.html" aria-current="page">طلبات الزيارة</a> |
+      <a href="volunteer.html">التطوّع</a> |
+      <a href="media.html">مكتبة العرض</a> |
+      <a href="guide.html">أسئلة الزوّار</a>
+    </nav>
+    <h1>طلبات الزيارة</h1>
+  </header>
+  <hr>
+  <main>
+    <h2 id="visit">برنامج الحضور</h2>
+    <p>راجع <a href="program.html">دليل الرموز</a>. لا يتضمّن الطلب مختبر الصوت لاكتمال العدد.</p>
+    <form method="get" action="result.html#plan">
+      <fieldset>
+        <legend>اختر مجموعة ورش واحدة</legend>
+        <p><label>رمز الزائر (V وأربعة أرقام) <input name="visitor" dir="ltr" pattern="V[0-9]{4}" placeholder="V1024" required></label></p>
+        <p><label for="plan">البرنامج</label>
+          <select name="plan" id="plan" required>
+            <option value="">حدّد الزيارة</option>
+            <optgroup label="ورشة واحدة"><option>A1</option><option>B1</option><option>B2</option></optgroup>
+            <optgroup label="ورشتان"><option>A1-B1</option><option>A1-B2</option><option>B1-B2</option></optgroup>
+            <optgroup label="زيارة كاملة"><option>A1-B1-B2</option></optgroup>
+          </select></p>
+        <p>مواد إضافية اختيارية · <label><input name="pack" type="checkbox" value="print"> مطبوعة</label> <label><input name="pack" type="checkbox" value="digital"> رقمية</label></p>
+      </fieldset>
+      <button type="submit">مراجعة الحضور</button> <button type="reset">إعادة الضبط</button>
+    </form>
+    <h2 id="wait">الانتظار لمختبر الصوت</h2>
+    <form method="get" action="result.html#wait">
+      <fieldset>
+        <legend>A2 · قائمة مستقلة</legend>
+        <p><label>رمز الزائر (V وأربعة أرقام) <input name="visitor" dir="ltr" pattern="V[0-9]{4}" placeholder="V1024" required></label></p>
+        <p><input type="hidden" name="workshop" value="A2"></p>
+        <p><label>بريد تجريبي <input name="email" type="email" placeholder="student@example.com" required></label></p>
+        <p><label><input type="checkbox" name="rule" value="confirmed" required> أفهم أن حضور A2 يتعارض مع A1.</label></p>
+      </fieldset>
+      <button type="submit">مراجعة الانتظار</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

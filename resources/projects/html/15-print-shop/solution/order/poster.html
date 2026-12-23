@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طلب ملصقات | مطبعة الحروف</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مطبعة الحروف</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="../index.html">الرئيسية</a> |
+      <a href="../order/book.html">طلب كتيّبات</a> |
+      <a href="../order/poster.html" aria-current="page">طلب ملصقات</a> |
+      <a href="../bill.html">فاتورة مرجعية</a>
+    </nav>
+    <h1>طلب ملصقات</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="../bill.html#posters">
+      <fieldset>
+        <legend>بيانات الملصقات</legend>
+        <p><label>الكمية (دفعات من 5) <input name="count" type="number" min="5" max="100" step="5" value="30" required></label></p>
+        <p><label>الاتجاه <select name="orientation" required><option value="">اختر</option><option value="wide">أفقي</option><option value="tall">عمودي</option></select></label></p>
+        <p><label><input name="club" type="checkbox" value="yes"> عضو في النادي</label></p>
+      </fieldset>
+      <button type="submit">قارن بفاتورة الملصقات</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="../index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

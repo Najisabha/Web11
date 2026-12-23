@@ -5,11 +5,59 @@ const EXAM_STORAGE = {
 };
 
 const DATA_FILES = {
-  html: "data/html.json",
-  css: "data/css.json",
-  javascript: "data/javascript.json",
-  bootstrap: "data/bootstrap.json"
+  mcq: (subjectId) => `data/MCQ/${subjectId}.json`,
+  trueFalse: (subjectId) => `data/TrueFalse/${subjectId}.json`,
+  fixCode: (subjectId) => `data/FixCode/${subjectId}.json`
 };
+
+function makeTrueFalseQuestions(bank, lessonId = "all") {
+  const questions = bank.questionTypes.trueFalse.lessons
+    .filter((lesson) => lessonId === "all" || lesson.id === Number(lessonId))
+    .flatMap((lesson) => lesson.questions);
+  return questions.map((item) => ({
+    ...item,
+    options: ["صح", "خطأ"],
+    correctAnswer: item.correctAnswer ? 0 : 1,
+    type: "true-false"
+  }));
+}
+
+function buildComprehensiveQuestions(bank) {
+  const choice = shuffle(bank.lessons.flatMap((lesson) => lesson.questions))
+    .slice(0, 15)
+    .map((question) => ({ ...question, type: "choice", mark: 2 }));
+  const trueFalse = shuffle(makeTrueFalseQuestions(bank))
+    .slice(0, 15)
+    .map((question) => ({ ...question, mark: 2 }));
+  const fixCode = shuffle(makeFixCodeQuestions(bank))
+    .slice(0, 4)
+    .map((question) => ({ ...question, mark: 10 }));
+  return [...choice, ...trueFalse, ...fixCode];
+}
+
+function makeFixCodeQuestions(bank, lessonId = "all") {
+  return bank.questionTypes.fixCode.questions
+    .filter((question) => lessonId === "all" || question.lesson === Number(lessonId))
+    .map((question) => ({ ...question, type: "fix-code" }));
+}
+
+function isQuestionAnswered(question) {
+  if (question.type === "fix-code") return typeof question.answer === "string" && question.answer.trim().length > 0;
+  return question.selectedIndex !== null;
+}
+
+function evaluateFixCodeAnswer(question, answer) {
+  if (typeof answer !== "string" || !answer.trim() || answer === question.starterCode) return false;
+  return Array.isArray(question.required)
+    && question.required.length > 0
+    && question.required.every((pattern) => {
+      try {
+        return new RegExp(pattern, "m").test(answer);
+      } catch (error) {
+        return false;
+      }
+    });
+}
 
 const bankCache = new Map();
 const examPage = document.body.dataset.examPage;
@@ -69,9 +117,9 @@ function validateBank(bank, subjectId) {
         || !Array.isArray(question.options)
         || question.options.length !== 4
         || question.options.some((option) => typeof option !== "string")
-        || !Number.isInteger(question.correctAnswer)
-        || question.correctAnswer < 0
-        || question.correctAnswer > 3
+      || !Number.isInteger(question.correctAnswer)
+      || question.correctAnswer < 0
+      || question.correctAnswer > 3
         || !Number.isFinite(question.mark)
         || question.mark <= 0
         || !["easy", "medium", "hard"].includes(question.difficulty)
@@ -86,17 +134,31 @@ function validateBank(bank, subjectId) {
 }
 
 function loadBank(subjectId) {
-  if (!DATA_FILES[subjectId]) {
+  if (!Object.prototype.hasOwnProperty.call(DATA_FILES, "mcq")
+    || !["html", "css", "javascript", "bootstrap"].includes(subjectId)) {
     return Promise.reject(new Error("المادة المختارة غير معروفة."));
   }
 
   if (!bankCache.has(subjectId)) {
-    const request = fetch(DATA_FILES[subjectId]).then((response) => {
-      if (!response.ok) {
-        throw new Error(`تعذر تحميل بنك الأسئلة (${response.status}).`);
+    const request = Promise.all(Object.entries(DATA_FILES).map(async ([type, getPath]) => {
+      // Resolve data beside this script so nested routes and a site's base URL
+      // cannot redirect requests away from exam/data.
+      const dataUrl = new URL(getPath(subjectId), document.currentScript?.src || window.location.href);
+      const response = await fetch(dataUrl);
+      if (!response.ok) throw new Error(`تعذر تحميل بنك ${type} (${response.status}).`);
+      return [type, await response.json()];
+    })).then((entries) => {
+      const banks = Object.fromEntries(entries);
+      const bank = validateBank(banks.mcq, subjectId);
+      if (banks.fixCode?.subjectId !== subjectId || !Array.isArray(banks.fixCode.questions)) {
+        throw new Error(`بنية بنك تصحيح الكود لمادة ${subjectId} غير صحيحة.`);
       }
-      return response.json();
-    }).then((bank) => validateBank(bank, subjectId)).catch((error) => {
+      bank.questionTypes = {
+        trueFalse: banks.trueFalse,
+        fixCode: banks.fixCode
+      };
+      return bank;
+    }).catch((error) => {
       bankCache.delete(subjectId);
       throw error;
     });
@@ -198,6 +260,7 @@ function renderHistory() {
 function setupExamPage() {
   const subjectSelect = document.getElementById("subjectSelect");
   const lessonSelect = document.getElementById("lessonSelect");
+  const modeSelect = document.getElementById("questionMode");
   const countSelect = document.getElementById("questionCount");
   const difficultySelect = document.getElementById("difficultySelect");
   const timerEnabled = document.getElementById("timerEnabled");
@@ -208,10 +271,26 @@ function setupExamPage() {
   const clearHistoryButton = document.getElementById("clearHistory");
   let currentBank = null;
   let loadToken = 0;
+  countSelect.disabled = modeSelect.value === "comprehensive";
 
   function getAvailableQuestions() {
     if (!currentBank || !lessonSelect.value) {
       return [];
+    }
+    if (modeSelect.value === "true-false") {
+      const questions = makeTrueFalseQuestions(currentBank, lessonSelect.value);
+      return difficultySelect.value === "mixed"
+        ? questions
+        : questions.filter((question) => question.difficulty === difficultySelect.value);
+    }
+    if (modeSelect.value === "comprehensive") {
+      return buildComprehensiveQuestions(currentBank);
+    }
+    if (modeSelect.value === "fix-code") {
+      const questions = makeFixCodeQuestions(currentBank, lessonSelect.value);
+      return difficultySelect.value === "mixed"
+        ? questions
+        : questions.filter((question) => question.difficulty === difficultySelect.value);
     }
     const questions = currentBank.lessons
       .filter((lesson) => lessonSelect.value === "all" || lesson.id === Number(lessonSelect.value))
@@ -226,6 +305,11 @@ function setupExamPage() {
     if (!currentBank || !lessonSelect.value) {
       availabilityMessage.textContent = "اختر المادة والدرس لعرض عدد الأسئلة المتاحة.";
       availabilityMessage.classList.remove("is-warning");
+      return;
+    }
+    if (modeSelect.value === "comprehensive") {
+      availabilityMessage.classList.remove("is-warning");
+      availabilityMessage.textContent = "الامتحان الشامل لجميع الدروس.";
       return;
     }
 
@@ -244,6 +328,7 @@ function setupExamPage() {
     });
     lessonSelect.add(new Option("امتحان شامل لجميع الدروس", "all"));
     lessonSelect.disabled = false;
+    if (modeSelect.value === "comprehensive") lessonSelect.value = "all";
     updateAvailability();
   }
 
@@ -265,8 +350,13 @@ function setupExamPage() {
       }
     } catch (error) {
       if (requestToken === loadToken) {
-        lessonSelect.replaceChildren(new Option("تعذر تحميل الدروس", ""));
-        showPageError(error.message);
+        lessonSelect.replaceChildren(new Option("تعذر تحميل الدروس — أعد اختيار المادة", ""));
+        // Keep the failure visible and let the user retry without refreshing.
+        lessonSelect.disabled = true;
+        const localFileHint = window.location.protocol === "file:"
+          ? " افتح المشروع عبر خادم محلي مثل Live Server؛ المتصفح يمنع قراءة ملفات JSON عند فتح الصفحة مباشرة من الجهاز."
+          : " تأكد من تشغيل الموقع من مجلد المشروع وأن ملفات exam/data موجودة.";
+        showPageError(`تعذر تحميل أسئلة المادة: ${error.message}.${localFileHint}`);
       }
     }
   }
@@ -276,6 +366,14 @@ function setupExamPage() {
     try {
       const current = readStoredValue(EXAM_STORAGE.current);
       if (current && current.status === "in-progress") {
+        const supportedModes = ["choice", "true-false", "fix-code", "comprehensive"];
+        if (!supportedModes.includes(current.config?.mode)
+          || current.questions.some((question) => question.type === "fix-code"
+            ? typeof question.starterCode !== "string" || !Array.isArray(question.required)
+            : !Array.isArray(question.options))) {
+          localStorage.removeItem(EXAM_STORAGE.current);
+          return;
+        }
         document.getElementById("resumeDescription").textContent =
           `${current.subjectName} — ${current.lessonTitle} · ${current.questions.length} أسئلة`;
         notice.hidden = false;
@@ -290,6 +388,12 @@ function setupExamPage() {
     selectSubject(subjectSelect.value);
   });
   lessonSelect.addEventListener("change", updateAvailability);
+  modeSelect.addEventListener("change", () => {
+    difficultySelect.disabled = !["choice", "true-false", "fix-code"].includes(modeSelect.value);
+    countSelect.disabled = modeSelect.value === "comprehensive";
+    if (modeSelect.value === "comprehensive" && !lessonSelect.disabled) lessonSelect.value = "all";
+    updateAvailability();
+  });
   countSelect.addEventListener("change", updateAvailability);
   difficultySelect.addEventListener("change", updateAvailability);
   timerEnabled.addEventListener("change", () => {
@@ -330,7 +434,8 @@ function setupExamPage() {
 
     const config = {
       subjectId: subjectSelect.value,
-      lessonId: lessonSelect.value === "all" ? "all" : Number(lessonSelect.value),
+      lessonId: modeSelect.value === "comprehensive" || lessonSelect.value === "all" ? "all" : Number(lessonSelect.value),
+      mode: modeSelect.value,
       requestedCount: Number(countSelect.value),
       difficulty: difficultySelect.value,
       timeEnabled: timerEnabled.checked,
@@ -351,12 +456,18 @@ function setupExamPage() {
         throw new Error("بيانات إعادة الامتحان غير متوفرة.");
       }
       const config = previousResult.config;
+      if (!["choice", "true-false", "fix-code", "comprehensive"].includes(config.mode || "choice")) {
+        throw new Error("تعذرت إعادة هذا الامتحان. ابدأ امتحاناً جديداً.");
+      }
       subjectSelect.value = config.subjectId;
       timerEnabled.checked = Boolean(config.timeEnabled);
       durationMinutes.disabled = !timerEnabled.checked;
       durationMinutes.value = config.durationMinutes || 20;
       countSelect.value = String(config.requestedCount);
       difficultySelect.value = config.difficulty;
+      modeSelect.value = config.mode || "choice";
+      countSelect.disabled = modeSelect.value === "comprehensive";
+      difficultySelect.disabled = !["choice", "true-false", "fix-code"].includes(modeSelect.value);
       selectSubject(config.subjectId).then(() => {
         if (!currentBank) {
           return;
@@ -368,20 +479,32 @@ function setupExamPage() {
     } catch (error) {
       showPageError(error.message);
     }
+  } else if (subjectSelect.value) {
+    // Browsers can restore the subject selection without firing its change event.
+    selectSubject(subjectSelect.value);
   }
 }
 
 function startExam(bank, config) {
-  const available = bank.lessons
-    .filter((lesson) => config.lessonId === "all" || lesson.id === Number(config.lessonId))
-    .flatMap((lesson) => lesson.questions)
-    .filter((question) => config.difficulty === "mixed" || question.difficulty === config.difficulty);
+  const available = config.mode === "comprehensive"
+    ? buildComprehensiveQuestions(bank)
+    : config.mode === "fix-code"
+      ? makeFixCodeQuestions(bank, config.lessonId)
+        .filter((question) => config.difficulty === "mixed" || question.difficulty === config.difficulty)
+    : config.mode === "true-false"
+      ? makeTrueFalseQuestions(bank, config.lessonId)
+        .filter((question) => config.difficulty === "mixed" || question.difficulty === config.difficulty)
+      : bank.lessons
+      .filter((lesson) => config.lessonId === "all" || lesson.id === Number(config.lessonId))
+      .flatMap((lesson) => lesson.questions)
+      .filter((question) => config.difficulty === "mixed" || question.difficulty === config.difficulty);
   if (!available.length) {
     showPageError("لا توجد أسئلة متاحة لهذه الإعدادات. اختر مستوى صعوبة أو درساً آخر.");
     return;
   }
 
-  const selectedQuestions = shuffle(available).slice(0, Math.min(config.requestedCount, available.length));
+  const questionLimit = config.mode === "comprehensive" ? available.length : config.requestedCount;
+  const selectedQuestions = shuffle(available).slice(0, Math.min(questionLimit, available.length));
   const now = Date.now();
   const durationSeconds = config.timeEnabled ? config.durationMinutes * 60 : null;
   const state = {
@@ -400,13 +523,24 @@ function startExam(bank, config) {
     remainingSeconds: durationSeconds,
     currentIndex: 0,
     questions: selectedQuestions.map((question) => {
-      const randomizedOptions = shuffle(question.options.map((text, originalIndex) => ({ text, originalIndex })));
+      const randomizedOptions = question.type === "fix-code"
+        ? []
+        : shuffle(question.options.map((text, originalIndex) => ({ text, originalIndex })));
       return {
         id: question.id,
         lesson: question.lesson,
+        type: question.type || "choice",
         question: question.question,
-        options: randomizedOptions.map((option) => option.text),
-        correctIndex: randomizedOptions.findIndex((option) => option.originalIndex === question.correctAnswer),
+        ...(question.type === "fix-code" ? {
+          starterCode: question.starterCode,
+          required: question.required,
+          solution: question.solution,
+          language: question.language,
+          answer: null
+        } : {
+          options: randomizedOptions.map((option) => option.text),
+          correctIndex: randomizedOptions.findIndex((option) => option.originalIndex === question.correctAnswer)
+        }),
         mark: question.mark,
         difficulty: question.difficulty,
         explanation: question.explanation,
@@ -429,9 +563,13 @@ function calculateResult(state, completedAt) {
   const totalMarks = state.questions.reduce((total, question) => total + question.mark, 0);
 
   state.questions.forEach((question) => {
-    if (question.selectedIndex === null) {
+    const answered = isQuestionAnswered(question);
+    question.isCorrect = answered && (question.type === "fix-code"
+      ? evaluateFixCodeAnswer(question, question.answer)
+      : question.selectedIndex === question.correctIndex);
+    if (!answered) {
       unansweredCount += 1;
-    } else if (question.selectedIndex === question.correctIndex) {
+    } else if (question.isCorrect) {
       correctCount += 1;
       score += question.mark;
     } else {
@@ -512,8 +650,14 @@ function setupQuizPage() {
   const finishButton = document.getElementById("finishExam");
   const finishDialog = document.getElementById("finishDialog");
   const dialogText = document.getElementById("finishDialogText");
+  const markForReviewButton = document.getElementById("markForReview");
+  const autoAdvanceButton = document.getElementById("autoAdvanceToggle");
+  const verifyAnswerButton = document.getElementById("verifyAnswer");
+  const reviewLaterPanel = document.getElementById("reviewLaterPanel");
+  const reviewLaterItems = document.getElementById("reviewLaterItems");
   let state;
   let timerInterval;
+  let advanceTimeout;
 
   try {
     state = readStoredValue(EXAM_STORAGE.current);
@@ -526,6 +670,11 @@ function setupQuizPage() {
     quizFallback.hidden = false;
     return;
   }
+  state.autoAdvance = state.autoAdvance === true;
+  state.questions.forEach((question) => {
+    question.reviewLater = question.reviewLater === true;
+    question.verified = question.verified === true;
+  });
 
   quizContent.hidden = false;
   document.getElementById("quizSubject").textContent = state.subjectName;
@@ -543,7 +692,81 @@ function setupQuizPage() {
     }
   }
 
+  function updateQuestionProgress() {
+    const unanswered = state.questions.filter((item) => !isQuestionAnswered(item)).length;
+    document.getElementById("unansweredCount").textContent =
+      unanswered ? `بقي ${unanswered} سؤالاً دون إجابة.` : "تمت الإجابة عن جميع الأسئلة.";
+    Array.from(questionMap.children).forEach((button, index) => {
+      const answered = isQuestionAnswered(state.questions[index]);
+      button.classList.toggle("answered", answered);
+      button.classList.toggle("verified-correct", state.questions[index].verified && state.questions[index].isCorrect === true);
+      button.classList.toggle("verified-wrong", state.questions[index].verified && state.questions[index].isCorrect === false);
+      button.classList.toggle("marked-for-review", state.questions[index].reviewLater);
+      button.setAttribute("aria-label", `انتقل إلى السؤال ${index + 1}${answered ? "، تمت الإجابة" : "، غير مجاب"}`);
+    });
+    const currentQuestionMarked = state.questions[state.currentIndex].reviewLater;
+    const currentQuestion = state.questions[state.currentIndex];
+    const questionPanel = document.querySelector(".question-panel");
+    questionPanel.classList.toggle("is-marked-for-review", currentQuestionMarked);
+    questionPanel.classList.toggle("is-answer-correct", currentQuestion.verified && currentQuestion.isCorrect === true);
+    questionPanel.classList.toggle("is-answer-wrong", currentQuestion.verified && currentQuestion.isCorrect === false);
+    const verificationFeedback = document.getElementById("verificationFeedback");
+    verificationFeedback.hidden = !currentQuestion.verified;
+    verificationFeedback.textContent = currentQuestion.verified
+      ? currentQuestion.isCorrect ? "إجابة صحيحة" : "إجابة خاطئة"
+      : "";
+    markForReviewButton.setAttribute("aria-pressed", String(currentQuestionMarked));
+    markForReviewButton.classList.toggle("is-marked", currentQuestionMarked);
+    markForReviewButton.setAttribute("aria-label", currentQuestionMarked
+      ? "إزالة السؤال من المراجعة"
+      : "أضف السؤال إلى المراجعة لاحقاً");
+    markForReviewButton.title = currentQuestionMarked
+      ? "إزالة السؤال من المراجعة"
+      : "أضف السؤال إلى المراجعة لاحقاً";
+    markForReviewButton.querySelector(".review-star-icon").textContent = currentQuestionMarked ? "★" : "☆";
+    autoAdvanceButton.setAttribute("aria-pressed", String(state.autoAdvance));
+    autoAdvanceButton.setAttribute("aria-checked", String(state.autoAdvance));
+    autoAdvanceButton.classList.toggle("is-active", state.autoAdvance);
+    autoAdvanceButton.setAttribute("aria-label", state.autoAdvance
+      ? "إيقاف الانتقال التلقائي بعد الإجابة"
+      : "تفعيل الانتقال التلقائي بعد الإجابة");
+    autoAdvanceButton.title = state.autoAdvance
+      ? "إيقاف الانتقال التلقائي"
+      : "تفعيل الانتقال التلقائي";
+    verifyAnswerButton.disabled = currentQuestion.verified || !isQuestionAnswered(currentQuestion);
+    verifyAnswerButton.classList.toggle("is-verified", currentQuestion.verified);
+    verifyAnswerButton.textContent = currentQuestion.verified ? "تم التحقق من الإجابة" : "تحقق من الإجابة";
+
+    const markedQuestions = state.questions
+      .map((item, index) => ({ item, index }))
+      .filter(({ item }) => item.reviewLater);
+    reviewLaterPanel.hidden = markedQuestions.length === 0;
+    reviewLaterItems.replaceChildren();
+    markedQuestions.forEach(({ index }) => {
+      const jumpButton = document.createElement("button");
+      jumpButton.type = "button";
+      jumpButton.className = "review-later-item";
+      jumpButton.textContent = `السؤال ${index + 1}`;
+      jumpButton.addEventListener("click", () => {
+        state.currentIndex = index;
+        saveState();
+        renderQuestion();
+        document.getElementById("questionText").scrollIntoView({ block: "center", behavior: "smooth" });
+      });
+      reviewLaterItems.appendChild(jumpButton);
+    });
+  }
+
+  function advanceAfterAnswer() {
+    if (!state.autoAdvance || state.status !== "in-progress" || !finishDialog.hidden
+      || state.currentIndex >= state.questions.length - 1) return;
+    state.currentIndex += 1;
+    saveState();
+    renderQuestion();
+  }
+
   function renderQuestion() {
+    window.clearTimeout(advanceTimeout);
     const question = state.questions[state.currentIndex];
     const questionNumber = state.currentIndex + 1;
     const progress = Math.round((questionNumber / state.questions.length) * 100);
@@ -551,10 +774,30 @@ function setupQuizPage() {
     document.getElementById("progressPercent").textContent = `${progress}%`;
     document.getElementById("progressBar").style.width = `${progress}%`;
     document.getElementById("progressTrack").setAttribute("aria-valuenow", progress);
+    document.querySelector(".question-label").textContent = question.type === "true-false"
+      ? "صح أو خطأ"
+      : question.type === "fix-code" ? "تصحيح الكود" : "ضع دائرة";
     window.ExamCodeFormatter.render(document.getElementById("questionText"), question.question);
     answerOptions.replaceChildren();
 
-    question.options.forEach((optionText, optionIndex) => {
+    if (question.type === "fix-code") {
+      const editorLabel = document.createElement("label");
+      editorLabel.className = "code-answer-label";
+      editorLabel.textContent = "عدّل الكود ليحقق المطلوب:";
+      const editor = document.createElement("textarea");
+      editor.className = "code-answer-editor";
+      editor.dir = "ltr";
+      editor.spellcheck = false;
+      editor.setAttribute("aria-label", "محرر تصحيح الكود");
+      editor.value = question.answer ?? question.starterCode;
+      editor.disabled = question.verified;
+      editor.addEventListener("input", () => {
+        question.answer = editor.value;
+        saveState();
+        updateQuestionProgress();
+      });
+      answerOptions.append(editorLabel, editor);
+    } else question.options.forEach((optionText, optionIndex) => {
       const label = document.createElement("label");
       label.className = `answer-option${question.selectedIndex === optionIndex ? " selected" : ""}`;
       const radio = document.createElement("input");
@@ -562,6 +805,7 @@ function setupQuizPage() {
       radio.name = "answer";
       radio.value = optionIndex;
       radio.checked = question.selectedIndex === optionIndex;
+      radio.disabled = question.verified;
       const text = document.createElement("div");
       text.className = "answer-option-text";
       window.ExamCodeFormatter.render(text, optionText);
@@ -569,6 +813,7 @@ function setupQuizPage() {
         question.selectedIndex = optionIndex;
         saveState();
         renderQuestion();
+        advanceAfterAnswer();
       });
       label.append(radio, text);
       answerOptions.appendChild(label);
@@ -576,17 +821,15 @@ function setupQuizPage() {
 
     previousButton.disabled = state.currentIndex === 0;
     nextButton.disabled = state.currentIndex === state.questions.length - 1;
-    const unanswered = state.questions.filter((item) => item.selectedIndex === null).length;
-    document.getElementById("unansweredCount").textContent =
-      unanswered ? `بقي ${unanswered} سؤالاً دون إجابة.` : "تمت الإجابة عن جميع الأسئلة.";
-
     questionMap.replaceChildren();
     state.questions.forEach((item, index) => {
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = index + 1;
-      button.setAttribute("aria-label", `انتقل إلى السؤال ${index + 1}${item.selectedIndex === null ? "، غير مجاب" : "، تمت الإجابة"}`);
-      if (item.selectedIndex !== null) button.classList.add("answered");
+      button.setAttribute("aria-label", `انتقل إلى السؤال ${index + 1}${isQuestionAnswered(item) ? "، تمت الإجابة" : "، غير مجاب"}${item.verified ? "، تم التحقق" : ""}${item.reviewLater ? "، معلّم للمراجعة" : ""}`);
+      if (isQuestionAnswered(item)) button.classList.add("answered");
+      if (item.reviewLater) button.classList.add("marked-for-review");
+      if (item.verified) button.classList.add(item.isCorrect ? "verified-correct" : "verified-wrong");
       if (index === state.currentIndex) button.classList.add("current");
       button.addEventListener("click", () => {
         state.currentIndex = index;
@@ -595,6 +838,7 @@ function setupQuizPage() {
       });
       questionMap.appendChild(button);
     });
+    updateQuestionProgress();
   }
 
   function updateTimer() {
@@ -625,6 +869,35 @@ function setupQuizPage() {
       renderQuestion();
     }
   });
+  markForReviewButton.addEventListener("click", () => {
+    const question = state.questions[state.currentIndex];
+    question.reviewLater = !question.reviewLater;
+    saveState();
+    updateQuestionProgress();
+  });
+  autoAdvanceButton.addEventListener("click", () => {
+    state.autoAdvance = !state.autoAdvance;
+    window.clearTimeout(advanceTimeout);
+    saveState();
+    updateQuestionProgress();
+    const question = state.questions[state.currentIndex];
+    if (question.verified || (question.options && isQuestionAnswered(question))) {
+      advanceAfterAnswer();
+    }
+  });
+  verifyAnswerButton.addEventListener("click", () => {
+    const question = state.questions[state.currentIndex];
+    if (question.verified || !isQuestionAnswered(question)) return;
+    question.verified = true;
+    question.isCorrect = question.type === "fix-code"
+      ? evaluateFixCodeAnswer(question, question.answer)
+      : question.selectedIndex === question.correctIndex;
+    saveState();
+    renderQuestion();
+    if (state.autoAdvance) {
+      advanceTimeout = window.setTimeout(advanceAfterAnswer, 900);
+    }
+  });
   nextButton.addEventListener("click", () => {
     if (state.currentIndex < state.questions.length - 1) {
       state.currentIndex += 1;
@@ -633,7 +906,8 @@ function setupQuizPage() {
     }
   });
   finishButton.addEventListener("click", () => {
-    const unanswered = state.questions.filter((question) => question.selectedIndex === null).length;
+    window.clearTimeout(advanceTimeout);
+    const unanswered = state.questions.filter((question) => !isQuestionAnswered(question)).length;
     dialogText.textContent = unanswered
       ? `ما زال هناك ${unanswered} سؤال دون إجابة. هل تريد تسليم الامتحان الآن؟`
       : "أجبت عن جميع الأسئلة. هل تريد تسليم الامتحان الآن؟";

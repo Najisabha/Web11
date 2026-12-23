@@ -1,0 +1,1612 @@
+{
+  "subjectId": "bootstrap",
+  "subject": "Bootstrap",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "مكتبة البوتستراب",
+      "questions": [
+        {
+          "id": "bootstrap-1-01",
+          "lesson": 1,
+          "question": "في أي عام ظهرت مكتبة Bootstrap رسميًا وفق الكتاب؟",
+          "options": [
+            "2001",
+            "2011",
+            "1995",
+            "2020"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: 2011. ظهرت رسميًا عام 2011.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-1-02",
+          "lesson": 1,
+          "question": "ما الشركة التي طوّر مبرمجوها Bootstrap في بدايتها؟",
+          "options": [
+            "Adobe",
+            "Twitter",
+            "Google",
+            "Microsoft"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: Twitter. بدأت المكتبة في موقع Twitter.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-1-03",
+          "lesson": 1,
+          "question": "ما الهدف الرئيس من استخدام Bootstrap في تصميم الويب؟",
+          "options": [
+            "استبدال المتصفح",
+            "إنشاء قواعد البيانات",
+            "تسريع بناء واجهات متجاوبة باستخدام عناصر جاهزة",
+            "تحويل HTML إلى لغة خادم"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: تسريع بناء واجهات متجاوبة باستخدام عناصر جاهزة. تقدم المكتبة تنسيقات ومكونات قابلة لإعادة الاستخدام.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-1-04",
+          "lesson": 1,
+          "question": "من أي موقع يمكن تنزيل Bootstrap رسميًا؟",
+          "options": [
+            "bootstrap.net",
+            "getbootstrap.com",
+            "html.com",
+            "twitter.com"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: getbootstrap.com. الموقع الرسمي هو getbootstrap.com.",
+          "bookPages": "280"
+        },
+        {
+          "id": "bootstrap-1-05",
+          "lesson": 1,
+          "question": "أي ملف يحتوي على تنسيقات Bootstrap المضغوطة؟",
+          "options": [
+            "bootstrap.min.css",
+            "bootstrap.min.js",
+            "bootstrap.html",
+            "index.html"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: bootstrap.min.css. ملف CSS يضم قواعد التنسيق.",
+          "bookPages": "281-282"
+        },
+        {
+          "id": "bootstrap-1-06",
+          "lesson": 1,
+          "question": "أي فئة تستخدم لحاوية بعرض كامل؟",
+          "options": [
+            "container-fluid",
+            "row-fluid",
+            "container-fixed",
+            "col-full"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: container-fluid. الحاوية السائلة تمتد بعرض المساحة المتاحة.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-1-07",
+          "lesson": 1,
+          "question": "كم عمودًا يتكون منها الصف في نظام Grid القياسي؟",
+          "options": [
+            "16",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: 12. تُحسب عروض الأعمدة بوحدات من أصل 12.",
+          "bookPages": "285"
+        },
+        {
+          "id": "bootstrap-1-08",
+          "lesson": 1,
+          "question": "أي فئة تمثل صفًا داخل نظام الشبكة؟",
+          "options": [
+            "container-col",
+            "grid-row",
+            "row",
+            "table-row"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: row. تضم row الأعمدة.",
+          "bookPages": "285"
+        },
+        {
+          "id": "bootstrap-1-09",
+          "lesson": 1,
+          "question": "أي فئة تمنح النص اللون الدال على النجاح؟",
+          "options": [
+            "text-success",
+            "text-danger",
+            "bg-success",
+            "alert-success"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: text-success. text-success تضبط لون النص لا خلفيته.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-1-10",
+          "lesson": 1,
+          "question": "ما الفئة الأساسية لتنسيق جدول Bootstrap؟",
+          "options": [
+            "table",
+            "form-table",
+            "table-base",
+            "table-style"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: table. تضاف table إلى عنصر table.",
+          "bookPages": "292"
+        },
+        {
+          "id": "bootstrap-1-11",
+          "lesson": 1,
+          "question": "أي فئة تنسق حقول الإدخال النصية في النماذج؟",
+          "options": [
+            "input-group-text",
+            "form-check",
+            "form-control",
+            "form-inline"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: form-control. form-control هي الفئة المخصصة لحقول النص ونحوها.",
+          "bookPages": "298"
+        },
+        {
+          "id": "bootstrap-1-12",
+          "lesson": 1,
+          "question": "ما الفئة الأساسية المستخدمة مع فئات ألوان الأزرار؟",
+          "options": [
+            "button-style",
+            "btn",
+            "button",
+            "btn-base"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: btn. btn تمنح الزر التنسيق الأساسي.",
+          "bookPages": "304"
+        },
+        {
+          "id": "bootstrap-1-13",
+          "lesson": 1,
+          "question": "أي فئة تجعل الصورة متجاوبة مع عرض حاويتها؟",
+          "options": [
+            "image-responsive",
+            "img-fixed",
+            "img-thumbnail-only",
+            "img-fluid"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: img-fluid. img-fluid تقيد أقصى عرض الصورة بعرض الحاوية وتحافظ على النسبة.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-1-14",
+          "lesson": 1,
+          "question": "ما الفئة الأساسية التي تُنشئ حاوية البطاقة؟",
+          "options": [
+            "panel-card",
+            "card-body",
+            "card-header",
+            "card"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: card. card هي الحاوية الخارجية للبطاقة.",
+          "bookPages": "308"
+        },
+        {
+          "id": "bootstrap-1-15",
+          "lesson": 1,
+          "question": "ما الفئة الأساسية لشريط التنقل؟",
+          "options": [
+            "nav-item",
+            "nav-link",
+            "navbar-brand",
+            "navbar"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "الإجابة: navbar. navbar تضبط الشريط الخارجي.",
+          "bookPages": "318"
+        },
+        {
+          "id": "bootstrap-1-16",
+          "lesson": 1,
+          "question": "إذا كان ملف index.html بجانب مجلد css، فما الربط المحلي الصحيح؟",
+          "options": [
+            "<script src=\"css/bootstrap.min.css\"></script>",
+            "<link rel=\"stylesheet\" src=\"css/bootstrap.min.css\">",
+            "<link href=\"js/bootstrap.min.js\" rel=\"stylesheet\">",
+            "<link rel=\"stylesheet\" href=\"css/bootstrap.min.css\">"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: <link rel=\"stylesheet\" href=\"css/bootstrap.min.css\">. link يستخدم href لربط ملف CSS.",
+          "bookPages": "282"
+        },
+        {
+          "id": "bootstrap-1-17",
+          "lesson": 1,
+          "question": "ما وظيفة width=device-width ضمن viewport؟",
+          "options": [
+            "جعل كل الأعمدة 12 وحدة",
+            "ضبط عرض إطار العرض وفق عرض الجهاز بوحدات CSS",
+            "زيادة حجم الخط تلقائيًا",
+            "تعيين عرض الصفحة دائمًا إلى 1200px"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: ضبط عرض إطار العرض وفق عرض الجهاز بوحدات CSS. يساعد ضبط viewport على الاستجابة المناسبة لأجهزة الهاتف.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-1-18",
+          "lesson": 1,
+          "question": "ما الفرق بين container وcontainer-fluid في Bootstrap 4؟",
+          "options": [
+            "الأولى ذات أقصى عرض يتغير حسب نقطة التوقف والثانية بعرض كامل",
+            "الأولى للجداول والثانية للنماذج",
+            "لا فرق بينهما على أي شاشة",
+            "الأولى بعرض كامل والثانية بعرض ثابت 300px"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: الأولى ذات أقصى عرض يتغير حسب نقطة التوقف والثانية بعرض كامل. container لها حدود عرض متجاوبة أما container-fluid فتبقى بعرض كامل.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-1-19",
+          "lesson": 1,
+          "question": "كم تشغل col-sm-4 من عرض الصف عند عرض 600px؟",
+          "options": [
+            "النصف",
+            "ثلاثة أرباع",
+            "الربع",
+            "الثلث"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: الثلث. 4 من 12 تساوي الثلث و600 تتجاوز 576.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-20",
+          "lesson": 1,
+          "question": "ماذا يعني الشرط @media (min-width: 600px)؟",
+          "options": [
+            "تطبق عند عرض أقل من 600px فقط",
+            "تطبق عند ارتفاع 600px فأكثر",
+            "تطبق القاعدة عند عرض إطار عرض 600px فأكثر",
+            "تطبق مرة واحدة عند 600px فقط"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: تطبق القاعدة عند عرض إطار عرض 600px فأكثر. min-width حد أدنى شامل.",
+          "bookPages": "287"
+        },
+        {
+          "id": "bootstrap-1-21",
+          "lesson": 1,
+          "question": "أي صيغة تعرض عنوانًا بفئة العرض الكبيرة؟",
+          "options": [
+            "<h1 class=\"text-display\">عنوان</h1>",
+            "<display-1>عنوان</display-1>",
+            "<h1 class=\"display-1\">عنوان</h1>",
+            "<h1 style=\"display-1\">عنوان</h1>"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: <h1 class=\"display-1\">عنوان</h1>. display-1 فئة تنسيق تضاف للعنصر.",
+          "bookPages": "288"
+        },
+        {
+          "id": "bootstrap-1-22",
+          "lesson": 1,
+          "question": "أي كود يبيّن النص بوصفه نصًا مميزًا؟",
+          "options": [
+            "<abbr>مهم</abbr>",
+            "<small>مهم</small>",
+            "<title>مهم</title>",
+            "<mark>مهم</mark>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: <mark>مهم</mark>. mark يميز النص بخلفية.",
+          "bookPages": "289"
+        },
+        {
+          "id": "bootstrap-1-23",
+          "lesson": 1,
+          "question": "ما الاستخدام المناسب لخاصية title في <abbr title=\"HyperText Markup Language\">HTML</abbr>؟",
+          "options": [
+            "ضبط نوع خط الاختصار",
+            "إخفاء الاختصار نهائيًا",
+            "تقديم التفسير الكامل للاختصار",
+            "تغيير امتداد الملف"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: تقديم التفسير الكامل للاختصار. title يحمل التوسعة أو وصف الاختصار.",
+          "bookPages": "289"
+        },
+        {
+          "id": "bootstrap-1-24",
+          "lesson": 1,
+          "question": "أي فئة تجعل خلفية العنصر تدل على التحذير؟",
+          "options": [
+            "btn-warning",
+            "text-warning",
+            "bg-danger",
+            "bg-warning"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: bg-warning. بادئة bg تستخدم للخلفيات وwarning للتحذير.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-1-25",
+          "lesson": 1,
+          "question": "أي تركيب مناسب لتنبيه نجاح؟",
+          "options": [
+            "class=\"btn alert-success\"",
+            "class=\"alert alert-success\"",
+            "class=\"alert bg-warning\"",
+            "class=\"alert text-success\""
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: class=\"alert alert-success\". تنبيه النجاح يجمع alert والفئة السياقية alert-success.",
+          "bookPages": "291"
+        },
+        {
+          "id": "bootstrap-1-26",
+          "lesson": 1,
+          "question": "أي فئة تضيف تأثيرًا عند مرور المؤشر فوق صفوف جسم الجدول؟",
+          "options": [
+            "table-active",
+            "table-striped",
+            "table-bordered",
+            "table-hover"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: table-hover. table-hover تبرز صفوف tbody عند المرور.",
+          "bookPages": "293"
+        },
+        {
+          "id": "bootstrap-1-27",
+          "lesson": 1,
+          "question": "ما الفرق بين table-bordered وtable-striped؟",
+          "options": [
+            "الأولى للترويسة والثانية للأعمدة",
+            "الأولى تخفي الحدود والثانية تدمج الخلايا",
+            "الأولى تضيف حدودًا والثانية تلوّن صفوفًا متناوبة",
+            "الأولى تضيف تمريرًا والثانية تصغّر الخط"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: الأولى تضيف حدودًا والثانية تلوّن صفوفًا متناوبة. كل فئة تضيف نمطًا مستقلًا.",
+          "bookPages": "293"
+        },
+        {
+          "id": "bootstrap-1-28",
+          "lesson": 1,
+          "question": "أي فئة سياقية تستخدم لتمييز صف جدول بحالة خطر؟",
+          "options": [
+            "alert-danger",
+            "btn-danger",
+            "table-danger",
+            "table-hover"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: table-danger. table-danger مناسبة للعناصر الجدولية.",
+          "bookPages": "294-295"
+        },
+        {
+          "id": "bootstrap-1-29",
+          "lesson": 1,
+          "question": "أين توضع table-responsive عادة لمنع عرض الجدول الكبير من إفساد التخطيط؟",
+          "options": [
+            "في العنصر caption",
+            "داخل خلية td واحدة",
+            "في كل عنصر tr",
+            "في عنصر div يحيط بالجدول"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: في عنصر div يحيط بالجدول. الحاوية تسمح بالتمرير الأفقي عند الحاجة.",
+          "bookPages": "296"
+        },
+        {
+          "id": "bootstrap-1-30",
+          "lesson": 1,
+          "question": "أي فئة تتيح ترتيب عناصر النموذج في سطر على الشاشات المناسبة؟",
+          "options": [
+            "form-inline",
+            "form-group",
+            "form-check",
+            "form-row-inline"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: form-inline. form-inline تتيح التخطيط الأفقي على الشاشات من 576px فأكبر.",
+          "bookPages": "299"
+        },
+        {
+          "id": "bootstrap-1-31",
+          "lesson": 1,
+          "question": "أي خاصية تتيح اختيار أكثر من عنصر من قائمة select؟",
+          "options": [
+            "multiple",
+            "disabled",
+            "checked",
+            "selected"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: multiple. multiple تسمح بتحديد خيارات متعددة.",
+          "bookPages": "300"
+        },
+        {
+          "id": "bootstrap-1-32",
+          "lesson": 1,
+          "question": "أي فئة تستخدم بجانب form-check لترتيب خيارات الاختيار أفقيًا؟",
+          "options": [
+            "form-check-inline",
+            "form-control-inline",
+            "form-inline-check",
+            "check-row"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: form-check-inline. تطبق form-check-inline على حاوية كل اختيار.",
+          "bookPages": "300"
+        },
+        {
+          "id": "bootstrap-1-33",
+          "lesson": 1,
+          "question": "أي خاصية تمنع المستخدم من تعديل حقل إدخال معطّل؟",
+          "options": [
+            "required",
+            "name",
+            "disabled",
+            "multiple"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: disabled. disabled تجعل عنصر الإدخال غير قابل للتفاعل.",
+          "bookPages": "301"
+        },
+        {
+          "id": "bootstrap-1-34",
+          "lesson": 1,
+          "question": "أي الفئات تعطي زرًا بحد تحذيري دون تعبئة افتراضية؟",
+          "options": [
+            "btn bg-warning",
+            "btn btn-warning",
+            "btn btn-outline-danger",
+            "btn btn-outline-warning"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: btn btn-outline-warning. outline-warning يحدد نمط الزر المحيطي التحذيري.",
+          "bookPages": "305"
+        },
+        {
+          "id": "bootstrap-1-35",
+          "lesson": 1,
+          "question": "ما الفئة التي تجعل الزر يشغل كامل عرض العنصر الأب؟",
+          "options": [
+            "btn-block",
+            "btn-lg",
+            "btn-fullscreen",
+            "btn-sm"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: btn-block. btn-block تضبط عرض الزر إلى كامل الحاوية.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-1-36",
+          "lesson": 1,
+          "question": "كيف نوسّط صورة أفقيًا باستخدام الفئات الواردة في الدرس؟",
+          "options": [
+            "class=\"mx-auto float-right\"",
+            "class=\"float-right img-thumbnail\"",
+            "class=\"float-left d-block\"",
+            "class=\"mx-auto d-block\""
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: class=\"mx-auto d-block\". عرض الصورة ككتلة وهوامش أفقية تلقائية يحقق التوسيط.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-1-37",
+          "lesson": 1,
+          "question": "أي فئة تستخدم لمحتوى البطاقة الرئيس؟",
+          "options": [
+            "card-footer",
+            "card-img-top",
+            "card-body",
+            "card-header"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: card-body. card-body تحيط بمحتوى البطاقة.",
+          "bookPages": "308"
+        },
+        {
+          "id": "bootstrap-1-38",
+          "lesson": 1,
+          "question": "أي فئة إضافية تعطي الشارة شكلًا كبسوليًا؟",
+          "options": [
+            "badge-pill",
+            "badge-circle",
+            "badge-block",
+            "badge-rounded"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: badge-pill. badge-pill تزيد استدارة أطراف الشارة.",
+          "bookPages": "310-311"
+        },
+        {
+          "id": "bootstrap-1-39",
+          "lesson": 1,
+          "question": "أي فئة توضع على li في مكوّن ترقيم الصفحات؟",
+          "options": [
+            "nav-item",
+            "page-item",
+            "pagination",
+            "page-link"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: page-item. pagination للحاوية، وpage-item للعناصر المفردة.",
+          "bookPages": "312"
+        },
+        {
+          "id": "bootstrap-1-40",
+          "lesson": 1,
+          "question": "أي فئة إضافية تجعل قائمة nav رأسية؟",
+          "options": [
+            "nav-tabs",
+            "flex-column",
+            "justify-content-end",
+            "justify-content-center"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "الإجابة: flex-column. flex-column تحول اتجاه عناصر flex إلى عمودي.",
+          "bookPages": "316"
+        },
+        {
+          "id": "bootstrap-1-41",
+          "lesson": 1,
+          "question": "صفحة مرتبطة بملف Bootstrap CSS وتظهر الأزرار منسقة، لكن زر الطي لا يعمل رغم تطابق المعرّفات. ما الإجراء الأنسب في Bootstrap 4.3.1؟",
+          "options": [
+            "إعادة ربط ملف CSS وحده مرتين",
+            "تحميل jQuery ثم ملفات JavaScript اللازمة لـ Bootstrap",
+            "إضافة container-fluid إلى الزر",
+            "استبدال btn بـ text-primary"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تحميل jQuery ثم ملفات JavaScript اللازمة لـ Bootstrap. التنسيقات تعمل عبر CSS، أما الطي فيحتاج JavaScript الخاص بالمكتبة واعتماداته.",
+          "bookPages": "282-284"
+        },
+        {
+          "id": "bootstrap-1-42",
+          "lesson": 1,
+          "question": "في صفحة هاتف تُحمّل Bootstrap بنجاح لكن المتصفح يعرض التخطيط بعرض افتراضي كبير ثم يصغّره. أي إضافة تعالج إعداد عرض الصفحة مباشرة؟",
+          "options": [
+            "<meta name=\"viewport\" content=\"width=1200\">",
+            "<html lang=\"ar\">",
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+            "<meta charset=\"UTF-8\">"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. ضبط إطار العرض وفق عرض الجهاز يسمح بتطبيق نقاط التوقف على العرض الصحيح.",
+          "bookPages": "284-285"
+        },
+        {
+          "id": "bootstrap-1-43",
+          "lesson": 1,
+          "question": "مطلوب أن تمتد خلفية غلاف الصفحة إلى كامل العرض بينما يظل المحتوى الداخلي محدد العرض على الشاشات الكبيرة. أي بنية أنسب؟",
+          "options": [
+            "<div class=\"row\"><div class=\"row\">المحتوى</div></div>",
+            "<div class=\"container\"><div class=\"container-fluid\">المحتوى</div></div>",
+            "<div class=\"container\"><div class=\"container\">المحتوى</div></div>",
+            "<div class=\"container-fluid\"><div class=\"container\">المحتوى</div></div>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <div class=\"container-fluid\"><div class=\"container\">المحتوى</div></div>. الغلاف السائل يمتد إلى الخارج والحاوية الداخلية تقيد العرض وفق نقطة التوقف.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-1-44",
+          "lesson": 1,
+          "question": "صف فيه ثلاثة أعمدة col-sm-3 وcol-sm-4 وcol-sm-5. عند 700px ما النتيجة؟",
+          "options": [
+            "يلتف العمود الأخير",
+            "تظهر عموديًا بعرض كامل",
+            "تظهر في صف واحد بنسبة 3:4:5",
+            "تظهر بأعراض متساوية"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تظهر في صف واحد بنسبة 3:4:5. مجموع الوحدات 12 والعرض تجاوز حد sm.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-45",
+          "lesson": 1,
+          "question": "صف فيه col-sm-7 وcol-sm-6. عند 650px ومع عدم وجود تعديلات CSS، ماذا يحدث؟",
+          "options": [
+            "ينتقل العمود الثاني إلى سطر جديد",
+            "يختفي العمود الثاني",
+            "يتقلص العمودان تلقائيًا لعرض 6 وحدات",
+            "يظهران جنبًا إلى جنب بعرض 13 وحدة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: ينتقل العمود الثاني إلى سطر جديد. المجموع 13 يتجاوز سعة الصف البالغة 12.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-46",
+          "lesson": 1,
+          "question": "إذا أردت عمودين متساويين بدءًا من 576px ويتراصّان تحته، فأي فئتين تختار؟",
+          "options": [
+            "col-md-6 وcol-md-6",
+            "col-sm-4 وcol-sm-8",
+            "col-sm-6 وcol-sm-6",
+            "col-6 وcol-6"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: col-sm-6 وcol-sm-6. حد sm هو 576px و6 وحدات نصف الصف.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-47",
+          "lesson": 1,
+          "question": "عند عرض 575px، ما ناتج صف يضم col-sm-4 وcol-sm-8 دون فئات أعمدة أخرى؟",
+          "options": [
+            "يختفي العمود ذو الثماني وحدات",
+            "عمودان بجانب بعضهما بنسبة 1:2",
+            "عمودان متراصان كل منهما بعرض كامل",
+            "عمودان متساويان في سطر واحد"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: عمودان متراصان كل منهما بعرض كامل. قبل حد sm لا يطبق التقسيم المحدد له.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-48",
+          "lesson": 1,
+          "question": "صف يحوي ثلاثة أعمدة كل منها col-md-4. عند عرض 767px ما النتيجة وفق Bootstrap 4.3.1؟",
+          "options": [
+            "تراص عمودي للأعمدة الثلاثة",
+            "عرض كل عمود 4px",
+            "ثلاثة أعمدة متساوية في صف واحد",
+            "عمودان في سطر والثالث تحته"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تراص عمودي للأعمدة الثلاثة. حد md الفعلي 768px ولذلك لا يعمل تقسيم md عند 767.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-49",
+          "lesson": 1,
+          "question": "عند عرض 780px يحتوي الصف على col-md-3 وcol-md-9. كيف يظهران؟",
+          "options": [
+            "كلاهما بعرض كامل",
+            "الربع وثلاثة الأرباع في صف واحد",
+            "النصف والنصف",
+            "الثلث والثلثان"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: الربع وثلاثة الأرباع في صف واحد. حد md الفعلي 768px و3/12 ربع.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-50",
+          "lesson": 1,
+          "question": "عنصر يحمل class=\"col-sm-6 col-lg-3\"؛ ما نسبة عرضه عند 1024px؟",
+          "options": [
+            "100%",
+            "50%",
+            "25%",
+            "75%"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: 25%. عند lg تتغلب فئة col-lg-3 على col-sm-6.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-51",
+          "lesson": 1,
+          "question": "كيف تصمم أربعة أعمدة متساوية في الشاشات الكبيرة من 992px، وعمودين في الصف عند 600px، وعمودًا واحدًا عند 400px؟",
+          "options": [
+            "إعطاء كل عنصر col-sm-3 col-lg-6",
+            "إعطاء كل عنصر col-md-6 col-xl-3",
+            "إعطاء كل عنصر col-6 col-lg-3",
+            "إعطاء كل عنصر col-sm-6 col-lg-3"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: إعطاء كل عنصر col-sm-6 col-lg-3. sm يجعل كل عنصر نصف العرض، وlg ربعه؛ تحت sm يأخذ عرضًا كاملًا.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-52",
+          "lesson": 1,
+          "question": "صف يحوي خمسة عناصر كل منها col-lg-3. عند 1100px كيف توزع العناصر؟",
+          "options": [
+            "أربعة في السطر الأول وواحد في الثاني",
+            "خمسة متساوية في سطر واحد",
+            "ثلاثة في الأول واثنان في الثاني",
+            "خمسة أسطر كل عنصر في سطر"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: أربعة في السطر الأول وواحد في الثاني. كل أربعة عناصر تستهلك 12 وحدة، فيلتف الخامس.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-53",
+          "lesson": 1,
+          "question": "صف فيه عمودان فقط من النوع col دون أرقام. إذا لم توجد فئات عرض أخرى أو محتويات تفرض عرضًا أكبر، فما السلوك المتوقع؟",
+          "options": [
+            "كل منهما صف مستقل دائمًا",
+            "الأول وحدتان والثاني عشر وحدات",
+            "يتقاسمان العرض بالتساوي",
+            "كل منهما 12px"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: يتقاسمان العرض بالتساوي. الأعمدة التلقائية المتساوية تتقاسم المساحة المتاحة.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-54",
+          "lesson": 1,
+          "question": "أي بناء صحيح لنظام الشبكة إذا كان المطلوب حاوية بداخلها صف يضم عمودين؟",
+          "options": [
+            "<div class=\"row\"><div class=\"row\">A</div><div class=\"row\">B</div></div>",
+            "<div class=\"container\"><div class=\"table\"><div class=\"col\">A</div><div class=\"col\">B</div></div></div>",
+            "<div class=\"col\"><div class=\"container\"><div class=\"row\">A B</div></div></div>",
+            "<div class=\"container\"><div class=\"row\"><div class=\"col\">A</div><div class=\"col\">B</div></div></div>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <div class=\"container\"><div class=\"row\"><div class=\"col\">A</div><div class=\"col\">B</div></div></div>. التسلسل المعتاد حاوية ثم صف ثم أعمدة.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-1-55",
+          "lesson": 1,
+          "question": "لدينا قاعدة media query عند min-width:600px، وصف بأعمدة col-sm-6. عند عرض 580px أي عبارة صحيحة؟",
+          "options": [
+            "تعمل أعمدة sm ولا تعمل قاعدة media المذكورة",
+            "لا تعمل أي منهما",
+            "تعمل الاثنتان",
+            "تعمل القاعدة ولا تعمل أعمدة sm"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تعمل أعمدة sm ولا تعمل قاعدة media المذكورة. sm يبدأ عند 576px، بينما القاعدة المنفصلة تبدأ عند 600px.",
+          "bookPages": "287"
+        },
+        {
+          "id": "bootstrap-1-56",
+          "lesson": 1,
+          "question": "يريد المصمم عنوانًا من المستوى الثاني بحجم العرض display-1، ثم عبارة أصغر داخله. أي كود أنسب؟",
+          "options": [
+            "<h1 class=\"small\">الويب <display-1>مقدمة</display-1></h1>",
+            "<h2 class=\"text-muted\"><mark>الويب</mark> مقدمة</h2>",
+            "<display-1>الويب <h2>مقدمة</h2></display-1>",
+            "<h2 class=\"display-1\">الويب <small>مقدمة</small></h2>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <h2 class=\"display-1\">الويب <small>مقدمة</small></h2>. h2 يحافظ على مستوى العنوان وdisplay-1 يغير مظهره وsmall تصغّر العبارة.",
+          "bookPages": "288-289"
+        },
+        {
+          "id": "bootstrap-1-57",
+          "lesson": 1,
+          "question": "مطلوب نص يدل على الخطر فوق خلفية تدل على التحذير. ما تركيب الفئات المناسب؟",
+          "options": [
+            "bg-danger text-warning",
+            "text-warning bg-warning",
+            "alert-danger text-info",
+            "text-danger bg-warning"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: text-danger bg-warning. text-danger للنص وbg-warning للخلفية.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-1-58",
+          "lesson": 1,
+          "question": "طالب وضع class=\"text-success\" على div لكنه يريد رسالة نجاح ذات مظهر تنبيه كامل بدل تغيير لون النص فقط. ما التصحيح؟",
+          "options": [
+            "class=\"btn btn-success\"",
+            "class=\"table table-success\"",
+            "class=\"alert alert-success\"",
+            "class=\"text-success bg-success\""
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: class=\"alert alert-success\". مكوّن alert يوفر المسافات والتنسيق الكامل الخاص بالتنبيه.",
+          "bookPages": "290-291"
+        },
+        {
+          "id": "bootstrap-1-59",
+          "lesson": 1,
+          "question": "أي فئة يختارها الطالب لتقليل بروز نص توضيحي مع عدم طلاء الخلفية؟",
+          "options": [
+            "alert-secondary",
+            "bg-secondary",
+            "text-warning",
+            "text-muted"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: text-muted. text-muted تقلل بروز لون النص دون تغيير الخلفية.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-1-60",
+          "lesson": 1,
+          "question": "يراد جدول ذو خطوط حدية وصفوف متناوبة اللون وتأثير المرور. أي فئات توضع على table؟",
+          "options": [
+            "table table-borderless table-striped table-hover",
+            "table-responsive table-dark table-hover",
+            "table table-bordered table-striped table-hover",
+            "table table-bordered table-active"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: table table-bordered table-striped table-hover. كل فئة تؤدي وظيفة منفصلة مع table الأساسية.",
+          "bookPages": "292-293"
+        },
+        {
+          "id": "bootstrap-1-61",
+          "lesson": 1,
+          "question": "يراد جدول عادي مع تمييز صف واحد فقط بلون النجاح. أين تستخدم table-success؟",
+          "options": [
+            "على table كاملة",
+            "على عنصر tr الذي يمثل الصف المطلوب",
+            "على container الخارجي",
+            "على كل عناصر th في الجدول"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: على عنصر tr الذي يمثل الصف المطلوب. تطبيق الفئة على tr يخصص التنسيق للصف المطلوب.",
+          "bookPages": "294-295"
+        },
+        {
+          "id": "bootstrap-1-62",
+          "lesson": 1,
+          "question": "يريد الطالب تظليل صف محدد بصورة مستمرة حتى دون مرور المؤشر. أي خيار مناسب؟",
+          "options": [
+            "إضافة table-striped إلى tr المطلوب",
+            "إضافة table-active إلى tr المطلوب",
+            "إضافة table-bordered إلى tr المطلوب",
+            "إضافة table-hover إلى tr المطلوب"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: إضافة table-active إلى tr المطلوب. table-active تميز الصف دون اشتراط مرور المؤشر.",
+          "bookPages": "293-294"
+        },
+        {
+          "id": "bootstrap-1-63",
+          "lesson": 1,
+          "question": "إذا كان الجدول class=\"table table-bordered\" والمطلوب إزالة حدوده بدلاً من إضافتها، فما التعديل الأنسب؟",
+          "options": [
+            "استبدال table-bordered بـ table-striped فقط",
+            "إضافة table-hover وإبقاء table-bordered",
+            "استبدال table-bordered بـ table-borderless",
+            "استبدال table بـ table-dark وحدها"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: استبدال table-bordered بـ table-borderless. table-borderless مخصصة لإزالة الحدود.",
+          "bookPages": "294"
+        },
+        {
+          "id": "bootstrap-1-64",
+          "lesson": 1,
+          "question": "جدول تقارير بعرض أكبر من شاشة الهاتف؛ المطلوب تمرير أفقي عند الحاجة مع الإبقاء على صفوف مخططة. أي كود صحيح؟",
+          "options": [
+            "<div class=\"container-fluid\"><table class=\"table table-bordered\">...</table></div>",
+            "<div class=\"table-striped\"><table class=\"table-responsive\">...</table></div>",
+            "<table class=\"table-striped\"><div class=\"table-responsive\">...</div></table>",
+            "<div class=\"table-responsive\"><table class=\"table table-striped\">...</table></div>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <div class=\"table-responsive\"><table class=\"table table-striped\">...</table></div>. الحاوية المتجاوبة تتعامل مع تجاوز العرض، وtable-striped على الجدول تضيف التناوب.",
+          "bookPages": "296"
+        },
+        {
+          "id": "bootstrap-1-65",
+          "lesson": 1,
+          "question": "يراد تلوين خلية واحدة فقط داخل صف عادي بلون تحذيري مع بقاء سائر الخلايا عادية. أين توضع الفئة؟",
+          "options": [
+            "<table class=\"table table-warning\">...</table>",
+            "<div class=\"table-warning\"><table>...</table></div>",
+            "<td class=\"table-warning\">...</td>",
+            "<tr class=\"table-warning\">...</tr>"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <td class=\"table-warning\">...</td>. تقييد الفئة بالخلية يحدد نطاق تلوينها.",
+          "bookPages": "295-296"
+        },
+        {
+          "id": "bootstrap-1-66",
+          "lesson": 1,
+          "question": "نموذج يحتاج حقلي اسم وبريد مرتبين عموديًا ولكل منهما مجموعة مستقلة. أي بنية مناسبة؟",
+          "options": [
+            "form يضم label بفئة input-group-text دون حقول",
+            "form يضم مجموعتي form-group، وكل منهما label وinput بفئة form-control",
+            "form يضم حقلين داخل form-check-inline",
+            "form بفئة form-inline بلا form-control"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: form يضم مجموعتي form-group، وكل منهما label وinput بفئة form-control. form-group تجمع التسمية والحقل، وform-control تنسق الحقل.",
+          "bookPages": "298-299"
+        },
+        {
+          "id": "bootstrap-1-67",
+          "lesson": 1,
+          "question": "في نموذج form-inline، عند الانتقال من شاشة 700px إلى 400px، ما السلوك الافتراضي المتجاوب؟",
+          "options": [
+            "تبقى الحقول أفقية مهما ضاق العرض",
+            "تتحول الحقول إلى أزرار",
+            "تختفي كل حقول النموذج",
+            "تتحول الحقول غالبًا إلى ترتيب رأسي بدل الأفقي"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تتحول الحقول غالبًا إلى ترتيب رأسي بدل الأفقي. تنسيق form-inline الأفقي يبدأ عند sm.",
+          "bookPages": "299"
+        },
+        {
+          "id": "bootstrap-1-68",
+          "lesson": 1,
+          "question": "أي إعداد يتيح اختيار عدة مهارات مستقلة مع ترتيبها أفقيًا؟",
+          "options": [
+            "checkbox داخل حاويات form-check form-check-inline",
+            "input type=\"text\" داخل form-group",
+            "radio بالاسم نفسه داخل form-check-inline",
+            "select من دون multiple داخل form-inline"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: checkbox داخل حاويات form-check form-check-inline. checkbox يسمح بتحديد اختيارات متعددة، والفئة inline ترتبها أفقيًا.",
+          "bookPages": "300"
+        },
+        {
+          "id": "bootstrap-1-69",
+          "lesson": 1,
+          "question": "في نموذج اختيار جنس واحد، راديو A وراديو B يمكن تحديدهما معًا بسبب اختلاف name. ما التصحيح؟",
+          "options": [
+            "تعيين id نفسه للراديوين",
+            "تعيين name نفسه للراديوين مع قيمتين مختلفتين",
+            "استخدام form-check-inline وحدها",
+            "إضافة multiple للراديوين"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تعيين name نفسه للراديوين مع قيمتين مختلفتين. عناصر radio التي تتشارك الاسم تشكل مجموعة اختيار واحد.",
+          "bookPages": "300"
+        },
+        {
+          "id": "bootstrap-1-70",
+          "lesson": 1,
+          "question": "يراد حقل اختيار متعدد ظاهر ولكنه غير قابل للتفاعل. أي بداية وسم تحقق الشرطين؟",
+          "options": [
+            "<select class=\"form-control\" multiple required>",
+            "<select class=\"form-control\" multiple disabled>",
+            "<select class=\"form-control\" disabled>",
+            "<select class=\"form-control\" selected>"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <select class=\"form-control\" multiple disabled>. multiple يسمح بتعدد الاختيار، وdisabled يعطل الحقل.",
+          "bookPages": "300-301"
+        },
+        {
+          "id": "bootstrap-1-71",
+          "lesson": 1,
+          "question": "يراد جعل حقل الإدخال النصي أكبر وفق Bootstrap 4.3.1 دون تعطيله. أي تركيب صحيح؟",
+          "options": [
+            "class=\"form-control input-lg\"",
+            "class=\"form-control form-control-lg\"",
+            "class=\"form-control\" disabled",
+            "class=\"form-control btn-lg\""
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: class=\"form-control form-control-lg\". فئة الحجم في هذا الإصدار form-control-lg.",
+          "bookPages": "301"
+        },
+        {
+          "id": "bootstrap-1-72",
+          "lesson": 1,
+          "question": "يراد ظهور الرمز @ متصلًا قبل حقل اسم المستخدم باستخدام input group في Bootstrap 4.3.1. ما التسلسل الصحيح؟",
+          "options": [
+            "input-group ثم input-group-prepend يحوي input-group-text ثم input.form-control",
+            "input-group-text يحوي form ثم input-group-prepend منفصل",
+            "input-group ثم input.form-control ثم input-group-append يحوي @",
+            "form-group ثم badge يحوي @ ثم input بدون فئة"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: input-group ثم input-group-prepend يحوي input-group-text ثم input.form-control. prepend يضع الإضافة قبل الحقل، وinput-group-text ينسقها.",
+          "bookPages": "302"
+        },
+        {
+          "id": "bootstrap-1-73",
+          "lesson": 1,
+          "question": "في نموذج سعر يراد أن تظهر وحدة العملة بعد حقل الرقم لا قبله. ما البنية الأنسب؟",
+          "options": [
+            "<div class=\"input-group\"><div class=\"input-group-prepend\"><span class=\"input-group-text\">₪</span></div><input class=\"form-control\"></div>",
+            "<div class=\"input-group\"><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">₪</span></div></div>",
+            "<div class=\"input-group\"><span class=\"input-group-prepend\">₪</span><input class=\"form-control\"></div>",
+            "<div class=\"form-check\"><input class=\"form-control\"><span class=\"badge\">₪</span></div>"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <div class=\"input-group\"><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">₪</span></div></div>. append بعد الحقل هي الإضافة اللاحقة في Bootstrap 4.",
+          "bookPages": "302"
+        },
+        {
+          "id": "bootstrap-1-74",
+          "lesson": 1,
+          "question": "يحتوي رابط على class=\"btn-outline-success\" فقط ولا يظهر كزر كامل. ما الفئة الناقصة؟",
+          "options": [
+            "button",
+            "alert",
+            "form-control",
+            "btn"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: btn. btn تضيف التنسيق الأساسي، وbtn-outline-success تعطي النمط السياقي.",
+          "bookPages": "304-305"
+        },
+        {
+          "id": "bootstrap-1-75",
+          "lesson": 1,
+          "question": "أي تركيب يعطي زر حذف صغيرًا بمحاذاة الحجم العادي للعنصر دون تعبئة افتراضية؟",
+          "options": [
+            "btn btn-outline-danger btn-lg",
+            "btn btn-danger btn-sm",
+            "btn btn-outline-danger btn-sm",
+            "btn btn-outline-warning btn-block"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: btn btn-outline-danger btn-sm. outline-danger للنمط الأحمر المحيطي وbtn-sm للحجم الأصغر.",
+          "bookPages": "305-306"
+        },
+        {
+          "id": "bootstrap-1-76",
+          "lesson": 1,
+          "question": "عنصر أب عرضه 320px، ومطلوب زر نجاح كبير يمتد بعرضه كله. أي تركيب مناسب؟",
+          "options": [
+            "btn btn-outline-success btn-sm btn-block",
+            "btn btn-success btn-sm",
+            "btn btn-success btn-lg btn-block",
+            "btn btn-success btn-lg"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: btn btn-success btn-lg btn-block. lg للحجم الكبير وblock لعرض العنصر الأب.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-1-77",
+          "lesson": 1,
+          "question": "زر تحميل نصه «جارٍ التحميل» ومطلوب مؤشر دوران صغير داخله. أي تركيب للعنصر الداخلي صحيح؟",
+          "options": [
+            "<span class=\"spinner-border btn-sm\"></span>",
+            "<span class=\"spinner-border-sm\"></span>",
+            "<span class=\"progress progress-bar\"></span>",
+            "<span class=\"spinner-border spinner-border-sm\"></span>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <span class=\"spinner-border spinner-border-sm\"></span>. spinner-border ينشئ المؤشر وspinner-border-sm يصغر حجمه.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-1-78",
+          "lesson": 1,
+          "question": "صورة عرضها الأصلي 900px داخل عمود عرضه الداخلي 300px. ماذا يحدث غالبًا عند استخدام img-fluid دون أبعاد إضافية؟",
+          "options": [
+            "يصبح عرضها 300px أو أقل وتحافظ على نسبة الأبعاد",
+            "تمتد حتمًا إلى عرض الشاشة",
+            "يصبح ارتفاعها 300px دائمًا",
+            "تبقى بعرض 900px وتقطع بقية العناصر"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: يصبح عرضها 300px أو أقل وتحافظ على نسبة الأبعاد. img-fluid تطبق max-width:100% وheight:auto.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-1-79",
+          "lesson": 1,
+          "question": "صورة مربعة، والمطلوب صورة دائرية متجاوبة. أي فئتين تجمعان الشرطين؟",
+          "options": [
+            "img-fluid rounded-circle",
+            "img-fluid rounded",
+            "float-right rounded",
+            "img-thumbnail rounded"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: img-fluid rounded-circle. rounded-circle تجعل المربع دائرة وimg-fluid تجعلها متجاوبة.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-1-80",
+          "lesson": 1,
+          "question": "صورة مستطيلة، ما المتوقع من rounded دون أي CSS آخر؟",
+          "options": [
+            "دائرة كاملة مهما كانت الأبعاد",
+            "زوايا مستديرة مع بقاء الشكل مستطيلًا",
+            "إخفاء الصورة في الشاشات الصغيرة",
+            "إضافة حد thumbnail دائمًا"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: زوايا مستديرة مع بقاء الشكل مستطيلًا. rounded تضيف انحناء للزوايا، وليست لتحويل الصورة إلى دائرة.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-1-81",
+          "lesson": 1,
+          "question": "يريد الطالب إطار صورة مصغّرة دون تعويم الصورة يمينًا أو يسارًا. أي اختيار أدق؟",
+          "options": [
+            "float-left",
+            "mx-auto d-block",
+            "float-right rounded-circle",
+            "img-thumbnail"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: img-thumbnail. img-thumbnail تضيف إطارًا وهوامش داخلية مناسبة للصورة المصغرة.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-1-82",
+          "lesson": 1,
+          "question": "مطلوب بطاقة منتج فيها رأس يحتوي الاسم وجسم يحتوي الوصف وتذييل يحتوي السعر. أي بنية سليمة؟",
+          "options": [
+            "card-header تضم card-body دون card خارجية",
+            "card تضم navbar ثم card-header فقط",
+            "card تضم card-header ثم card-body ثم card-footer",
+            "card-body تضم card ثم card-footer ثم card-header"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: card تضم card-header ثم card-body ثم card-footer. البطاقة الخارجية تحتوي أقسامها الثلاثة.",
+          "bookPages": "308"
+        },
+        {
+          "id": "bootstrap-1-83",
+          "lesson": 1,
+          "question": "في بطاقة مطلوب وضع صورة في الأعلى متبوعة بالنص في جسمها وحد أزرق أساسي. ما الاختيار؟",
+          "options": [
+            "card-body border-primary، ثم img.img-thumbnail دون بطاقة",
+            "card border-primary، ثم img.card-img-bottom ثم div.card-footer",
+            "card border-primary، ثم img.card-img-top ثم div.card-body",
+            "card bg-primary، ثم img.card-img-bottom ثم div.card-body"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: card border-primary، ثم img.card-img-top ثم div.card-body. border-primary يلوّن الحد وcard-img-top تهيئ الصورة العلوية.",
+          "bookPages": "308-309"
+        },
+        {
+          "id": "bootstrap-1-84",
+          "lesson": 1,
+          "question": "ما التغيير المناسب لنقل صورة بطاقة من أعلاها إلى أسفلها مع الحفاظ على شكل زوايا البطاقة؟",
+          "options": [
+            "إضافة float-right إلى الصورة فقط",
+            "وضع الصورة بعد جسم البطاقة وتبديل card-img-top إلى card-img-bottom",
+            "وضع الصورة قبل البطاقة وتغييرها إلى img-fluid",
+            "إبقاء الصورة في الأعلى وتغيير card-body إلى card-footer"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: وضع الصورة بعد جسم البطاقة وتبديل card-img-top إلى card-img-bottom. يجب تعديل ترتيب الصورة والفئة المناسبة للحافة السفلية.",
+          "bookPages": "308"
+        },
+        {
+          "id": "bootstrap-1-85",
+          "lesson": 1,
+          "question": "يراد زر أساسي بعنوان «الرسائل» وبداخله عدد 5 كشـارة فاتحة. أي كود مناسب؟",
+          "options": [
+            "<button class=\"btn btn-primary badge-light\">الرسائل 5</button>",
+            "<button class=\"btn btn-light\">الرسائل <span class=\"badge-primary\">5</span></button>",
+            "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light\">5</span></button>",
+            "<span class=\"badge badge-primary\">الرسائل <button>5</button></span>"
+          ],
+          "correctAnswer": 2,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light\">5</span></button>. الزر يحتفظ بفئاته والشارة عنصر مستقل داخله.",
+          "bookPages": "310"
+        },
+        {
+          "id": "bootstrap-1-86",
+          "lesson": 1,
+          "question": "يراد شارة حمراء بشكل كبسولة مع الإبقاء على دلالة الخطر. أي تركيب؟",
+          "options": [
+            "badge badge-pill badge-danger",
+            "btn btn-danger badge-pill",
+            "badge badge-pill badge-success",
+            "badge-danger rounded-circle"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: badge badge-pill badge-danger. badge الأساسية مع badge-pill وbadge-danger تحقق الشكل والدلالة.",
+          "bookPages": "310-311"
+        },
+        {
+          "id": "bootstrap-1-87",
+          "lesson": 1,
+          "question": "أي بنية تجعل شريط التقدم ممتلئًا بنسبة 75% من عرضه؟",
+          "options": [
+            "<div class=\"progress-bar\"><div class=\"progress\" style=\"width:75%\">75%</div></div>",
+            "<div class=\"progress\" style=\"width:75%\"><div class=\"progress-bar\" style=\"width:100%\">75%</div></div>",
+            "<div class=\"progress\"><div class=\"progress-bar\">75%</div></div>",
+            "<div class=\"progress\"><div class=\"progress-bar\" style=\"width:75%\">75%</div></div>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <div class=\"progress\"><div class=\"progress-bar\" style=\"width:75%\">75%</div></div>. عرض الجزء الداخلي progress-bar يحدد نسبة التعبئة من progress؛ تصغير الحاوية كلها لا يعني تعبئتها جزئيًا.",
+          "bookPages": "311-312"
+        },
+        {
+          "id": "bootstrap-1-88",
+          "lesson": 1,
+          "question": "شريط تقدم يعرض النص 90% ولكن الجزء الملوّن يشغل 40% ويحتوي style=\"width:40%\". ما التصحيح المرئي؟",
+          "options": [
+            "تغيير عرض progress-bar إلى 90%",
+            "تغيير النص إلى 90% مرة أخرى",
+            "إضافة badge-pill إلى الشريط",
+            "تغيير progress إلى progress-bar"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تغيير عرض progress-bar إلى 90%. النص لا يحدد العرض؛ التعبئة تتبع width.",
+          "bookPages": "311-312"
+        },
+        {
+          "id": "bootstrap-1-89",
+          "lesson": 1,
+          "question": "أي بنية تمثل ترقيمًا صحيحًا لصفحتين؟",
+          "options": [
+            "<ul class=\"page-item\"><li class=\"pagination\"><a class=\"page-link\">1</a></li><li>2</li></ul>",
+            "<ul class=\"pagination\"><li class=\"page-link\"><a class=\"page-item\">1</a></li><li>2</li></ul>",
+            "<div class=\"pagination\"><a class=\"nav-link\">1</a><a class=\"nav-link\">2</a></div>",
+            "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p1.html\">1</a></li><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul>"
+          ],
+          "correctAnswer": 3,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p1.html\">1</a></li><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul>. pagination للحاوية، page-item لعنصر القائمة، page-link للرابط.",
+          "bookPages": "312"
+        },
+        {
+          "id": "bootstrap-1-90",
+          "lesson": 1,
+          "question": "زر يحمل data-toggle=\"collapse\" وdata-target=\"#details\"، لكن العنصر المطلوب <div id=\"info\" class=\"collapse\">. ما التصحيح المباشر مع بقاء معرف المحتوى؟",
+          "options": [
+            "data-toggle=\"info\"",
+            "data-target=\"#info\"",
+            "data-target=\"info\"",
+            "data-target=\"#collapse\""
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: data-target=\"#info\". المحدد #info يشير إلى id الفعلي للعنصر.",
+          "bookPages": "313"
+        },
+        {
+          "id": "bootstrap-1-91",
+          "lesson": 1,
+          "question": "أي كود يعرض محتوى قابلًا للطي مخفيًا ابتداءً، ويفتحه عند الضغط على الرابط بعد تحميل JavaScript اللازمة؟",
+          "options": [
+            "<a data-toggle=\"collapse\" href=\"#d\">عرض</a><div id=\"d\" class=\"collapse\">تفاصيل</div>",
+            "<a data-toggle=\"tab\" href=\"#d\">عرض</a><div id=\"d\" class=\"collapse\">تفاصيل</div>",
+            "<a href=\"#d\">عرض</a><div id=\"d\" class=\"collapse\">تفاصيل</div>",
+            "<a data-toggle=\"collapse\" href=\"#d\">عرض</a><div id=\"d\" class=\"card\">تفاصيل</div>"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: <a data-toggle=\"collapse\" href=\"#d\">عرض</a><div id=\"d\" class=\"collapse\">تفاصيل</div>. النوع collapse والمحدد المتطابق وفئة المحتوى collapse تعمل معًا.",
+          "bookPages": "313"
+        },
+        {
+          "id": "bootstrap-1-92",
+          "lesson": 1,
+          "question": "قسمان قابلان للطي داخل حاوية id=\"faq\". كيف نجعل فتح أحدهما يغلق الآخر داخل المجموعة نفسها؟",
+          "options": [
+            "إضافة id=\"faq\" إلى كلا القسمين",
+            "إضافة data-parent=\"#faq\" إلى كل قسم قابل للطي",
+            "إضافة data-target=\"#faq\" إلى جميع الأقسام",
+            "تغيير collapse إلى nav-tabs"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: إضافة data-parent=\"#faq\" إلى كل قسم قابل للطي. data-parent تربط عناصر الطي بحاوية مشتركة لتعمل كأكورديون.",
+          "bookPages": "313-314"
+        },
+        {
+          "id": "bootstrap-1-93",
+          "lesson": 1,
+          "question": "قائمة <ul class=\"nav\"> تحتوي روابط أفقية. المطلوب محاذاتها إلى نهاية المحور الأفقي دون تبديل اتجاهها. أي فئة تضاف؟",
+          "options": [
+            "justify-content-end",
+            "flex-column",
+            "nav-tabs",
+            "justify-content-center"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: justify-content-end. justify-content-end تدفع العناصر إلى نهاية المحور الرئيس.",
+          "bookPages": "315-316"
+        },
+        {
+          "id": "bootstrap-1-94",
+          "lesson": 1,
+          "question": "إذا استُخدمت nav مع justify-content-center بدل flex-column فماذا يحدث في الحالة العادية؟",
+          "options": [
+            "تختفي الروابط غير النشطة",
+            "تبقى العناصر في صف أفقي وتتمركز",
+            "تتحول العناصر إلى عمود رأسي",
+            "تتحول إلى navbar قابلة للطي"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تبقى العناصر في صف أفقي وتتمركز. justify-content-center تضبط المحاذاة لا اتجاه flex.",
+          "bookPages": "315-316"
+        },
+        {
+          "id": "bootstrap-1-95",
+          "lesson": 1,
+          "question": "في تبويبات nav-tabs يوجد رابط href=\"#about\" data-toggle=\"tab\"، ولكن المحتوى معرفه info وفئته tab-pane. ما التعديل المناسب مع إبقاء معرف المحتوى؟",
+          "options": [
+            "تعديل href إلى \"#info\"",
+            "تعديل data-toggle إلى \"info\"",
+            "إضافة id=\"about\" إلى الرابط نفسه فقط",
+            "إزالة tab-pane"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تعديل href إلى \"#info\". رابط التبويب يشير إلى معرف لوحة المحتوى.",
+          "bookPages": "317"
+        },
+        {
+          "id": "bootstrap-1-96",
+          "lesson": 1,
+          "question": "يراد أن يظهر محتوى التبويب الأول عند التحميل ويبدل النقر المحتوى. أي تنظيم صحيح؟",
+          "options": [
+            "navbar وروابط nav-link وجميع tab-pane تحمل active",
+            "nav nav-tabs وروابط data-toggle=\"tab\"، وحاوية tab-content وبداخلها tab-pane لكل تبويب مع active للأول",
+            "nav nav-tabs وروابط data-toggle=\"collapse\" ومحتوى card-body فقط",
+            "nav وروابط href فارغة ومحتوى tab-content واحد بلا لوحات"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: nav nav-tabs وروابط data-toggle=\"tab\"، وحاوية tab-content وبداخلها tab-pane لكل تبويب مع active للأول. يلزم ربط الروابط باللوحات ذات المعرفات وتفعيل الأول ابتدائيًا.",
+          "bookPages": "317"
+        },
+        {
+          "id": "bootstrap-1-97",
+          "lesson": 1,
+          "question": "شريط navbar يحمل navbar-expand-md مع منطقة collapse navbar-collapse وزر تبديل صحيح. عند عرض 700px ثم 800px ما النتيجة المتوقعة؟",
+          "options": [
+            "قابل للطي في العرضين",
+            "يصبح قابلًا للطي عند 700px وموسعًا عند 800px",
+            "موسع عند 700px وقابل للطي عند 800px",
+            "موسع في العرضين"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: يصبح قابلًا للطي عند 700px وموسعًا عند 800px. navbar-expand-md يوسع الشريط ابتداء من 768px في الإصدار 4.3.",
+          "bookPages": "318-320"
+        },
+        {
+          "id": "bootstrap-1-98",
+          "lesson": 1,
+          "question": "المطلوب إبقاء شريط التنقل قابلًا للطي حتى عرض 991px ثم توسيعه بدءًا من 992px. أي فئة؟",
+          "options": [
+            "navbar-expand-xl",
+            "navbar-expand-lg",
+            "navbar-expand-sm",
+            "navbar-expand-md"
+          ],
+          "correctAnswer": 1,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: navbar-expand-lg. lg يبدأ عند 992px.",
+          "bookPages": "318-320"
+        },
+        {
+          "id": "bootstrap-1-99",
+          "lesson": 1,
+          "question": "في شريط قابل للطي، يريد المصمم بقاء شعار الموقع ظاهرًا حتى عندما تخفى الروابط على الهاتف. أين يضع navbar-brand؟",
+          "options": [
+            "داخل navbar وخارج div ذي الفئتين collapse navbar-collapse",
+            "داخل عنصر tab-pane منفصل",
+            "داخل div الذي يحمل collapse navbar-collapse مع الروابط",
+            "داخل أحد عناصر nav-link المخفية"
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: داخل navbar وخارج div ذي الفئتين collapse navbar-collapse. وضع العلامة خارج منطقة الطي يبقيها ظاهرة.",
+          "bookPages": "319-320"
+        },
+        {
+          "id": "bootstrap-1-100",
+          "lesson": 1,
+          "question": "زر navbar-toggler يحمل data-target=\"#menu\"، لكن قسم الروابط له id=\"links\"، وفئته collapse navbar-collapse. مع افتراض تحميل الاعتمادات، ما الإصلاح؟",
+          "options": [
+            "تعديل data-target إلى \"#links\"",
+            "تعديل data-target إلى \"links\" دون #",
+            "تعديل data-toggle إلى \"links\"",
+            "تعديل class إلى \"navbar-brand\""
+          ],
+          "correctAnswer": 0,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "الإجابة: تعديل data-target إلى \"#links\". المحدد يجب أن يتطابق مع معرف منطقة الطي.",
+          "bookPages": "319-320"
+        }
+      ]
+    }
+  ]
+}

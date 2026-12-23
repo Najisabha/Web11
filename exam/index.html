@@ -29,7 +29,7 @@
     <section class="exam-hero" aria-labelledby="examPageTitle">
       <p class="section-kicker">تدرّب واختبر فهمك</p>
       <h1 id="examPageTitle">الامتحانات الإلكترونية</h1>
-      <p>اختر المادة والدرس، خصّص امتحانك، ثم ابدأ. تُحفظ محاولتك على هذا الجهاز تلقائياً.</p>
+      <p>اختر المادة والدرس ونمط السؤال، ثم راجع إجاباتك وتقدّمك. تُحفظ المحاولة على هذا الجهاز تلقائياً.</p>
     </section>
 
     <section class="resume-card" id="resumeNotice" hidden>
@@ -53,7 +53,7 @@
           <label class="form-field" for="subjectSelect">المادة
             <select id="subjectSelect" required>
               <option value="">اختر المادة</option>
-              <option value="html">HTML</option>
+              <option value="html" selected>HTML</option>
               <option value="css">CSS</option>
               <option value="javascript">JavaScript</option>
               <option value="bootstrap">Bootstrap 4.3.1</option>
@@ -64,6 +64,14 @@
               <option value="">اختر المادة أولاً</option>
             </select>
           </label>
+          <label class="form-field" for="questionMode">نمط الأسئلة
+            <select id="questionMode" required>
+              <option value="choice">ضع دائرة (اختيار من متعدد)</option>
+              <option value="true-false">صح أو خطأ</option>
+              <option value="fix-code">تصحيح الكود</option>
+              <option value="comprehensive">امتحان شامل</option>
+            </select>
+          </label>
           <label class="form-field" for="questionCount">عدد الأسئلة
             <select id="questionCount" required>
               <option value="5">5 أسئلة</option>
@@ -72,6 +80,7 @@
               <option value="20">20 سؤالاً</option>
               <option value="30">30 سؤالاً</option>
               <option value="50">50 سؤالاً</option>
+              <option value="100">100 سؤال</option>
             </select>
           </label>
           <label class="form-field" for="difficultySelect">مستوى الصعوبة

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اختيار التذكرة | خطوط الوادي</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>خطوط الوادي</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="lines/a.html">الساحة إلى الجسر</a> |
+      <a href="lines/b.html">الجسر إلى الميناء</a> |
+      <a href="ticket.html" aria-current="page">اختيار التذكرة</a> |
+      <a href="fare.html">دليل الأجرة</a>
+    </nav>
+    <h1>اختيار التذكرة</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="fare.html#total">
+      <fieldset>
+        <legend>رحلة واحدة من الساحة إلى الميناء</legend>
+        <p><label for="pair">الوصلة</label> <select name="pair" id="pair" required><option value="">اختر</option><optgroup label="وصول الجسر الخميس"><option>A1-B2</option><option>A1-B3</option></optgroup><optgroup label="وصول الجسر الجمعة"><option>A2-B3</option></optgroup></select></p>
+        <p><label>الركاب <input name="people" type="number" min="1" max="6" required></label></p>
+        <p><label><input name="fare" type="radio" value="single" required> تذكرتان منفصلتان</label> <label><input name="fare" type="radio" value="pass" required> بطاقة موحّدة</label></p>
+      </fieldset>
+      <button type="submit">مقارنة الأجرة</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

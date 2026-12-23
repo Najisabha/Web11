@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2eaff"/><stop offset="1" stop-color="#e2d5fa"/></linearGradient></defs>
+  <rect width="800" height="480" rx="28" fill="url(#bg)"/><circle cx="700" cy="85" r="92" fill="#8b62d0" opacity=".16"/><circle cx="85" cy="405" r="90" fill="#8b62d0" opacity=".13"/>
+  <rect x="92" y="48" width="616" height="384" rx="22" fill="#fff" stroke="#ded2f1" stroke-width="2"/>
+  <path d="M114 48h572a22 22 0 0 1 22 22v36H92V70a22 22 0 0 1 22-22Z" fill="#faf7ff"/><circle cx="120" cy="83" r="6" fill="#fa8588"/><circle cx="140" cy="83" r="6" fill="#ffc857"/><circle cx="160" cy="83" r="6" fill="#55c99c"/><rect x="210" y="72" width="330" height="20" rx="10" fill="#ebe5f4"/>
+  <rect x="124" y="126" width="552" height="48" rx="10" fill="#6941a5"/><rect x="149" y="145" width="76" height="10" rx="5" fill="#fff" opacity=".9"/><rect x="419" y="145" width="48" height="10" rx="5" fill="#c9b6e7"/><rect x="482" y="145" width="48" height="10" rx="5" fill="#c9b6e7"/><rect x="545" y="145" width="95" height="10" rx="5" fill="#c9b6e7"/>
+  <text x="640" y="207" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#31384e">School Portal</text>
+  <rect x="124" y="226" width="168" height="173" rx="12" fill="#f8f5fc" stroke="#ebe5f3"/><rect x="316" y="226" width="168" height="173" rx="12" fill="#f8f5fc" stroke="#ebe5f3"/><rect x="508" y="226" width="168" height="173" rx="12" fill="#f8f5fc" stroke="#ebe5f3"/>
+  <rect x="125" y="227" width="166" height="66" rx="11" fill="#eee7f8"/><circle cx="208" cy="260" r="22" fill="#a18ac8"/>
+  <rect x="317" y="227" width="166" height="66" rx="11" fill="#e9f3ff"/><path d="M367 277l32-37 31 37Z" fill="#70a7d8"/><rect x="509" y="227" width="166" height="66" rx="11" fill="#fff1df"/><circle cx="592" cy="259" r="20" fill="#e7ae65"/>
+  <rect x="149" y="310" width="116" height="9" rx="4" fill="#c8bdd8"/><rect x="149" y="329" width="91" height="7" rx="3" fill="#e0d8ea"/><rect x="168" y="357" width="79" height="24" rx="7" fill="#6941a5"/>
+  <rect x="341" y="310" width="116" height="9" rx="4" fill="#c8bdd8"/><rect x="341" y="329" width="91" height="7" rx="3" fill="#e0d8ea"/><rect x="360" y="357" width="79" height="24" rx="7" fill="#6941a5"/>
+  <rect x="533" y="310" width="116" height="9" rx="4" fill="#c8bdd8"/><rect x="533" y="329" width="91" height="7" rx="3" fill="#e0d8ea"/><rect x="552" y="357" width="79" height="24" rx="7" fill="#6941a5"/>
+</svg>
+
+

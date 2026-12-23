@@ -1,0 +1,63 @@
+/* ألوان المشروع وقواعد القراءة */
+:root {
+  --paper: #f9f2e4;
+  --ink: #402b22;
+  --surface: #fffdf7;
+  --accent: #973e24;
+  --on-accent: #ffffff;
+  --line: #d4bda1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.8 Tahoma, Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p, figure, dl { margin: 0; }
+h1, h2, h3 { font-family: Arial, Tahoma, sans-serif; line-height: 1.3; }
+h1 { font-size: clamp(2rem, 5vw, 3.8rem); }
+h2 { font-size: clamp(1.3rem, 3vw, 1.8rem); }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+:target { scroll-margin-block: 2rem; }
+main, .mast, .end { width: min(1120px, 92%); margin-inline: auto; }
+main { padding-block: clamp(1.3rem, 4vw, 3rem); }
+.mast, .mast nav, .end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .6rem 1.4rem;
+}
+.mast { padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
+.mast a { text-decoration: none; }
+.mast nav { font-size: .92rem; }
+.mast nav a:hover, .mast [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.wordmark { font: bold 1.55rem Arial, sans-serif; }
+.wordmark::before { content: ""; display: inline-block; width: .64em; height: .64em; margin-inline-end: .4em; background: var(--accent); border-radius: 50% 50% 0; }
+.end { padding-block: 1.2rem; font-size: .85rem; border-top: 1px solid var(--line); }
+.row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.flow > * + * { margin-block-start: 1rem; }
+
+/* تنسيق مخبز الحي */
+main { display: grid; grid-template-columns: 1.6fr 1fr; align-items: start; gap: 6%; }
+h2 { margin-top: 1.8rem; color: var(--accent); }
+dl div, dt { display: flex; gap: .6rem; align-items: baseline; }
+dt { flex: 1; }
+dt::after { content: ""; flex: 1; border-bottom: 2px dotted var(--line); }
+dd { margin: 0; font-weight: bold; white-space: nowrap; font-variant-numeric: tabular-nums; }
+dl div { padding-block: .55rem; }
+aside { background: var(--surface); padding: 2rem; transform: rotate(-2deg); border-block: .5rem solid var(--accent); box-shadow: 0 16px 30px #462c1214; }
+strong { border-block-start: 2px dashed; padding-top: 1rem; }
+@media (max-width: 48rem) {
+  main { grid-template-columns: 1fr; gap: 1rem; }
+  aside { transform: none; }
+}
+@media print {
+  .mast, .end, main > section { display: none; }
+  main { display: block; }
+  aside { transform: none; box-shadow: none; border: 1px solid; }
+}

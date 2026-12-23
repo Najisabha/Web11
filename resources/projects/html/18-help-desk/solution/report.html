@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>توثيق الخلل | عيادة صفحات الويب</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>عيادة صفحات الويب</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="cases/links.html">الرابط يفتح وجهة خاطئة</a> |
+      <a href="cases/grid.html">ظهور عمود زائد</a> |
+      <a href="cases/forms.html">اختفاء حقل عند الإرسال</a> |
+      <a href="lab.html">مختبر مصغّر</a> |
+      <a href="report.html" aria-current="page">توثيق الخلل</a>
+    </nav>
+    <h1>توثيق الخلل</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="result.html#report">
+      <fieldset>
+        <legend>وصف التجربة</legend>
+        <p><label>العرض <select name="issue" required><option value="">اختر</option><option value="links">الرابط يفتح وجهة خاطئة</option><option value="grid">ظهور عمود زائد</option><option value="forms">اختفاء حقل عند الإرسال</option></select></label></p>
+        <p><label><input name="repeat" type="radio" value="always" required> دائم</label> <label><input name="repeat" type="radio" value="sometimes" required> متقطع</label></p>
+        <p><label>خطوات التكرار<br><textarea name="steps" rows="4" cols="28" minlength="12" required></textarea></label></p>
+        <p><label>المتوقع<br><textarea name="expected" rows="4" cols="28" minlength="12" required></textarea></label></p>
+        <p><label>ما حدث<br><textarea name="actual" rows="4" cols="28" minlength="12" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">عرض بيانات البلاغ</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

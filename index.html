@@ -108,13 +108,34 @@
       <a class="hero-button exam-submit" href="exam/index.html">ابدأ الامتحان <span aria-hidden="true">←</span></a>
     </section>
 
-    <section class="feature-section projects-section reveal-on-start" id="projects" aria-labelledby="projectsTitle" hidden>
-      <div class="feature-copy">
-        <p class="section-kicker">قريباً</p>
-        <h2 id="projectsTitle">المشاريع</h2>
-        <p>سيتم تحديد المشاريع وإضافتها هنا في وقت لاحق.</p>
+    <section class="projects-section reveal-on-start" id="projects" aria-labelledby="projectsTitle" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">تعلّم بالتطبيق</p>
+          <h2 id="projectsTitle">مشاريع الويب</h2>
+          <p class="library-subtitle">اختر التقنية والمستوى، ثم عاين المشروع أو نزّل ملفّات البداية لحلّه بنفسك.</p>
+        </div>
+        <span class="project-total" id="projectTotal" aria-live="polite"></span>
       </div>
-      <span class="coming-soon" aria-hidden="true">قيد الإعداد</span>
+
+      <div class="project-filters" role="group" aria-label="تصفية المشاريع حسب التقنية">
+        <button class="project-filter active" type="button" data-project-category="all" aria-pressed="true">كل المشاريع</button>
+        <button class="project-filter" type="button" data-project-category="HTML" aria-pressed="false">HTML</button>
+        <button class="project-filter" type="button" data-project-category="CSS" aria-pressed="false">CSS</button>
+        <button class="project-filter" type="button" data-project-category="JS" aria-pressed="false">JavaScript</button>
+        <button class="project-filter" type="button" data-project-category="Bootstrap" aria-pressed="false">Bootstrap</button>
+      </div>
+
+      <div class="project-level-filters" role="group" aria-label="تصفية المشاريع حسب المستوى">
+        <span>المستوى:</span>
+        <button class="project-level-filter active" type="button" data-project-level="all" aria-pressed="true">كل المستويات</button>
+        <button class="project-level-filter" type="button" data-project-level="easy" aria-pressed="false">سهل</button>
+        <button class="project-level-filter" type="button" data-project-level="medium" aria-pressed="false">متوسط</button>
+        <button class="project-level-filter" type="button" data-project-level="hard" aria-pressed="false">صعب</button>
+        <button class="project-level-filter" type="button" data-project-level="advanced" aria-pressed="false">صعب جدًا</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
     </section>
 
     <section class="how-to reveal-on-start" id="lessonHelp" aria-labelledby="howToTitle" hidden>
@@ -150,6 +171,7 @@
     </div>
   </footer>
 
+  <script src="resources/projects/html/advanced.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

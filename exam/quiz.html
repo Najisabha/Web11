@@ -51,7 +51,20 @@
         </div>
         <p class="question-label">السؤال</p>
         <div class="question-text" id="questionText" role="heading" aria-level="2"></div>
+        <p class="verification-feedback" id="verificationFeedback" role="status" hidden></p>
         <div class="answer-options" id="answerOptions"></div>
+        <div class="question-tools">
+          <button class="exam-button auto-advance-button" id="autoAdvanceToggle" type="button" role="switch" aria-label="الانتقال التلقائي بعد الإجابة" aria-checked="false" aria-pressed="false">
+            <span class="auto-switch-track" aria-hidden="true"><span class="auto-switch-thumb"></span></span>
+          </button>
+          <button class="exam-button review-star-button" id="markForReview" type="button" aria-label="أضف السؤال إلى المراجعة لاحقاً" title="أضف السؤال إلى المراجعة لاحقاً" aria-pressed="false">
+            <span class="review-star-icon" aria-hidden="true">☆</span>
+          </button>
+        </div>
+        <div class="question-confirm-actions">
+          <button class="exam-button verify-answer-button" id="verifyAnswer" type="button" disabled>تحقق من الإجابة</button>
+          <button class="exam-button danger-button submit-quiz-button" id="finishExam" type="button">تسليم الامتحان</button>
+        </div>
         <div class="question-navigation">
           <button class="exam-button secondary-button" id="previousQuestion" type="button">السابق</button>
           <button class="exam-button secondary-button" id="nextQuestion" type="button">التالي</button>
@@ -70,11 +83,14 @@
           </div>
         </div>
         <div class="question-map" id="questionMap"></div>
+        <section class="review-later-list" id="reviewLaterPanel" aria-labelledby="reviewLaterTitle" hidden>
+          <h3 id="reviewLaterTitle">أسئلة سأعود إليها</h3>
+          <div id="reviewLaterItems"></div>
+        </section>
       </section>
 
       <div class="quiz-actions">
         <p id="unansweredCount" aria-live="polite"></p>
-        <button class="exam-button danger-button" id="finishExam" type="button">إنهاء الامتحان</button>
       </div>
     </div>
   </main>

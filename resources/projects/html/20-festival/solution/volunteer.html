@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>التطوّع | مهرجان صُنّاع الغد</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مهرجان صُنّاع الغد</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="program.html">برنامج اليومين</a> |
+      <a href="rooms.html">دليل القاعات</a> |
+      <a href="apply.html">طلبات الزيارة</a> |
+      <a href="volunteer.html" aria-current="page">التطوّع</a> |
+      <a href="media.html">مكتبة العرض</a> |
+      <a href="guide.html">أسئلة الزوّار</a>
+    </nav>
+    <h1>التطوّع</h1>
+  </header>
+  <hr>
+  <main>
+    <p>الاستقبال عند البوابة، والدعم في القاعتين، والتوثيق في ركن العرض. اختر دورًا واحدًا وفترة واحدة على الأقل.</p>
+    <form method="get" action="result.html#staff">
+      <fieldset>
+        <legend>فريق التنظيم</legend>
+        <p><label>رمز الزائر (V وأربعة أرقام) <input name="visitor" dir="ltr" pattern="V[0-9]{4}" placeholder="V1024" required></label></p>
+        <p><label><input name="role" type="radio" value="desk" required> استقبال</label> <label><input name="role" type="radio" value="support" required> دعم</label> <label><input name="role" type="radio" value="record" required> توثيق</label></p>
+        <p><label>الفترات <select name="availability" required><option value="">اختر</option><option value="sat">السبت</option><option value="sun">الأحد</option><option value="both">السبت والأحد</option></select></label></p>
+        <p><label>عدد الساعات الكلي بين 1 و4 <input name="hours" type="number" required min="1" max="4" step="1"></label></p>
+        <p><label>ما الذي ستقدّمه للفريق؟<br><textarea name="reason" rows="4" cols="28" minlength="15" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مراجعة طلب التطوّع</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

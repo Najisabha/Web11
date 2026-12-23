@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بلاغ تشغيل | غرفة البث المدرسي</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>غرفة البث المدرسي</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="items/sound.html">تجربة الصوت</a> |
+      <a href="items/video.html">تجربة الفيديو</a> |
+      <a href="items/photo.html">مشهد المدرسة</a> |
+      <a href="report.html" aria-current="page">بلاغ تشغيل</a>
+    </nav>
+    <h1>بلاغ تشغيل</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="result.html">
+      <fieldset>
+        <legend>وصف المشكلة</legend>
+        <p><label>المادة <select name="asset" required><option value="">اختر</option><option value="S01">الصوت</option><option value="V02">الفيديو</option><option value="P03">الصورة</option></select></label></p>
+        <p><label>العطل <select name="kind" required><option value="">اختر</option><option value="missing">الملف مفقود</option><option value="format">تعذّر تشغيل صيغة</option><option value="poster">غياب الملصق</option></select></label></p>
+        <p><label>الصيغة <input name="format" required placeholder="MP4"></label></p>
+        <p><label>خطوات تكرار المشكلة<br><textarea name="notes" rows="4" cols="28" minlength="12" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مراجعة الطلب</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

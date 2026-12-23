@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مختبر مصغّر | عيادة صفحات الويب</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>عيادة صفحات الويب</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="cases/links.html">الرابط يفتح وجهة خاطئة</a> |
+      <a href="cases/grid.html">ظهور عمود زائد</a> |
+      <a href="cases/forms.html">اختفاء حقل عند الإرسال</a> |
+      <a href="lab.html" aria-current="page">مختبر مصغّر</a> |
+      <a href="report.html">توثيق الخلل</a>
+    </nav>
+    <h1>مختبر مصغّر</h1>
+  </header>
+  <hr>
+  <main>
+    <h2 id="links">الرابط</h2>
+    <p><a href="cases/links.html#yes">افتح تشخيص المعرّف</a></p>
+    <h2 id="grid">دمج الخلايا</h2>
+    <table border="1">
+      <caption>نشاطان في يوم واحد</caption>
+      <tr><th rowspan="2">يوم</th><td>رسم</td></tr>
+      <tr><td>خط</td></tr>
+    </table>
+    <h2 id="forms">إرسال قيمة واحدة</h2>
+    <form action="result.html" method="get">
+      <input aria-label="رمز النادي" name="club" value="art"> <button>جرّب</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

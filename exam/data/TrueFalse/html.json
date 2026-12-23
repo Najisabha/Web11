@@ -1,0 +1,4030 @@
+{
+  "subjectId": "html",
+  "subject": "HTML",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "إنشاء صفحة إنترنت بسيطة",
+      "questions": [
+        {
+          "id": "html-tf-1-001",
+          "lesson": 1,
+          "question": "قيمة rtl تجعل اتجاه الكتابة من اليسار إلى اليمين.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: rtl تعني من اليمين إلى اليسار.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-002",
+          "lesson": 1,
+          "question": "يستخدم <!DOCTYPE html> لتحديد نوع مستند HTML5.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يساعد التصريح المتصفح على تفسير المستند.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-003",
+          "lesson": 1,
+          "question": "HTML لغة برمجة عالية المستوى لتنفيذ العمليات الحسابية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: HTML لغة ترميز وليست لغة برمجة.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-004",
+          "lesson": 1,
+          "question": "HTML لغة تنسيق تختص بتغيير الألوان دون وصف بنية المحتوى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تستخدم HTML عناصر ووسومًا لوصف المحتوى.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-005",
+          "lesson": 1,
+          "question": "يستخدم footer عادة لحقوق النشر ومعلومات التواصل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: هذه من وظائف التذييل.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-006",
+          "lesson": 1,
+          "question": "عنصر body مخصص لعنوان تبويب المتصفح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: العنوان يكتب في title داخل head.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-007",
+          "lesson": 1,
+          "question": "لا يمكن كتابة HTML باستخدام المفكرة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يمكن استخدام أي محرر نصوص.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-008",
+          "lesson": 1,
+          "question": "يكتب اسم العنصر خارج علامتي < و >.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يكتب اسم العنصر داخل العلامتين.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-009",
+          "lesson": 1,
+          "question": "امتداد الملف المستخدم في أمثلة الدرس هو .html.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يسمح بحفظ الملف بوصفه صفحة ويب.",
+          "bookPages": "42"
+        },
+        {
+          "id": "html-tf-1-010",
+          "lesson": 1,
+          "question": "تستخدم nav لعرض محتوى فيديو.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: nav مخصصة للتنقل.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-011",
+          "lesson": 1,
+          "question": "يعد Visual Studio Code محررًا للأكواد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن من كتابة وتعديل الشيفرات.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-012",
+          "lesson": 1,
+          "question": "عنصر header هو وسم لإغلاق المستند.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: header يمثل الرأس التمهيدي.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-013",
+          "lesson": 1,
+          "question": "عنصر html هو العنصر الجذر للمستند.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يضم head وbody.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-014",
+          "lesson": 1,
+          "question": "h1 إلى h6 عناصر عناوين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تختلف مستوياتها وأحجامها الافتراضية.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-015",
+          "lesson": 1,
+          "question": "يبدأ وسم النهاية المعتاد بشرطة مائلة بعد علامة <.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل </html>.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-016",
+          "lesson": 1,
+          "question": "dir وlang خاصيتان تؤديان الغرض نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: dir للاتجاه وlang للغة.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-017",
+          "lesson": 1,
+          "question": "يُستخدم CSS بوصفه قاعدة بيانات في الجزء الخلفي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: CSS لغة تنسيق للواجهة.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-018",
+          "lesson": 1,
+          "question": "تُرسل شيفرة الواجهة الأمامية إلى المتصفح لعرض الصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل HTML وCSS وJavaScript.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-019",
+          "lesson": 1,
+          "question": "يستطيع المتصفح عرض صفحة HTML محفوظة محليًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن فتح الملف دون خادم.",
+          "bookPages": "43"
+        },
+        {
+          "id": "html-tf-1-020",
+          "lesson": 1,
+          "question": "كل عناصر HTML تتطلب حتمًا وسم نهاية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: بعض العناصر مفردة مثل meta وbr.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-021",
+          "lesson": 1,
+          "question": "article مخصص لنص عنوان تبويب المتصفح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمثل مقالًا أو موضوعًا.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-022",
+          "lesson": 1,
+          "question": "main يمثل المحتوى الرئيس للصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يجمع المحتوى الرئيس.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-023",
+          "lesson": 1,
+          "question": "قد يتضمن مقال عن مدينة عنوانًا وعدة أقسام.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن تنظيمه عبر article وsection.",
+          "bookPages": "50-51"
+        },
+        {
+          "id": "html-tf-1-024",
+          "lesson": 1,
+          "question": "يمكن أن تتضمن الصفحة عدة مقالات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن تكرار article.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-025",
+          "lesson": 1,
+          "question": "إنشاء ملف جديد في VS Code يحفظ كل تعديل تلقائيًا في جميع الإعدادات.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الحفظ في المثال عبر Ctrl+S.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-026",
+          "lesson": 1,
+          "question": "يجب كتابة كل مقال في ملف HTML منفصل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن جمع مقالات متعددة في الصفحة نفسها.",
+          "bookPages": "51-52"
+        },
+        {
+          "id": "html-tf-1-027",
+          "lesson": 1,
+          "question": "يمكن أن يحتوي وسم البداية على خواص للعنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الخواص تُكتب داخل وسم البداية.",
+          "bookPages": "40"
+        },
+        {
+          "id": "html-tf-1-028",
+          "lesson": 1,
+          "question": "عرض مصدر الصفحة يعرض بالضرورة جميع أكواد PHP الأصلية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: ينفذ PHP على الخادم دون إرسال مصدره عادة.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-029",
+          "lesson": 1,
+          "question": "يكفي تسمية الملف page.txt لكي يعامله المتصفح دائمًا كمستند HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يستخدم امتداد html في المثال.",
+          "bookPages": "42-43"
+        },
+        {
+          "id": "html-tf-1-030",
+          "lesson": 1,
+          "question": "وظيفة head هي إنشاء قسم التنقل المرئي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: nav هو القسم الدلالي للتنقل.",
+          "bookPages": "41-49"
+        },
+        {
+          "id": "html-tf-1-031",
+          "lesson": 1,
+          "question": "يمكن استخدام nav للروابط إلى أقسام الصفحة نفسها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا تقتصر على الانتقال بين صفحات.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-032",
+          "lesson": 1,
+          "question": "يمكن كتابة أسماء وسوم HTML بأحرف كبيرة أو صغيرة في HTML العادية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: أسماء الوسوم غير حساسة لحالة الحروف.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-033",
+          "lesson": 1,
+          "question": "تعديل الواجهة محليًا في المتصفح لا يعدل ملف الخادم نفسه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: التعديل المحلي مؤقت.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-034",
+          "lesson": 1,
+          "question": "يساعد اختيار العناصر التقسيمية المناسبة في قراءة الكود.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تعطي الأجزاء دلالات منظمة.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-035",
+          "lesson": 1,
+          "question": "يُدرج title ضمن head لا ضمن محتوى body المعتاد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: title يصف اسم المستند.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-036",
+          "lesson": 1,
+          "question": "lang=\"ar\" يعلن أن لغة المحتوى العربية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يساعد أدوات القراءة والترجمة ولا يترجم المحتوى بذاته.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-037",
+          "lesson": 1,
+          "question": "h6 أعلى مستوى دلالي للعناوين.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: h1 أعلى مستوى وh6 أدناه.",
+          "bookPages": "49"
+        },
+        {
+          "id": "html-tf-1-038",
+          "lesson": 1,
+          "question": "يختار المستخدم نسخة محرر الأكواد المناسبة لنظام تشغيله.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يوضح الكتاب خطوات تنزيل وتثبيت المحرر.",
+          "bookPages": "45-46"
+        },
+        {
+          "id": "html-tf-1-039",
+          "lesson": 1,
+          "question": "section وfooter يؤديان الوظيفة الدلالية نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: section قسم موضوعي وfooter تذييل.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-040",
+          "lesson": 1,
+          "question": "تظهر جميع الفراغات المتتابعة في النص العادي كما كتبت في المصدر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: في العرض الافتراضي تُدمج المسافات البيضاء المتتابعة.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-041",
+          "lesson": 1,
+          "question": "تأمل الكود: <!DOCTYPE html><html><head><title>مدرستي</title></head><body><h1>أهلًا</h1></body></html>\nعنوان التبويب هو مدرستي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: title يحدد عنوان المستند.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-042",
+          "lesson": 1,
+          "question": "أرسل خادم صفحة HTML ناتجة عن تنفيذ PHP، وعدّل طالب عنوان h1 عبر أدوات المطور في المتصفح.\nهذا التعديل يغير برنامج PHP الأصلي على الخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: التعديل في نسخة الواجهة المحلية.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-043",
+          "lesson": 1,
+          "question": "في مستند HTML عادي داخل body دون CSS مخصص: <h1>نادي     المدرسة</h1><h2>النشاط\nالعلمي</h2>\nh1 أعلى في التسلسل الدلالي من h2.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الأرقام تمثل مستويات العناوين.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-044",
+          "lesson": 1,
+          "question": "يراد تصميم موقع مدرسة: شعار وعنوان، روابط الأقسام، مقالان، ومعلومات الاتصال أسفل الصفحة.\nيمكن جمع المقالين تحت main باستخدام article مستقل لكل منهما.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هذا تنظيم دلالي مناسب.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-045",
+          "lesson": 1,
+          "question": "تأمل: <html lang=\"ar\" dir=\"rtl\"><head><title>School</title></head><body><h1>المدرسة</h1><h3>News</h3></body></html>\nlang يصرح باللغة العربية رغم وجود كلمات إنجليزية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الخاصية تعلن لغة المستند.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-046",
+          "lesson": 1,
+          "question": "تأمل الكود: <HTML><HEAD><TITLE>Web</TITLE></HEAD><BODY><H2>HTML</H2></BODY></HTML> (مستند HTML عادي).\nعلامة / في </TITLE> تعني بداية عنوان جديد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تعني نهاية العنصر.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-047",
+          "lesson": 1,
+          "question": "داخل body: <header><h2>دليل الطلاب</h2></header><main><article><h3>التسجيل</h3></article></main><footer>2026</footer>\nتغيير h3 إلى h1 يغير مستوى العنوان دون تحويل article إلى header.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تغيير العنصر الداخلي لا يغير نوع الحاوية.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-048",
+          "lesson": 1,
+          "question": "أرسل خادم صفحة HTML ناتجة عن تنفيذ PHP، وعدّل طالب عنوان h1 عبر أدوات المطور في المتصفح.\nيظهر كود PHP الأصلي تلقائيًا في مصدر المستند.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تظهر النتيجة المرسلة لا الشيفرة الأصلية.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-049",
+          "lesson": 1,
+          "question": "يراد تصميم موقع مدرسة: شعار وعنوان، روابط الأقسام، مقالان، ومعلومات الاتصال أسفل الصفحة.\nيعد title بديلًا عن nav لتنظيم روابط الأقسام.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: title عنوان المستند لا قائمة روابط.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-050",
+          "lesson": 1,
+          "question": "أنشأ طالب ملف chapter.html في المفكرة، وكتب فيه HTML ثم حفظه وفتحه محليًا بالمتصفح.\nيمكن للمتصفح تفسير الملف دون تثبيت VS Code.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المحرر غير لازم لتشغيل الملف.",
+          "bookPages": "42-44"
+        },
+        {
+          "id": "html-tf-1-051",
+          "lesson": 1,
+          "question": "داخل body: <header><h2>دليل الطلاب</h2></header><main><article><h3>التسجيل</h3></article></main><footer>2026</footer>\nh3 موجود داخل article وليس داخل header.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التداخل يحدد علاقة العناصر.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-052",
+          "lesson": 1,
+          "question": "داخل body: <header><h2>دليل الطلاب</h2></header><main><article><h3>التسجيل</h3></article></main><footer>2026</footer>\n2026 عنوان من المستوى الثالث.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو نص داخل footer.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-053",
+          "lesson": 1,
+          "question": "تأمل الكود: <!DOCTYPE html><html><head><title>مدرستي</title></head><body><h1>أهلًا</h1></body></html>\nوسم </head> يغلق body.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يغلق head.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-054",
+          "lesson": 1,
+          "question": "داخل body: <header><h2>دليل الطلاب</h2></header><main><article><h3>التسجيل</h3></article></main><footer>2026</footer>\nحذف footer يزيل تلقائيًا main أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: العنصران شقيقان مستقلان.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-055",
+          "lesson": 1,
+          "question": "في مستند HTML عادي داخل body دون CSS مخصص: <h1>نادي     المدرسة</h1><h2>النشاط\nالعلمي</h2>\nالرقم 2 في h2 يحدد عدد كلمات العنوان.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الرقم يحدد المستوى الدلالي.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-056",
+          "lesson": 1,
+          "question": "في مستند HTML عادي داخل body دون CSS مخصص: <h1>نادي     المدرسة</h1><h2>النشاط\nالعلمي</h2>\nالعبارتان عنوانان منفصلان من حيث بنية HTML.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لكل منهما عنصر مستقل.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-057",
+          "lesson": 1,
+          "question": "أنشأ طالب ملف chapter.html في المفكرة، وكتب فيه HTML ثم حفظه وفتحه محليًا بالمتصفح.\nفتح مصدر الصفحة يعرض اسم الملف فقط دون الوسوم المحفوظة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: عرض المصدر يتيح رؤية HTML والوسوم المرسلة أو المحفوظة محليًا.",
+          "bookPages": "42-44"
+        },
+        {
+          "id": "html-tf-1-058",
+          "lesson": 1,
+          "question": "طالب يراجع بنية مستند: <!DOCTYPE html><html><head><title>تجربة</title></head><body>نص</body></html>.\nتغيير نص body يقتضي بالضرورة تغيير title.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الجزآن مستقلان وظيفيًا.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-059",
+          "lesson": 1,
+          "question": "تأمل الكود: <HTML><HEAD><TITLE>Web</TITLE></HEAD><BODY><H2>HTML</H2></BODY></HTML> (مستند HTML عادي).\nتحديد عنوان التبويب يستلزم كتابة عنوان داخل BODY أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: TITLE مستقل عن عناوين المحتوى.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-060",
+          "lesson": 1,
+          "question": "تأمل: <main><article><h2>القدس</h2><section>التاريخ</section><section>المعالم</section></article><article>نابلس</article></main>\nلا يمكن تكرار section داخل مقال واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمكن تقسيم الموضوع إلى أقسام.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-061",
+          "lesson": 1,
+          "question": "تأمل الكود: <HTML><HEAD><TITLE>Web</TITLE></HEAD><BODY><H2>HTML</H2></BODY></HTML> (مستند HTML عادي).\nالعبارة Web هي النص داخل H2.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: Web داخل TITLE.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-062",
+          "lesson": 1,
+          "question": "تأمل: <html lang=\"ar\" dir=\"rtl\"><head><title>School</title></head><body><h1>المدرسة</h1><h3>News</h3></body></html>\nالخاصية lang تحدد حجم h1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: اللغة لا تحدد مستوى العنوان.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-063",
+          "lesson": 1,
+          "question": "كتب الطالب صفحة test.html في VS Code ثم عدّل body ولم يحفظ، مع إيقاف الحفظ التلقائي.\nCtrl+S يحفظ النسخة المعدلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: اختصار الحفظ المذكور في الكتاب.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-064",
+          "lesson": 1,
+          "question": "تأمل: <html lang=\"ar\" dir=\"rtl\"><head><title>School</title></head><body><h1>المدرسة</h1><h3>News</h3></body></html>\nh3 مستوى عنوان أدنى من h1.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الرقم الأكبر مستوى أدنى.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-065",
+          "lesson": 1,
+          "question": "أنشأ طالب ملف chapter.html في المفكرة، وكتب فيه HTML ثم حفظه وفتحه محليًا بالمتصفح.\nتغيير عنوان التبويب يستلزم تعديل اسم الملف نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يكفي تعديل title.",
+          "bookPages": "42-44"
+        },
+        {
+          "id": "html-tf-1-066",
+          "lesson": 1,
+          "question": "أرسل خادم صفحة HTML ناتجة عن تنفيذ PHP، وعدّل طالب عنوان h1 عبر أدوات المطور في المتصفح.\nيتطلب هذا التعديل المحلي تغيير قاعدة بيانات الخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يغير قاعدة البيانات بذاته.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-067",
+          "lesson": 1,
+          "question": "تأمل الكود: <!DOCTYPE html><html><head><title>مدرستي</title></head><body><h1>أهلًا</h1></body></html>\nتظهر كلمة مدرستي كعنوان h1 في محتوى الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: العنوان المرئي هو أهلًا.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-068",
+          "lesson": 1,
+          "question": "تأمل: <main><article><h2>القدس</h2><section>التاريخ</section><section>المعالم</section></article><article>نابلس</article></main>\nيوجد مقالان مباشران داخل main.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يوجد عنصران article.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-069",
+          "lesson": 1,
+          "question": "تأمل الكود: <!DOCTYPE html><html><head><title>مدرستي</title></head><body><h1>أهلًا</h1></body></html>\nh1 متداخل داخل body وليس داخل head.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: موضعه بين وسمي body.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-070",
+          "lesson": 1,
+          "question": "تأمل: <header><h1>المجلة</h1><nav>روابط</nav></header><main><article>خبر</article></main><footer>حقوق</footer>\nfooter أنسب دلاليًا لبيانات الحقوق من nav.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التذييل لبيانات الحقوق والتواصل.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-071",
+          "lesson": 1,
+          "question": "كتب الطالب صفحة test.html في VS Code ثم عدّل body ولم يحفظ، مع إيقاف الحفظ التلقائي.\nيمكن تعديل الملف نفسه وإعادة فتحه بدل إنشاء ملف جديد لكل تجربة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ملف HTML قابل للتحرير.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-072",
+          "lesson": 1,
+          "question": "كتب الطالب صفحة test.html في VS Code ثم عدّل body ولم يحفظ، مع إيقاف الحفظ التلقائي.\nاسم test.html وعنوان title يمكن أن يكونا مختلفين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: اسم الملف مستقل عن عنوان المستند.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-073",
+          "lesson": 1,
+          "question": "طالب يراجع بنية مستند: <!DOCTYPE html><html><head><title>تجربة</title></head><body>نص</body></html>.\nيمكن إضافة خواص لغة واتجاه إلى وسم html الافتتاحي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الخواص توضع على وسم البداية.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-074",
+          "lesson": 1,
+          "question": "يراد تصميم موقع مدرسة: شعار وعنوان، روابط الأقسام، مقالان، ومعلومات الاتصال أسفل الصفحة.\nيصلح footer لمعلومات الاتصال الموجودة أسفل الصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التذييل مناسب لمعلومات التواصل.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-075",
+          "lesson": 1,
+          "question": "يراد تصميم موقع مدرسة: شعار وعنوان، روابط الأقسام، مقالان، ومعلومات الاتصال أسفل الصفحة.\nheader مناسب للشعار والعنوان المرئي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هو الجزء التمهيدي.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-076",
+          "lesson": 1,
+          "question": "أرسل خادم صفحة HTML ناتجة عن تنفيذ PHP، وعدّل طالب عنوان h1 عبر أدوات المطور في المتصفح.\nh1 جزء من الواجهة الأمامية المعروضة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ينتمي إلى HTML المرئي.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-077",
+          "lesson": 1,
+          "question": "في مستند HTML عادي داخل body دون CSS مخصص: <h1>نادي     المدرسة</h1><h2>النشاط\nالعلمي</h2>\nانتقال سطر المصدر داخل h2 يفرض سطرًا مرئيًا مستقلًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: السطر الجديد في المصدر يُعامل كمسافة عادية.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-078",
+          "lesson": 1,
+          "question": "في مستند HTML عادي داخل body دون CSS مخصص: <h1>نادي     المدرسة</h1><h2>النشاط\nالعلمي</h2>\nالفراغات المتتابعة بين نادي والمدرسة تُدمج عند العرض المعتاد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المسافات البيضاء تنهار في الوضع الافتراضي.",
+          "bookPages": "41"
+        },
+        {
+          "id": "html-tf-1-079",
+          "lesson": 1,
+          "question": "أنشأ طالب ملف chapter.html في المفكرة، وكتب فيه HTML ثم حفظه وفتحه محليًا بالمتصفح.\nيجب حفظ التعديلات في الملف قبل إعادة تحميل نسخته المحلية لرؤية التغيير.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المتصفح يقرأ النسخة المحفوظة.",
+          "bookPages": "42-44"
+        },
+        {
+          "id": "html-tf-1-080",
+          "lesson": 1,
+          "question": "طالب يراجع بنية مستند: <!DOCTYPE html><html><head><title>تجربة</title></head><body>نص</body></html>.\nإضافة نص جديد قبل </head> هي المكان الأنسب لمحتوى المقال المرئي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى المرئي يكتب داخل body.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-081",
+          "lesson": 1,
+          "question": "طالب يراجع بنية مستند: <!DOCTYPE html><html><head><title>تجربة</title></head><body>نص</body></html>.\nيمكن استبدال تصريح DOCTYPE بالوسم <title> ليؤدي الوظيفة نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لكل منهما وظيفة مستقلة.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-082",
+          "lesson": 1,
+          "question": "تأمل: <html lang=\"ar\" dir=\"rtl\"><head><title>School</title></head><body><h1>المدرسة</h1><h3>News</h3></body></html>\nوجود School بالإنجليزية يلغي dir=\"rtl\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الاتجاه محدد صراحة.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-083",
+          "lesson": 1,
+          "question": "كتب الطالب صفحة test.html في VS Code ثم عدّل body ولم يحفظ، مع إيقاف الحفظ التلقائي.\nعرض الملف في المتصفح يحفظ تعديلات المحرر غير المحفوظة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الحفظ يتم من المحرر.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-084",
+          "lesson": 1,
+          "question": "طالب يراجع بنية مستند: <!DOCTYPE html><html><head><title>تجربة</title></head><body>نص</body></html>.\nالوسم الأخير يغلق عنصر html الذي يضم الجزأين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: html هو الجذر.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-085",
+          "lesson": 1,
+          "question": "تأمل: <header><h1>المجلة</h1><nav>روابط</nav></header><main><article>خبر</article></main><footer>حقوق</footer>\nكلمة خبر جزء من footer.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي داخل article في main.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-086",
+          "lesson": 1,
+          "question": "تأمل: <header><h1>المجلة</h1><nav>روابط</nav></header><main><article>خبر</article></main><footer>حقوق</footer>\nالرأس يحتوي عنوانًا وقسم تنقل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: h1 وnav داخل header.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-087",
+          "lesson": 1,
+          "question": "أنشأ طالب ملف chapter.html في المفكرة، وكتب فيه HTML ثم حفظه وفتحه محليًا بالمتصفح.\nملف HTML المحلي يحتاج خادم PHP لعرض عنوان بسيط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المتصفح يفسر HTML مباشرة.",
+          "bookPages": "42-44"
+        },
+        {
+          "id": "html-tf-1-088",
+          "lesson": 1,
+          "question": "يراد تصميم موقع مدرسة: شعار وعنوان، روابط الأقسام، مقالان، ومعلومات الاتصال أسفل الصفحة.\nيلزم استخدام body مستقل لكل مقال.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المستند له body واحد.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-089",
+          "lesson": 1,
+          "question": "أرسل خادم صفحة HTML ناتجة عن تنفيذ PHP، وعدّل طالب عنوان h1 عبر أدوات المطور في المتصفح.\nإعادة تحميل الصفحة من المصدر يمكن أن تعيد العنوان الأصلي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يعاد تلقي المستند من الخادم.",
+          "bookPages": "44"
+        },
+        {
+          "id": "html-tf-1-090",
+          "lesson": 1,
+          "question": "تأمل: <main><article><h2>القدس</h2><section>التاريخ</section><section>المعالم</section></article><article>نابلس</article></main>\nالعنوان h2 تابع للمقال الأول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يقع داخل article الأول.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-091",
+          "lesson": 1,
+          "question": "تأمل الكود: <HTML><HEAD><TITLE>Web</TITLE></HEAD><BODY><H2>HTML</H2></BODY></HTML> (مستند HTML عادي).\nاستخدام الأحرف الكبيرة في أسماء الوسوم لا يغير معنى h2.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: أسماء وسوم HTML غير حساسة لحالة الأحرف.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-092",
+          "lesson": 1,
+          "question": "تأمل: <html lang=\"ar\" dir=\"rtl\"><head><title>School</title></head><body><h1>المدرسة</h1><h3>News</h3></body></html>\ndir=\"rtl\" يترجم News إلى العربية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: dir يحدد الاتجاه ولا يترجم الكلمات.",
+          "bookPages": "49-50"
+        },
+        {
+          "id": "html-tf-1-093",
+          "lesson": 1,
+          "question": "كتب الطالب صفحة test.html في VS Code ثم عدّل body ولم يحفظ، مع إيقاف الحفظ التلقائي.\nوجود الامتداد html يضمن أن كل الوسوم مكتوبة بصورة صحيحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الامتداد لا يفحص صحة الشيفرة.",
+          "bookPages": "47-48"
+        },
+        {
+          "id": "html-tf-1-094",
+          "lesson": 1,
+          "question": "تأمل: <header><h1>المجلة</h1><nav>روابط</nav></header><main><article>خبر</article></main><footer>حقوق</footer>\nmain يحوي المقال الرئيس في هذا المثال.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: article متداخل داخله.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-095",
+          "lesson": 1,
+          "question": "تأمل الكود: <!DOCTYPE html><html><head><title>مدرستي</title></head><body><h1>أهلًا</h1></body></html>\nتصريح DOCTYPE يقع قبل العنصر الجذر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التصريح يسبق html.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-096",
+          "lesson": 1,
+          "question": "داخل body: <header><h2>دليل الطلاب</h2></header><main><article><h3>التسجيل</h3></article></main><footer>2026</footer>\nكل عنوان مرئي داخل header يصبح تلقائيًا عنوان التبويب.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: h2 منفصل عن title.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-097",
+          "lesson": 1,
+          "question": "تأمل: <main><article><h2>القدس</h2><section>التاريخ</section><section>المعالم</section></article><article>نابلس</article></main>\nإضافة مقال ثالث داخل main ممكنة دون تكرار body.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: body واحد يجمع المحتوى.",
+          "bookPages": "48"
+        },
+        {
+          "id": "html-tf-1-098",
+          "lesson": 1,
+          "question": "تأمل: <header><h1>المجلة</h1><nav>روابط</nav></header><main><article>خبر</article></main><footer>حقوق</footer>\nوجود header يلغي الحاجة إلى head في بنية المستند.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: header محتوى مرئي لا بديل عن head.",
+          "bookPages": "48-49"
+        },
+        {
+          "id": "html-tf-1-099",
+          "lesson": 1,
+          "question": "تأمل الكود: <HTML><HEAD><TITLE>Web</TITLE></HEAD><BODY><H2>HTML</H2></BODY></HTML> (مستند HTML عادي).\nيتكون العنصر الجذر من قسم البيانات الوصفية وقسم المحتوى الظاهر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: HEAD وBODY هما القسمان.",
+          "bookPages": "40-41"
+        },
+        {
+          "id": "html-tf-1-100",
+          "lesson": 1,
+          "question": "تأمل: <main><article><h2>القدس</h2><section>التاريخ</section><section>المعالم</section></article><article>نابلس</article></main>\nالقسمان التاريخ والمعالم مقالان مستقلان من نوع article.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هما section داخل المقال الأول.",
+          "bookPages": "48"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "استخدام العناصر النصية وتنظيم المحتوى",
+      "questions": [
+        {
+          "id": "html-tf-2-001",
+          "lesson": 2,
+          "question": "abbr هو عنصر الصوت.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: abbr يمثل اختصارًا.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-002",
+          "lesson": 2,
+          "question": "blockquote للاقتباس المطول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمثل اقتباسًا مستقلا.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-003",
+          "lesson": 2,
+          "question": "q يستخدم لتقسيم الجدول إلى صفوف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: q للاقتباس القصير.",
+          "bookPages": "58"
+        },
+        {
+          "id": "html-tf-2-004",
+          "lesson": 2,
+          "question": "يستخدم p لتعريف فقرة نصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: p يمثل الفقرة.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-005",
+          "lesson": 2,
+          "question": "cite كخاصية يمكن أن يحمل رابط مصدر الاقتباس.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يوضح مصدر النص المقتبس.",
+          "bookPages": "58"
+        },
+        {
+          "id": "html-tf-2-006",
+          "lesson": 2,
+          "question": "mark يميز النص بالتظليل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يدل على نص مميز.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-007",
+          "lesson": 2,
+          "question": "span حاوية سطرية عامة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم لتجميع جزء من النص.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-008",
+          "lesson": 2,
+          "question": "ol يمثل قائمة غير مرتبة افتراضيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: ol قائمة مرتبة.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-009",
+          "lesson": 2,
+          "question": "marquee هو العنصر القديم لتحريك النص في أمثلة الكتاب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: عنصر قديم وغير موصى به في HTML الحديثة.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-010",
+          "lesson": 2,
+          "question": "sub يعرض النص أعلى خط الأساس.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: sub أسفل الخط.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-011",
+          "lesson": 2,
+          "question": "li يمثل عنصرًا في قائمة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يستخدم داخل ol أو ul.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-012",
+          "lesson": 2,
+          "question": "kbd مخصص لتعريف عنوان صفحة المتصفح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: kbd لتمثيل إدخال المستخدم.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-013",
+          "lesson": 2,
+          "question": "dd يمثل اسم المصطلح في قائمة الوصف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: dt للمصطلح وdd لوصفه.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-014",
+          "lesson": 2,
+          "question": "a عنصر إنشاء الروابط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يستخدم href لتحديد الهدف.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-015",
+          "lesson": 2,
+          "question": "br ينشئ خطًا أفقيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: hr للفاصل الأفقي، وbr لكسر السطر.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-016",
+          "lesson": 2,
+          "question": "bdo مخصص لإدراج الصور.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: bdo يفرض اتجاه النص.",
+          "bookPages": "64"
+        },
+        {
+          "id": "html-tf-2-017",
+          "lesson": 2,
+          "question": "b وstrong قد يظهران بخط عريض افتراضيًا مع اختلاف الدلالة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: strong للأهمية وb للفت الانتباه.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-018",
+          "lesson": 2,
+          "question": "يُستخدم hr للدلالة على فاصل موضوعي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يظهر افتراضيًا خطًا أفقيًا.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-019",
+          "lesson": 2,
+          "question": "sup وsub متطابقان في موضع النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: sup أعلى وsub أسفل.",
+          "bookPages": "71"
+        },
+        {
+          "id": "html-tf-2-020",
+          "lesson": 2,
+          "question": "يغير div محتواه تلقائيًا إلى خط عريض.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: div حاوية وليس تنسيقًا للخط الغامق.",
+          "bookPages": "68"
+        },
+        {
+          "id": "html-tf-2-021",
+          "lesson": 2,
+          "question": "strong لا يحمل أي دلالة على أهمية النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: strong يشير إلى الأهمية.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-022",
+          "lesson": 2,
+          "question": "i يعرض النص غامقًا افتراضيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يظهر عادة مائلًا.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-023",
+          "lesson": 2,
+          "question": "يمكن الانتقال إلى موضوع داخل الصفحة باستخدام href يبدأ بـ #.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يشير الجزء بعد # إلى المعرّف.",
+          "bookPages": "65-69"
+        },
+        {
+          "id": "html-tf-2-024",
+          "lesson": 2,
+          "question": "عنصر data يفرض إظهار قيمة value بدل المحتوى للمستخدم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: القيمة آلية، والمحتوى هو المعروض.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-025",
+          "lesson": 2,
+          "question": "عنصر code ينفذ الشيفرة البرمجية تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمثل نص شيفرة ولا ينفذها.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-026",
+          "lesson": 2,
+          "question": "يجب أن يتطابق نص الرابط المرئي حرفيًا مع id لكي يعمل رابط داخلي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: التطابق المطلوب بين fragment وid.",
+          "bookPages": "65-67"
+        },
+        {
+          "id": "html-tf-2-027",
+          "lesson": 2,
+          "question": "behavior=\"slide\" يجعل النص يتحرك ذهابًا وإيابًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: alternate للسلوك المتناوب.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-028",
+          "lesson": 2,
+          "question": "القائمة الوصفية تجمع المصطلحات وأوصافها باستخدام dt وdd.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الحاوية dl.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-029",
+          "lesson": 2,
+          "question": "يمكن استخدام a للربط بملف أو بريد إلكتروني أو قسم داخلي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يتحدد الهدف عبر href.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-030",
+          "lesson": 2,
+          "question": "bdi يعزل اتجاه محتوى عن النص المحيط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مفيد عند خلط اللغات.",
+          "bookPages": "64"
+        },
+        {
+          "id": "html-tf-2-031",
+          "lesson": 2,
+          "question": "var يمثل متغيرًا رياضيًا أو برمجيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يعطي المتغير دلالة مناسبة.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-032",
+          "lesson": 2,
+          "question": "class وid لا يمكن استخدامهما مع div.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن استخدام الخواص العامة مع div.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-033",
+          "lesson": 2,
+          "question": "dfn يمكن أن يحدد مصطلحًا يجري تعريفه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يفيد في تقديم المصطلحات.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-034",
+          "lesson": 2,
+          "question": "wbr يقترح موضع كسر سطر عند الحاجة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا يفرض الانتقال دائمًا.",
+          "bookPages": "71"
+        },
+        {
+          "id": "html-tf-2-035",
+          "lesson": 2,
+          "question": "direction=\"up\" تحدد التحرك إلى الأعلى في marquee القديم.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: direction تتحكم باتجاه الحركة.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-036",
+          "lesson": 2,
+          "question": "s يشير إلى محتوى لم يعد صحيحًا أو ذا صلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يظهر عادة مشطوبًا.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-037",
+          "lesson": 2,
+          "question": "يتطلب كل اقتباس طويل عنصر ol.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: blockquote مناسب للاقتباس المطول.",
+          "bookPages": "57"
+        },
+        {
+          "id": "html-tf-2-038",
+          "lesson": 2,
+          "question": "u يستخدم لكتابة الأس الرياضي المرتفع.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: sup للأس المرتفع.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-039",
+          "lesson": 2,
+          "question": "title على abbr يوفر شرحًا للاختصار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يقدم التوسعة أو المعنى.",
+          "bookPages": "64"
+        },
+        {
+          "id": "html-tf-2-040",
+          "lesson": 2,
+          "question": "عادة تظهر علامات اقتباس حول محتوى q افتراضيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: المتصفح يضيف علامات مناسبة للغة.",
+          "bookPages": "58"
+        },
+        {
+          "id": "html-tf-2-041",
+          "lesson": 2,
+          "question": "<p><b>تنبيه</b> <strong>ضروري</strong> <i>مثال</i> <small>هامش</small></p>\nstrong يدل على أهمية النص ضروري.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: دلالة الأهمية تختلف عن b.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-042",
+          "lesson": 2,
+          "question": "<p dir=\"rtl\">مثال: <bdo dir=\"ltr\"><code>x = 5</code></bdo> <bdi>Adam</bdi></p>\nاتجاه الفقرة العام rtl مع إمكان اتجاه مختلف لجزء داخلي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الخواص الداخلية قد تحدد الاتجاه محليًا.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-043",
+          "lesson": 2,
+          "question": "<a href=\"mailto:school@example.com\">راسلنا</a> <abbr title=\"HyperText Markup Language\">HTML</abbr> <data value=\"12\">طالب</data>\nخاصية title تقدم معنى الاختصار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تشرح النص المختصر.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-044",
+          "lesson": 2,
+          "question": "رابط نصي طويل: example<wbr>.org<wbr>/courses<wbr>/html داخل فقرة.\nلا يضيف wbr حرفًا مرئيًا إلى عنوان الرابط عند بقائه بسطر واحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هو فرصة التفاف بلا محتوى مرئي.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-045",
+          "lesson": 2,
+          "question": "<p><dfn>HTML</dfn>، <kbd>Ctrl+S</kbd>، <mark>مهم</mark>، <s>100</s> <u>80</u>، <var>x</var></p>\nmark يميز كلمة مهم دون تغيير بقية الفقرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التأثير في نطاقه.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-046",
+          "lesson": 2,
+          "question": "<p><b>تنبيه</b> <strong>ضروري</strong> <i>مثال</i> <small>هامش</small></p>\nsmall يحول الفقرة كلها إلى نص أصغر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تأثيره في محتواه فقط.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-047",
+          "lesson": 2,
+          "question": "<p>H<sub>2</sub>O و x<sup>3</sup> + y<sup>2</sup></p>\nتتحول المعادلة إلى نتيجة حسابية تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الوسوم تنسق النص ولا تحسبه.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-048",
+          "lesson": 2,
+          "question": "في مثال marquee القديم: <marquee behavior=\"alternate\" direction=\"right\">أخبار</marquee>.\nbehavior يحدد نمط الحركة المتناوبة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: alternate تعني تغيير الاتجاه عند الطرف.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-049",
+          "lesson": 2,
+          "question": "<p><dfn>HTML</dfn>، <kbd>Ctrl+S</kbd>، <mark>مهم</mark>، <s>100</s> <u>80</u>، <var>x</var></p>\ns يضيف خطًا أسفل 100 بدل خط عبره.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يظهر مشطوبًا.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-050",
+          "lesson": 2,
+          "question": "<a href=\"#news\">الأخبار</a><a href=\"#contact\">اتصل</a><section id=\"news\">خبر</section><section id=\"contact\">التواصل</section>\nتغيير id القسم الأول إلى latest يتطلب تحديث href الأول للحفاظ على التطابق.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المعرّف والمحدد يجب أن يتوافقا.",
+          "bookPages": "61-68"
+        },
+        {
+          "id": "html-tf-2-051",
+          "lesson": 2,
+          "question": "داخل body: <div>الموضوع <span>الأول</span><br>شرح</div><hr><div>الموضوع الثاني</div>\nspan يضم كلمة الأول فقط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الكلمة بين وسمي span.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-052",
+          "lesson": 2,
+          "question": "<p>H<sub>2</sub>O و x<sup>3</sup> + y<sup>2</sup></p>\nالرقم 3 بعد x يظهر منخفضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: sup يرفعه.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-053",
+          "lesson": 2,
+          "question": "<p>H<sub>2</sub>O و x<sup>3</sup> + y<sup>2</sup></p>\nيوجد عنصر sup واحد يضم الأسين معًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: للأسين 3 و2.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-054",
+          "lesson": 2,
+          "question": "<blockquote cite=\"https://example.com\"><p>اقتباس مطول</p></blockquote><q>عبارة قصيرة</q>\nرابط المصدر يظهر تلقائيًا كنص قابل للنقر بسبب cite.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا تعرض الخاصية رابطًا مرئيًا تلقائيًا.",
+          "bookPages": "57-58"
+        },
+        {
+          "id": "html-tf-2-055",
+          "lesson": 2,
+          "question": "<p dir=\"rtl\">مثال: <bdo dir=\"ltr\"><code>x = 5</code></bdo> <bdi>Adam</bdi></p>\ncode ينفذ التعليمة x = 5 في المتصفح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: العنصر يعرض شيفرة.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-056",
+          "lesson": 2,
+          "question": "<dl><dt>HTML</dt><dd>لغة ترميز</dd><dt>CSS</dt><dd>لغة تنسيق</dd></dl>\nاستبدال dd بـ li يحافظ على البنية الدلالية لقائمة الوصف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الوصف يستعمل dd.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-057",
+          "lesson": 2,
+          "question": "<a href=\"mailto:school@example.com\">راسلنا</a> <abbr title=\"HyperText Markup Language\">HTML</abbr> <data value=\"12\">طالب</data>\nالاختصار المعروض هو HyperText Markup Language بدل HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى المرئي HTML.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-058",
+          "lesson": 2,
+          "question": "<p><dfn>HTML</dfn>، <kbd>Ctrl+S</kbd>، <mark>مهم</mark>، <s>100</s> <u>80</u>، <var>x</var></p>\nvar يحسب قيمة x دون شيفرة إضافية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمثل المتغير فقط.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-059",
+          "lesson": 2,
+          "question": "<p dir=\"rtl\">مثال: <bdo dir=\"ltr\"><code>x = 5</code></bdo> <bdi>Adam</bdi></p>\nbdi يعزل اتجاه Adam عن السياق المحيط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: دلالة العزل ثنائي الاتجاه.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-060",
+          "lesson": 2,
+          "question": "<p>H<sub>2</sub>O و x<sup>3</sup> + y<sup>2</sup></p>\nالرقم 2 في H2O أسفل خط الأساس.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: sub يضعه منخفضًا.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-061",
+          "lesson": 2,
+          "question": "<blockquote cite=\"https://example.com\"><p>اقتباس مطول</p></blockquote><q>عبارة قصيرة</q>\nمصدر الاقتباس الطويل محدد بالخاصية cite.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: cite تحمل رابط المصدر.",
+          "bookPages": "57-58"
+        },
+        {
+          "id": "html-tf-2-062",
+          "lesson": 2,
+          "question": "<a href=\"mailto:school@example.com\">راسلنا</a> <abbr title=\"HyperText Markup Language\">HTML</abbr> <data value=\"12\">طالب</data>\nيعرض data الرقم 12 بدل كلمة طالب افتراضيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى المرئي طالب.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-063",
+          "lesson": 2,
+          "question": "داخل body: <div>الموضوع <span>الأول</span><br>شرح</div><hr><div>الموضوع الثاني</div>\nكلمة شرح جزء من span.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تأتي بعد إغلاقه.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-064",
+          "lesson": 2,
+          "question": "رابط نصي طويل: example<wbr>.org<wbr>/courses<wbr>/html داخل فقرة.\nيمكن الالتفاف عند المواضع المحددة إن ضاق العرض.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: wbr يتيح كسرًا اختياريًا.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-065",
+          "lesson": 2,
+          "question": "<dl><dt>HTML</dt><dd>لغة ترميز</dd><dt>CSS</dt><dd>لغة تنسيق</dd></dl>\nلغة ترميز عنوان مصطلح لا وصف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي dd.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-066",
+          "lesson": 2,
+          "question": "<p><b>تنبيه</b> <strong>ضروري</strong> <i>مثال</i> <small>هامش</small></p>\nيمكن عرض b وstrong بالوزن الغامق نفسه مع اختلاف المعنى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المظهر لا يساوي الدلالة.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-067",
+          "lesson": 2,
+          "question": "داخل body: <div>الموضوع <span>الأول</span><br>شرح</div><hr><div>الموضوع الثاني</div>\nhr هو وسم افتتاح لحاوية تضم الموضوع الثاني.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: hr عنصر فاصل مفرد.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-068",
+          "lesson": 2,
+          "question": "في مثال marquee القديم: <marquee behavior=\"alternate\" direction=\"right\">أخبار</marquee>.\nتغيير نص أخبار إلى إعلان يغير قيمة behavior.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى منفصل عن خاصية السلوك.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-069",
+          "lesson": 2,
+          "question": "<p><b>تنبيه</b> <strong>ضروري</strong> <i>مثال</i> <small>هامش</small></p>\ni يظهر كلمة مثال مائلة عادةً.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: مظهره الافتراضي مائل.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-070",
+          "lesson": 2,
+          "question": "<a href=\"mailto:school@example.com\">راسلنا</a> <abbr title=\"HyperText Markup Language\">HTML</abbr> <data value=\"12\">طالب</data>\nتغيير قيمة value في data لا يغير النص داخل العنصر بذاته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة تعبّر عن بيانات آلية.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-071",
+          "lesson": 2,
+          "question": "في مثال marquee القديم: <marquee behavior=\"alternate\" direction=\"right\">أخبار</marquee>.\nتعديل direction وحدها إلى up يحول النص تلقائيًا إلى فقرة p.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: العنصر يبقى marquee.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-072",
+          "lesson": 2,
+          "question": "<a href=\"#news\">الأخبار</a><a href=\"#contact\">اتصل</a><section id=\"news\">خبر</section><section id=\"contact\">التواصل</section>\nتغيير نص اتصل إلى تواصل يغير هدف الرابط تلقائيًا إلى #تواصل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: النص المرئي مستقل عن href.",
+          "bookPages": "61-68"
+        },
+        {
+          "id": "html-tf-2-073",
+          "lesson": 2,
+          "question": "داخل body: <div>الموضوع <span>الأول</span><br>شرح</div><hr><div>الموضوع الثاني</div>\nيوجد div مستقل لكل موضوع.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصرا div شقيقان.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-074",
+          "lesson": 2,
+          "question": "<p><dfn>HTML</dfn>، <kbd>Ctrl+S</kbd>، <mark>مهم</mark>، <s>100</s> <u>80</u>، <var>x</var></p>\nkbd يحفظ الملف فعليًا بمجرد فتح الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمثل اختصارًا نصيًا فقط.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-075",
+          "lesson": 2,
+          "question": "<p><dfn>HTML</dfn>، <kbd>Ctrl+S</kbd>، <mark>مهم</mark>، <s>100</s> <u>80</u>، <var>x</var></p>\ndfn يحدد المصطلح الذي يقدم تعريفه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: HTML هو المصطلح.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-076",
+          "lesson": 2,
+          "question": "<dl><dt>HTML</dt><dd>لغة ترميز</dd><dt>CSS</dt><dd>لغة تنسيق</dd></dl>\nوصف CSS يتبع المصطلح الثاني.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: dd الثاني مرتبط بـ dt الثاني.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-077",
+          "lesson": 2,
+          "question": "<ol><li>HTML</li><li>CSS</li><li>JS</li></ol><ul><li>نظري</li><li>عملي</li></ul>\nيمكن أن يظل نص كل عنصر ثابتًا عند تعديل نوع الحاوية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: محتويات li لا تعتمد على نوع الحاوية.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-078",
+          "lesson": 2,
+          "question": "<ol><li>HTML</li><li>CSS</li><li>JS</li></ol><ul><li>نظري</li><li>عملي</li></ul>\nاستبدال ol بـ ul يبدل نوع القائمة الأولى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يتغير الترقيم الافتراضي إلى تنقيط.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-079",
+          "lesson": 2,
+          "question": "<a href=\"#news\">الأخبار</a><a href=\"#contact\">اتصل</a><section id=\"news\">خبر</section><section id=\"contact\">التواصل</section>\nحذف # من href=\"#contact\" يبقي رابطًا داخليًا لنفس المعرّف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: دون # يعامل مسارًا.",
+          "bookPages": "61-68"
+        },
+        {
+          "id": "html-tf-2-080",
+          "lesson": 2,
+          "question": "في مثال marquee القديم: <marquee behavior=\"alternate\" direction=\"right\">أخبار</marquee>.\ndirection=\"right\" تعطي حركة أولية إلى الأعلى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: right نحو اليمين.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-081",
+          "lesson": 2,
+          "question": "<ol><li>HTML</li><li>CSS</li><li>JS</li></ol><ul><li>نظري</li><li>عملي</li></ul>\nتحتوي القائمة المرتبة على ثلاثة عناصر مباشرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ثلاثة li داخل ol.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-082",
+          "lesson": 2,
+          "question": "<p dir=\"rtl\">مثال: <bdo dir=\"ltr\"><code>x = 5</code></bdo> <bdi>Adam</bdi></p>\nتغيير dir في bdo يغير تعريف لغة كل المستند.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الخاصية محلية لهذا العنصر.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-083",
+          "lesson": 2,
+          "question": "<p dir=\"rtl\">مثال: <bdo dir=\"ltr\"><code>x = 5</code></bdo> <bdi>Adam</bdi></p>\nbdo يفرض اتجاهًا من اليسار إلى اليمين للجزء المحدد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: dir=\"ltr\" على bdo.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-084",
+          "lesson": 2,
+          "question": "<dl><dt>HTML</dt><dd>لغة ترميز</dd><dt>CSS</dt><dd>لغة تنسيق</dd></dl>\nتظهر CSS فقط إذا تكرر dl.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمكن وضع عدة مصطلحات في dl واحدة.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-085",
+          "lesson": 2,
+          "question": "<ol><li>HTML</li><li>CSS</li><li>JS</li></ol><ul><li>نظري</li><li>عملي</li></ul>\nتوجد خمسة عناصر ol.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يوجد ol واحد وخمسة li.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-086",
+          "lesson": 2,
+          "question": "داخل body: <div>الموضوع <span>الأول</span><br>شرح</div><hr><div>الموضوع الثاني</div>\nbr يسبب كسرًا قبل كلمة شرح.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يبدأ شرح في سطر جديد.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-087",
+          "lesson": 2,
+          "question": "<a href=\"#news\">الأخبار</a><a href=\"#contact\">اتصل</a><section id=\"news\">خبر</section><section id=\"contact\">التواصل</section>\nالرابط الثاني يستهدف القسم news.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يستهدف contact.",
+          "bookPages": "61-68"
+        },
+        {
+          "id": "html-tf-2-088",
+          "lesson": 2,
+          "question": "<blockquote cite=\"https://example.com\"><p>اقتباس مطول</p></blockquote><q>عبارة قصيرة</q>\nاستخدام blockquote في المستند يمنع إضافة اقتباس قصير باستخدام q.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: وظيفتان متكاملتان للاقتباس.",
+          "bookPages": "57-58"
+        },
+        {
+          "id": "html-tf-2-089",
+          "lesson": 2,
+          "question": "رابط نصي طويل: example<wbr>.org<wbr>/courses<wbr>/html داخل فقرة.\nاستبدال wbr بـ br يفرض فواصل أسطر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: br كسر صريح.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-090",
+          "lesson": 2,
+          "question": "<blockquote cite=\"https://example.com\"><p>اقتباس مطول</p></blockquote><q>عبارة قصيرة</q>\nq عنصر قائمة غير مرتبة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو اقتباس قصير.",
+          "bookPages": "57-58"
+        },
+        {
+          "id": "html-tf-2-091",
+          "lesson": 2,
+          "question": "<blockquote cite=\"https://example.com\"><p>اقتباس مطول</p></blockquote><q>عبارة قصيرة</q>\np هنا فقرة داخل الاقتباس.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: متداخل داخل blockquote.",
+          "bookPages": "57-58"
+        },
+        {
+          "id": "html-tf-2-092",
+          "lesson": 2,
+          "question": "<a href=\"mailto:school@example.com\">راسلنا</a> <abbr title=\"HyperText Markup Language\">HTML</abbr> <data value=\"12\">طالب</data>\nالرابط الأول يشير إلى عنوان بريد إلكتروني.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: mailto يحدد وجهة البريد.",
+          "bookPages": "61-64"
+        },
+        {
+          "id": "html-tf-2-093",
+          "lesson": 2,
+          "question": "<ol><li>HTML</li><li>CSS</li><li>JS</li></ol><ul><li>نظري</li><li>عملي</li></ul>\nنظري يظهر عنصرًا من القائمة المرتبة الأولى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يقع داخل ul.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-094",
+          "lesson": 2,
+          "question": "<p><b>تنبيه</b> <strong>ضروري</strong> <i>مثال</i> <small>هامش</small></p>\nكلمة تنبيه داخل strong.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: داخل b.",
+          "bookPages": "61"
+        },
+        {
+          "id": "html-tf-2-095",
+          "lesson": 2,
+          "question": "<dl><dt>HTML</dt><dd>لغة ترميز</dd><dt>CSS</dt><dd>لغة تنسيق</dd></dl>\nيوجد مصطلحان داخل قائمة وصف واحدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصرا dt داخل dl.",
+          "bookPages": "57-59"
+        },
+        {
+          "id": "html-tf-2-096",
+          "lesson": 2,
+          "question": "رابط نصي طويل: example<wbr>.org<wbr>/courses<wbr>/html داخل فقرة.\nيُفرض انتقال سطر عند كل wbr مهما اتسعت الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الكسر اختياري.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-097",
+          "lesson": 2,
+          "question": "رابط نصي طويل: example<wbr>.org<wbr>/courses<wbr>/html داخل فقرة.\nwbr ينشئ رابطًا قابلًا للنقر دون a.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا ينشئ روابط.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-098",
+          "lesson": 2,
+          "question": "في مثال marquee القديم: <marquee behavior=\"alternate\" direction=\"right\">أخبار</marquee>.\nتغيير alternate إلى slide يبدل السلوك إلى حركة مرة واحدة ثم توقف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: slide سلوك توقف.",
+          "bookPages": "60"
+        },
+        {
+          "id": "html-tf-2-099",
+          "lesson": 2,
+          "question": "<p>H<sub>2</sub>O و x<sup>3</sup> + y<sup>2</sup></p>\nاستبدال sub الخاص بالماء بـ sup يحافظ على موضع الرقم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: ينقل الرقم إلى الأعلى.",
+          "bookPages": "61,71"
+        },
+        {
+          "id": "html-tf-2-100",
+          "lesson": 2,
+          "question": "<a href=\"#news\">الأخبار</a><a href=\"#contact\">اتصل</a><section id=\"news\">خبر</section><section id=\"contact\">التواصل</section>\nالأخبار ينقل إلى القسم معرفه news.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: href=\"#news\" يشير له.",
+          "bookPages": "61-68"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "استخدام الوسائط المتعددة والجداول",
+      "questions": [
+        {
+          "id": "html-tf-3-001",
+          "lesson": 3,
+          "question": "تشمل الوسائط المتعددة الصور والصوت والفيديو.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تجمع أشكال محتوى متعددة.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-002",
+          "lesson": 3,
+          "question": "poster يحدد عدد مرات تكرار الفيديو.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: poster لصورة الغلاف.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-003",
+          "lesson": 3,
+          "question": "video عنصر إدراج الفيديو.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يضم ملف الفيديو أو عناصر source.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-004",
+          "lesson": 3,
+          "question": "SVG يفقد حدة الرسومات المتجهية عند التكبير مثل الصور النقطية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: الرسوم المتجهية قابلة للتكبير دون فقدان دقة.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-005",
+          "lesson": 3,
+          "question": "JPG يدعم الشفافية مثل PNG.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: JPEG المعتاد لا يدعم الشفافية.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-006",
+          "lesson": 3,
+          "question": "td يستخدم لتعريف الجدول كاملا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: td خلية بيانات.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-007",
+          "lesson": 3,
+          "question": "تظهر تعليقات HTML العادية للمستخدم داخل محتوى الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يتجاهل المتصفح عرضها.",
+          "bookPages": "88"
+        },
+        {
+          "id": "html-tf-3-008",
+          "lesson": 3,
+          "question": "img عنصر إدراج الصور.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحدد src مصدرها.",
+          "bookPages": "78"
+        },
+        {
+          "id": "html-tf-3-009",
+          "lesson": 3,
+          "question": "muted تكتم الصوت.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تجعل تشغيل الوسائط صامتًا.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-010",
+          "lesson": 3,
+          "question": "GIF يدعم الحركة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن تخزين صور متحركة بصيغة GIF.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-011",
+          "lesson": 3,
+          "question": "audio يستخدم لإدراج الصوت.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: هو عنصر الوسائط الصوتية.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-012",
+          "lesson": 3,
+          "question": "width تحدد عرض الصورة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن تحديد العرض بالبكسل.",
+          "bookPages": "79"
+        },
+        {
+          "id": "html-tf-3-013",
+          "lesson": 3,
+          "question": "tr يمثل صفًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحتوي خلايا.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-014",
+          "lesson": 3,
+          "question": "alt يحدد ارتفاع الصورة بالبكسل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: height للارتفاع وalt بديل نصي.",
+          "bookPages": "79"
+        },
+        {
+          "id": "html-tf-3-015",
+          "lesson": 3,
+          "question": "caption يمثل خلية رقمية في الجدول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: caption عنوان الجدول.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-016",
+          "lesson": 3,
+          "question": "يمكن تحديد width وheight للصورة معًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد الأبعاد المعروضة.",
+          "bookPages": "79"
+        },
+        {
+          "id": "html-tf-3-017",
+          "lesson": 3,
+          "question": "loop يطلب إعادة تشغيل الفيديو بعد انتهائه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: خاصية التكرار.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-018",
+          "lesson": 3,
+          "question": "تضمين فيديو YouTube بواسطة iframe يتطلب تنزيل ملف الفيديو محليًا دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن التضمين برابط.",
+          "bookPages": "82"
+        },
+        {
+          "id": "html-tf-3-019",
+          "lesson": 3,
+          "question": "لا يمكن تعليق جزء من كود HTML لإخفاء عرضه مؤقتًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن إحاطته بعلامات التعليق.",
+          "bookPages": "89"
+        },
+        {
+          "id": "html-tf-3-020",
+          "lesson": 3,
+          "question": "tbody يجمع صفوف جسم الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هو قسم البيانات الرئيس.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-021",
+          "lesson": 3,
+          "question": "alt يجعل الصورة غير الموجودة تظهر من مصدر بديل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هو نص بديل وليس مسار صورة.",
+          "bookPages": "79"
+        },
+        {
+          "id": "html-tf-3-022",
+          "lesson": 3,
+          "question": "يمكن الجمع بين thead وtbody وtfoot في جدول واحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تنظم صفوفه.",
+          "bookPages": "87"
+        },
+        {
+          "id": "html-tf-3-023",
+          "lesson": 3,
+          "question": "PNG يدعم الشفافية والضغط غير الفاقد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يدعم قناة شفافية ويحافظ على بيانات الصورة.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-024",
+          "lesson": 3,
+          "question": "وضع img داخل a يسمح باستخدام الصورة كرابط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يصبح محتوى الرابط صورة.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-025",
+          "lesson": 3,
+          "question": "SVG يعتمد حصرًا على مصفوفة بكسلات ثابتة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يعتمد على وصف رسوم متجهية مبني على XML.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-026",
+          "lesson": 3,
+          "question": "th تمثل خلية عنوان في الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تعطي دلالة الترويسة.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-027",
+          "lesson": 3,
+          "question": "قد يمتد تعليق HTML عبر عدة أسطر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن أن يضم شرحًا متعدد الأسطر.",
+          "bookPages": "88-89"
+        },
+        {
+          "id": "html-tf-3-028",
+          "lesson": 3,
+          "question": "JPEG مناسب عادة للصور الفوتوغرافية كثيرة التفاصيل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يوفر ضغطًا مناسبًا لهذا النوع.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-029",
+          "lesson": 3,
+          "question": "poster خاصية قياسية لعرض صورة غلاف لعنصر audio.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هي خاصية video.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-030",
+          "lesson": 3,
+          "question": "controls تشغل الفيديو تلقائيًا دون أمر آخر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: controls تظهر أدوات التحكم، وautoplay يطلب التشغيل.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-031",
+          "lesson": 3,
+          "question": "تعليقات HTML وسيلة آمنة لحماية كلمات السر من الاطلاع في مصدر الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن قراءة التعليقات في المصدر.",
+          "bookPages": "88"
+        },
+        {
+          "id": "html-tf-3-032",
+          "lesson": 3,
+          "question": "rowspan يمد الخلية أفقيًا عبر الأعمدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمدها رأسيًا عبر الصفوف.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-033",
+          "lesson": 3,
+          "question": "colspan يحدد امتداد خلية عبر أعمدة متعددة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: امتداد أفقي.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-034",
+          "lesson": 3,
+          "question": "يمكن استخدام مسار محلي أو رابط على الإنترنت في src.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يدعم مراجع نسبية ومطلقة.",
+          "bookPages": "78"
+        },
+        {
+          "id": "html-tf-3-035",
+          "lesson": 3,
+          "question": "قد يمثل source خيارات ترميز مختلفة لنفس الفيديو.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يتيح بدائل للتوافق.",
+          "bookPages": "81-82"
+        },
+        {
+          "id": "html-tf-3-036",
+          "lesson": 3,
+          "question": "تستخدم tfoot لتحديد عنوان الجدول بدلا من caption.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: tfoot لمجموعة صفوف التذييل.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-037",
+          "lesson": 3,
+          "question": "thead يمثل جميع بيانات الجدول بما فيها التذييل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمثل مجموعة صفوف الترويسة فقط.",
+          "bookPages": "84"
+        },
+        {
+          "id": "html-tf-3-038",
+          "lesson": 3,
+          "question": "يمكن استخدام controls مع audio.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تظهر أدوات تشغيل الصوت.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-039",
+          "lesson": 3,
+          "question": "إدراج أكثر من source يجعل كل ملفات الفيديو تعمل معًا في المشغل ذاته.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يختار المشغل مصدرًا مناسبًا.",
+          "bookPages": "81"
+        },
+        {
+          "id": "html-tf-3-040",
+          "lesson": 3,
+          "question": "GIF يسمح بملايين الألوان في إطار واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: لوحة GIF تصل إلى 256 لونًا لكل إطار.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-041",
+          "lesson": 3,
+          "question": "<video src=\"intro.mp4\" width=\"480\" height=\"270\" controls poster=\"cover.png\" muted loop></video>\nloop تطلب التكرار عند انتهاء التشغيل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تحدد نمط التكرار.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-042",
+          "lesson": 3,
+          "question": "<audio controls loop><source src=\"lesson.ogg\" type=\"audio/ogg\"><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>\nنوع المصدر audio/mpeg يشير إلى صورة JPEG.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يشير إلى صوت MPEG.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-043",
+          "lesson": 3,
+          "question": "<table><tr><td rowspan=\"2\">A</td><td>B</td></tr><tr><td>C</td></tr></table>\nتغيير rowspan إلى colspan يؤدي إلى الامتداد الرأسي نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يتحول إلى امتداد أفقي.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-044",
+          "lesson": 3,
+          "question": "مصمم يحتاج شعارًا متجهًا قابلًا للتكبير، وصورة متحركة بسيطة، وصورة فوتوغرافية، وأيقونة نقطية بخلفية شفافة.\nJPEG هو الاختيار الملائم لإبقاء شفافية الأيقونة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: JPEG المعتاد لا يدعم الشفافية.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-045",
+          "lesson": 3,
+          "question": "<table><tr><td colspan=\"2\">A</td><td>B</td></tr><tr><td>C</td><td>D</td><td>E</td></tr></table>\nيوجد ثلاثة عناصر td مكتوبة في الصف الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يوجد عنصران فعليان.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-046",
+          "lesson": 3,
+          "question": "<video controls><source src=\"film.mp4\" type=\"video/mp4\"><source src=\"film.webm\" type=\"video/webm\"></video>\nتحدد type في source حجم المشغل بالبكسل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تصف نوع الوسائط.",
+          "bookPages": "80-81"
+        },
+        {
+          "id": "html-tf-3-047",
+          "lesson": 3,
+          "question": "<video controls><source src=\"film.mp4\" type=\"video/mp4\"><source src=\"film.webm\" type=\"video/webm\"></video>\nتظهر نافذتا فيديو مستقلتان.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يوجد video واحد.",
+          "bookPages": "80-81"
+        },
+        {
+          "id": "html-tf-3-048",
+          "lesson": 3,
+          "question": "<table border=\"1\"><caption>النتائج</caption><tr><th>الاسم</th><th>الدرجة</th></tr><tr><td>سارة</td><td>95</td></tr></table>\nborder=\"1\" ينشئ صفًا إضافيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يخص سمك حدود الجدول في المثال القديم.",
+          "bookPages": "84-85"
+        },
+        {
+          "id": "html-tf-3-049",
+          "lesson": 3,
+          "question": "<table><tr><td colspan=\"2\">A</td><td>B</td></tr><tr><td>C</td><td>D</td><td>E</td></tr></table>\nالشبكة تتسع لثلاثة أعمدة في الصف الأول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: A تشغل اثنين وB واحدًا.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-050",
+          "lesson": 3,
+          "question": "داخل body: <h2>الصور</h2><!-- <img src=\"old.png\" alt=\"قديمة\">\nتجربة قديمة --><img src=\"new.png\" alt=\"حديثة\">\nيُنشئ النص داخل التعليق عنصر img معروضًا للصورة القديمة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المتصفح لا يفسر محتوى التعليق كعنصر ظاهر.",
+          "bookPages": "88-89"
+        },
+        {
+          "id": "html-tf-3-051",
+          "lesson": 3,
+          "question": "<table><tr><td rowspan=\"2\">A</td><td>B</td></tr><tr><td>C</td></tr></table>\nالصف الثاني يحتاج خلية مكتوبة واحدة لاستكمال العمود الثاني.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: A تغطي العمود الأول للصفين.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-052",
+          "lesson": 3,
+          "question": "مصمم يحتاج شعارًا متجهًا قابلًا للتكبير، وصورة متحركة بسيطة، وصورة فوتوغرافية، وأيقونة نقطية بخلفية شفافة.\nGIF خيار للحركة البسيطة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يدعم الإطارات المتحركة.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-053",
+          "lesson": 3,
+          "question": "<table><tr><td colspan=\"2\">A</td><td>B</td></tr><tr><td>C</td><td>D</td><td>E</td></tr></table>\nإجمالي عناصر td المكتوبة في الجدول خمسة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: اثنان زائد ثلاثة.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-054",
+          "lesson": 3,
+          "question": "<video src=\"intro.mp4\" width=\"480\" height=\"270\" controls poster=\"cover.png\" muted loop></video>\nوجود controls يعني طلب التشغيل التلقائي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: autoplay هي الخاصية المخصصة لطلبه.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-055",
+          "lesson": 3,
+          "question": "<audio controls loop><source src=\"lesson.ogg\" type=\"audio/ogg\"><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>\naudio يعرض صورة الغلاف تلقائيًا من اسم lesson.ogg.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يحدد غلافًا بهذا الاسم.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-056",
+          "lesson": 3,
+          "question": "<img src=\"map.png\" alt=\"خارطة فلسطين\" width=\"300\" height=\"200\"> وملف map.png بجوار الصفحة.\nالمسار النسبي يشير إلى ملف بجوار الصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لا يوجد اسم مجلد قبل الملف.",
+          "bookPages": "78-79"
+        },
+        {
+          "id": "html-tf-3-057",
+          "lesson": 3,
+          "question": "<audio controls loop><source src=\"lesson.ogg\" type=\"audio/ogg\"><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>\nloop تعني تحميل المصدرين صوتيًا في الوقت نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تعني إعادة التشغيل.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-058",
+          "lesson": 3,
+          "question": "<table><caption>المشتريات</caption><thead><tr><th>السلعة</th><th>السعر</th></tr></thead><tbody><tr><td>قلم</td><td>5</td></tr></tbody><tfoot><tr><td>المجموع</td><td>5</td></tr></tfoot></table>\nيوجد ثلاثة صفوف موزعة على ثلاث مجموعات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: thead وtbody وtfoot.",
+          "bookPages": "84,87"
+        },
+        {
+          "id": "html-tf-3-059",
+          "lesson": 3,
+          "question": "مصمم يحتاج شعارًا متجهًا قابلًا للتكبير، وصورة متحركة بسيطة، وصورة فوتوغرافية، وأيقونة نقطية بخلفية شفافة.\nJPEG خيار شائع للصورة الفوتوغرافية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: مناسب للصور كثيرة الألوان.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-060",
+          "lesson": 3,
+          "question": "داخل body: <h2>الصور</h2><!-- <img src=\"old.png\" alt=\"قديمة\">\nتجربة قديمة --><img src=\"new.png\" alt=\"حديثة\">\nحذف علامتي التعليق مع إبقاء img القديم قد يعيد إدراجه كعنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يصبح الوسم جزءًا من الشيفرة الفعلية.",
+          "bookPages": "88-89"
+        },
+        {
+          "id": "html-tf-3-061",
+          "lesson": 3,
+          "question": "<table><caption>المشتريات</caption><thead><tr><th>السلعة</th><th>السعر</th></tr></thead><tbody><tr><td>قلم</td><td>5</td></tr></tbody><tfoot><tr><td>المجموع</td><td>5</td></tr></tfoot></table>\nقلم موجود في thead.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: موجود في tbody.",
+          "bookPages": "84,87"
+        },
+        {
+          "id": "html-tf-3-062",
+          "lesson": 3,
+          "question": "في مجلد الصفحة: <a href=\"about.html\"><img src=\"images/logo.png\" alt=\"عن المدرسة\" width=\"100\"></a>\nملف logo.png متوقع مباشرة بجوار الصفحة دون مجلد فرعي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المسار يشير إلى images.",
+          "bookPages": "78-80"
+        },
+        {
+          "id": "html-tf-3-063",
+          "lesson": 3,
+          "question": "داخل body: <h2>الصور</h2><!-- <img src=\"old.png\" alt=\"قديمة\">\nتجربة قديمة --><img src=\"new.png\" alt=\"حديثة\">\nتظهر الصورة الجديدة إذا كان ملفها متاحًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ليست داخل التعليق.",
+          "bookPages": "88-89"
+        },
+        {
+          "id": "html-tf-3-064",
+          "lesson": 3,
+          "question": "<audio controls loop><source src=\"lesson.ogg\" type=\"audio/ogg\"><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>\nحذف loop يؤدي تلقائيًا إلى حذف أدوات التحكم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الخاصيتان مستقلتان.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-065",
+          "lesson": 3,
+          "question": "<iframe src=\"https://www.youtube.com/embed/VIDEO\" width=\"560\" height=\"315\"></iframe><audio src=\"song.mp3\" controls></audio>\niframe يضمّن محتوى خارجيًا عبر عنوانه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هذا هو دور الإطار.",
+          "bookPages": "82-83"
+        },
+        {
+          "id": "html-tf-3-066",
+          "lesson": 3,
+          "question": "<video controls><source src=\"film.mp4\" type=\"video/mp4\"><source src=\"film.webm\" type=\"video/webm\"></video>\nيجب تكرار controls في كل source وإلا اختفت أدوات التحكم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الأدوات تخص المشغل.",
+          "bookPages": "80-81"
+        },
+        {
+          "id": "html-tf-3-067",
+          "lesson": 3,
+          "question": "<video controls><source src=\"film.mp4\" type=\"video/mp4\"><source src=\"film.webm\" type=\"video/webm\"></video>\nيمكن للمتصفح تجربة المصدر الثاني إذا لم يدعم الأول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المصادر بدائل.",
+          "bookPages": "80-81"
+        },
+        {
+          "id": "html-tf-3-068",
+          "lesson": 3,
+          "question": "داخل body: <h2>الصور</h2><!-- <img src=\"old.png\" alt=\"قديمة\">\nتجربة قديمة --><img src=\"new.png\" alt=\"حديثة\">\nالتعليق يتوقف تلقائيًا عند نهاية السطر الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: ينتهي عند -->.",
+          "bookPages": "88-89"
+        },
+        {
+          "id": "html-tf-3-069",
+          "lesson": 3,
+          "question": "مصمم يحتاج شعارًا متجهًا قابلًا للتكبير، وصورة متحركة بسيطة، وصورة فوتوغرافية، وأيقونة نقطية بخلفية شفافة.\nاختيار GIF للصورة ذات التدرجات المعقدة يضمن بقاء جميع ألوانها الأصلية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: GIF محدود بلوحة ألوان.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-070",
+          "lesson": 3,
+          "question": "في مجلد الصفحة: <a href=\"about.html\"><img src=\"images/logo.png\" alt=\"عن المدرسة\" width=\"100\"></a>\nالنقر على الصورة يوجه إلى about.html.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الصورة داخل العنصر a.",
+          "bookPages": "78-80"
+        },
+        {
+          "id": "html-tf-3-071",
+          "lesson": 3,
+          "question": "<img src=\"map.png\" alt=\"خارطة فلسطين\" width=\"300\" height=\"200\"> وملف map.png بجوار الصفحة.\nتغيير alt وحده إلى photo.jpg يحمّل photo.jpg.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يجب تغيير src لتحميل ملف آخر.",
+          "bookPages": "78-79"
+        },
+        {
+          "id": "html-tf-3-072",
+          "lesson": 3,
+          "question": "<iframe src=\"https://www.youtube.com/embed/VIDEO\" width=\"560\" height=\"315\"></iframe><audio src=\"song.mp3\" controls></audio>\nاستخدام عنصرين مستقلين يسمح بعرض إطار فيديو ومشغل صوت في الصفحة نفسها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: كل عنصر له مصدر مستقل.",
+          "bookPages": "82-83"
+        },
+        {
+          "id": "html-tf-3-073",
+          "lesson": 3,
+          "question": "<table><tr><td rowspan=\"2\">A</td><td>B</td></tr><tr><td>C</td></tr></table>\nيوجد colspan في المثال.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المستخدم rowspan.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-074",
+          "lesson": 3,
+          "question": "<table border=\"1\"><caption>النتائج</caption><tr><th>الاسم</th><th>الدرجة</th></tr><tr><td>سارة</td><td>95</td></tr></table>\ncaption خلية ثالثة داخل الصف الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو عنوان مستقل للجدول.",
+          "bookPages": "84-85"
+        },
+        {
+          "id": "html-tf-3-075",
+          "lesson": 3,
+          "question": "<video src=\"intro.mp4\" width=\"480\" height=\"270\" controls poster=\"cover.png\" muted loop></video>\ncontrols تتيح إظهار أدوات التحكم.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: خاصية منطقية.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-076",
+          "lesson": 3,
+          "question": "<img src=\"map.png\" alt=\"خارطة فلسطين\" width=\"300\" height=\"200\"> وملف map.png بجوار الصفحة.\nفي حال تعذر تحميل الصورة يبقى النص البديل مفيدًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: alt وصف يوفر بديلًا نصيًا.",
+          "bookPages": "78-79"
+        },
+        {
+          "id": "html-tf-3-077",
+          "lesson": 3,
+          "question": "<table><caption>المشتريات</caption><thead><tr><th>السلعة</th><th>السعر</th></tr></thead><tbody><tr><td>قلم</td><td>5</td></tr></tbody><tfoot><tr><td>المجموع</td><td>5</td></tr></tfoot></table>\ncaption يقع داخل tr الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: مباشرة داخل table.",
+          "bookPages": "84,87"
+        },
+        {
+          "id": "html-tf-3-078",
+          "lesson": 3,
+          "question": "<table><caption>المشتريات</caption><thead><tr><th>السلعة</th><th>السعر</th></tr></thead><tbody><tr><td>قلم</td><td>5</td></tr></tbody><tfoot><tr><td>المجموع</td><td>5</td></tr></tfoot></table>\nيوجد تسع خلايا فعلية في الجدول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: خليتان في كل صف.",
+          "bookPages": "84,87"
+        },
+        {
+          "id": "html-tf-3-079",
+          "lesson": 3,
+          "question": "في مجلد الصفحة: <a href=\"about.html\"><img src=\"images/logo.png\" alt=\"عن المدرسة\" width=\"100\"></a>\nwidth=\"100\" يحدد عرض صفحة about.html.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يحدد عرض الصورة.",
+          "bookPages": "78-80"
+        },
+        {
+          "id": "html-tf-3-080",
+          "lesson": 3,
+          "question": "<table border=\"1\"><caption>النتائج</caption><tr><th>الاسم</th><th>الدرجة</th></tr><tr><td>سارة</td><td>95</td></tr></table>\nيوجد صف ترويسة وصف بيانات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصرا tr.",
+          "bookPages": "84-85"
+        },
+        {
+          "id": "html-tf-3-081",
+          "lesson": 3,
+          "question": "في مجلد الصفحة: <a href=\"about.html\"><img src=\"images/logo.png\" alt=\"عن المدرسة\" width=\"100\"></a>\nالنص البديل يساعد في توضيح معنى الرابط إذا تعذر تحميل الصورة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الصورة هي محتوى الرابط.",
+          "bookPages": "78-80"
+        },
+        {
+          "id": "html-tf-3-082",
+          "lesson": 3,
+          "question": "<audio controls loop><source src=\"lesson.ogg\" type=\"audio/ogg\"><source src=\"lesson.mp3\" type=\"audio/mpeg\"></audio>\nمصادر الصوت بدائل يمكن للمتصفح الاختيار بينها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المشغل واحد.",
+          "bookPages": "83"
+        },
+        {
+          "id": "html-tf-3-083",
+          "lesson": 3,
+          "question": "<iframe src=\"https://www.youtube.com/embed/VIDEO\" width=\"560\" height=\"315\"></iframe><audio src=\"song.mp3\" controls></audio>\nsong.mp3 هو مصدر iframe.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: مصدر audio.",
+          "bookPages": "82-83"
+        },
+        {
+          "id": "html-tf-3-084",
+          "lesson": 3,
+          "question": "<iframe src=\"https://www.youtube.com/embed/VIDEO\" width=\"560\" height=\"315\"></iframe><audio src=\"song.mp3\" controls></audio>\nعرض الإطار المصرح به 560.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: width على iframe.",
+          "bookPages": "82-83"
+        },
+        {
+          "id": "html-tf-3-085",
+          "lesson": 3,
+          "question": "مصمم يحتاج شعارًا متجهًا قابلًا للتكبير، وصورة متحركة بسيطة، وصورة فوتوغرافية، وأيقونة نقطية بخلفية شفافة.\nيمكن اختيار SVG للشعار المتجه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يحافظ على الدقة عبر القياسات.",
+          "bookPages": "77"
+        },
+        {
+          "id": "html-tf-3-086",
+          "lesson": 3,
+          "question": "<table><tr><td rowspan=\"2\">A</td><td>B</td></tr><tr><td>C</td></tr></table>\nA تمتد على صفين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: rowspan=\"2\".",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-087",
+          "lesson": 3,
+          "question": "<iframe src=\"https://www.youtube.com/embed/VIDEO\" width=\"560\" height=\"315\"></iframe><audio src=\"song.mp3\" controls></audio>\ncontrols في audio تضيف أدوات التحكم للإطار أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الخاصية تخص الصوت.",
+          "bookPages": "82-83"
+        },
+        {
+          "id": "html-tf-3-088",
+          "lesson": 3,
+          "question": "<table><tr><td rowspan=\"2\">A</td><td>B</td></tr><tr><td>C</td></tr></table>\nC تقع تحت A مباشرة في العمود الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: مكان العمود الأول مشغول بـ A.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-089",
+          "lesson": 3,
+          "question": "في مجلد الصفحة: <a href=\"about.html\"><img src=\"images/logo.png\" alt=\"عن المدرسة\" width=\"100\"></a>\nتغيير href يغير وجهة الرابط دون تغيير مصدر الصورة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: وظيفتان مستقلتان.",
+          "bookPages": "78-80"
+        },
+        {
+          "id": "html-tf-3-090",
+          "lesson": 3,
+          "question": "<video controls><source src=\"film.mp4\" type=\"video/mp4\"><source src=\"film.webm\" type=\"video/webm\"></video>\nيقدم الكود مصدرين لصيغتين للفيديو.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصرا source.",
+          "bookPages": "80-81"
+        },
+        {
+          "id": "html-tf-3-091",
+          "lesson": 3,
+          "question": "<table border=\"1\"><caption>النتائج</caption><tr><th>الاسم</th><th>الدرجة</th></tr><tr><td>سارة</td><td>95</td></tr></table>\n95 خلية بيانات لا عنوان عمود.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: داخل td.",
+          "bookPages": "84-85"
+        },
+        {
+          "id": "html-tf-3-092",
+          "lesson": 3,
+          "question": "<table><tr><td colspan=\"2\">A</td><td>B</td></tr><tr><td>C</td><td>D</td><td>E</td></tr></table>\nB تمتد رأسيًا إلى الصف التالي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يوجد rowspan.",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-093",
+          "lesson": 3,
+          "question": "<video src=\"intro.mp4\" width=\"480\" height=\"270\" controls poster=\"cover.png\" muted loop></video>\ncover.png مصدر الفيديو الرئيسي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المصدر intro.mp4 والغلاف cover.png.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-094",
+          "lesson": 3,
+          "question": "<video src=\"intro.mp4\" width=\"480\" height=\"270\" controls poster=\"cover.png\" muted loop></video>\nmuted تمنع ظهور الفيديو المرئي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تكتم الصوت فقط.",
+          "bookPages": "80"
+        },
+        {
+          "id": "html-tf-3-095",
+          "lesson": 3,
+          "question": "<table><tr><td colspan=\"2\">A</td><td>B</td></tr><tr><td>C</td><td>D</td><td>E</td></tr></table>\nA تمتد أفقيًا على عمودين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: colspan=\"2\".",
+          "bookPages": "86"
+        },
+        {
+          "id": "html-tf-3-096",
+          "lesson": 3,
+          "question": "<table><caption>المشتريات</caption><thead><tr><th>السلعة</th><th>السعر</th></tr></thead><tbody><tr><td>قلم</td><td>5</td></tr></tbody><tfoot><tr><td>المجموع</td><td>5</td></tr></tfoot></table>\nالمجموع جزء من صف التذييل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: داخل tfoot.",
+          "bookPages": "84,87"
+        },
+        {
+          "id": "html-tf-3-097",
+          "lesson": 3,
+          "question": "<table border=\"1\"><caption>النتائج</caption><tr><th>الاسم</th><th>الدرجة</th></tr><tr><td>سارة</td><td>95</td></tr></table>\nالاسم والدرجة يمثلان خليتي ترويسة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: كلاهما th.",
+          "bookPages": "84-85"
+        },
+        {
+          "id": "html-tf-3-098",
+          "lesson": 3,
+          "question": "<img src=\"map.png\" alt=\"خارطة فلسطين\" width=\"300\" height=\"200\"> وملف map.png بجوار الصفحة.\nalt هو اسم الملف الذي يطلبه المتصفح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يطلب map.png عبر src.",
+          "bookPages": "78-79"
+        },
+        {
+          "id": "html-tf-3-099",
+          "lesson": 3,
+          "question": "<img src=\"map.png\" alt=\"خارطة فلسطين\" width=\"300\" height=\"200\"> وملف map.png بجوار الصفحة.\nالعرض المصرح به 300 والارتفاع 200 بكسل CSS.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: width وheight تحددان الأبعاد.",
+          "bookPages": "78-79"
+        },
+        {
+          "id": "html-tf-3-100",
+          "lesson": 3,
+          "question": "داخل body: <h2>الصور</h2><!-- <img src=\"old.png\" alt=\"قديمة\">\nتجربة قديمة --><img src=\"new.png\" alt=\"حديثة\">\nيختفي نص التعليق أيضًا من مصدر الصفحة بمجرد إخفائه عن العرض.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يتجاهل المتصفح التعليق في العرض المرئي، لكنه يبقى قابلًا للقراءة في مصدر الصفحة.",
+          "bookPages": "88-89"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "استخدام النماذج في تصميم صفحات إنترنت",
+      "questions": [
+        {
+          "id": "html-tf-4-001",
+          "lesson": 4,
+          "question": "textarea يسمح بعدة أسطر من النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مناسب للرسائل.",
+          "bookPages": "95"
+        },
+        {
+          "id": "html-tf-4-002",
+          "lesson": 4,
+          "question": "type=\"email\" مخصص لاختيار تاريخ.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: مخصص لعنوان البريد.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-003",
+          "lesson": 4,
+          "question": "type=\"color\" مخصص لاختيار لون.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: منتقي الألوان.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-004",
+          "lesson": 4,
+          "question": "method يمكن أن تأخذ GET أو POST.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: هاتان طريقتا إرسال النماذج.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-005",
+          "lesson": 4,
+          "question": "select يمكن أن يحوي خيارات option.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يقدم قائمة خيارات.",
+          "bookPages": "101"
+        },
+        {
+          "id": "html-tf-4-006",
+          "lesson": 4,
+          "question": "password يخفي الأحرف المدخلة بصريًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يعرضها بشكل مقنع.",
+          "bookPages": "94"
+        },
+        {
+          "id": "html-tf-4-007",
+          "lesson": 4,
+          "question": "action يحدد لون خلفية النموذج.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يحدد عنوان وجهة الإرسال.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-008",
+          "lesson": 4,
+          "question": "fieldset يستخدم لتضمين فيديو.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يجمع عناصر نموذج مرتبطة.",
+          "bookPages": "106"
+        },
+        {
+          "id": "html-tf-4-009",
+          "lesson": 4,
+          "question": "radio وcheckbox متطابقان في آلية الاختيار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: radio للمجموعة أحادية الاختيار وcheckbox مستقل.",
+          "bookPages": "94"
+        },
+        {
+          "id": "html-tf-4-010",
+          "lesson": 4,
+          "question": "type=\"time\" يختص بإدخال الوقت.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يعرض أداة إدخال للوقت.",
+          "bookPages": "97"
+        },
+        {
+          "id": "html-tf-4-011",
+          "lesson": 4,
+          "question": "form يمثل نموذجًا لإدخال بيانات وإرسالها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يضم عناصر التحكم.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-012",
+          "lesson": 4,
+          "question": "min وmax تحددان مجال القيم في حقل number.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تضبطان الحدود.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-013",
+          "lesson": 4,
+          "question": "progress يحدد كلمة مرور.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يعرض تقدم العمل.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-014",
+          "lesson": 4,
+          "question": "reset يرسل النموذج للخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يعيد العناصر لقيمها الابتدائية.",
+          "bookPages": "104"
+        },
+        {
+          "id": "html-tf-4-015",
+          "lesson": 4,
+          "question": "type=\"text\" يعرض منتقي ألوان.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هو حقل نصي.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-016",
+          "lesson": 4,
+          "question": "أزرار radio ذات name نفسه تكون مجموعة اختيار واحدة في النموذج نفسه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: اختيار واحد ضمن المجموعة.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-017",
+          "lesson": 4,
+          "question": "type=\"week\" مخصص لاختيار لون.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: لاختيار الأسبوع والسنة.",
+          "bookPages": "97"
+        },
+        {
+          "id": "html-tf-4-018",
+          "lesson": 4,
+          "question": "POST وحده يضمن تشفير المعلومات أثناء انتقالها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: التشفير يعتمد على HTTPS لا POST وحده.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-019",
+          "lesson": 4,
+          "question": "type=\"search\" ينفذ البحث في قاعدة البيانات من تلقاء نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمثل حقل بحث ويتطلب منطق بحث إضافيًا.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-020",
+          "lesson": 4,
+          "question": "value تحدد الحد الأعلى لحقل number.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: max للحد الأعلى.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-021",
+          "lesson": 4,
+          "question": "legend هو العنصر الرئيس لرفع عدة ملفات.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: legend عنوان fieldset.",
+          "bookPages": "106"
+        },
+        {
+          "id": "html-tf-4-022",
+          "lesson": 4,
+          "question": "output عنصر لعرض نتيجة، ويمكن تحديثه باستخدام oninput.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الحساب نفسه يحتاج تعبيرًا برمجيًا.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-023",
+          "lesson": 4,
+          "question": "type=\"tel\" يضمن التحقق من صحة جميع أرقام الهواتف عالميًا تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: نوع الهاتف لا يفرض نمطًا عالميًا بذاته.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-024",
+          "lesson": 4,
+          "question": "checkbox يتطلب إلغاء جميع الخيارات الأخرى عند تحديد واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: كل مربع مستقل.",
+          "bookPages": "95"
+        },
+        {
+          "id": "html-tf-4-025",
+          "lesson": 4,
+          "question": "type=\"email\" يساعد المتصفح في التحقق من صيغة البريد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا يتحقق من وجود الحساب.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-026",
+          "lesson": 4,
+          "question": "type=\"month\" لإدخال شهر وسنة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: ليس يومًا محددًا.",
+          "bookPages": "97"
+        },
+        {
+          "id": "html-tf-4-027",
+          "lesson": 4,
+          "question": "optgroup يمثل نموذج إرسال مستقلًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يجمع خيارات داخل select.",
+          "bookPages": "101"
+        },
+        {
+          "id": "html-tf-4-028",
+          "lesson": 4,
+          "question": "multiple على input من النوع file يسمح باختيار عدة ملفات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يتيح اختيار أكثر من ملف.",
+          "bookPages": "104"
+        },
+        {
+          "id": "html-tf-4-029",
+          "lesson": 4,
+          "question": "list في input تربط حقل الإدخال بقائمة datalist معرفها مطابق.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تطابق list مع id.",
+          "bookPages": "103"
+        },
+        {
+          "id": "html-tf-4-030",
+          "lesson": 4,
+          "question": "إخفاء كلمة السر في password يعني أنها مشفرة في النقل تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الإخفاء بصري فقط.",
+          "bookPages": "94"
+        },
+        {
+          "id": "html-tf-4-031",
+          "lesson": 4,
+          "question": "خاصية name تميز البيانات عند إرسال الحقل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الحقل ذو الاسم يرسل زوج الاسم والقيمة عند انطباق الشروط.",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-032",
+          "lesson": 4,
+          "question": "في GET تضاف البيانات المرسلة عادة إلى سلسلة الاستعلام في URL.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن أن تظهر في العنوان.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-033",
+          "lesson": 4,
+          "question": "placeholder قيمة إدخال مرسلة افتراضيًا مثل value.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هو نص إرشادي لا قيمة.",
+          "bookPages": "103"
+        },
+        {
+          "id": "html-tf-4-034",
+          "lesson": 4,
+          "question": "يمكن كتابة قيمة textarea الافتراضية بين وسمي البداية والنهاية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: المحتوى النصي الابتدائي بين الوسمين.",
+          "bookPages": "95"
+        },
+        {
+          "id": "html-tf-4-035",
+          "lesson": 4,
+          "question": "يمكن أن يحتوي button على صورة ونص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: عنصر button يسمح بمحتوى داخلي مناسب.",
+          "bookPages": "105"
+        },
+        {
+          "id": "html-tf-4-036",
+          "lesson": 4,
+          "question": "meter يمثل قياسًا عدديًا ضمن مجال معلوم.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يستخدم لمقدار قياس.",
+          "bookPages": "100"
+        },
+        {
+          "id": "html-tf-4-037",
+          "lesson": 4,
+          "question": "type=\"range\" يستخدم منزلقًا ضمن مجال عددي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يحدد المجال حسب الخصائص.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-038",
+          "lesson": 4,
+          "question": "button من النوع button يرسل دائمًا البيانات تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: لا يرسل بذاته دون سلوك آخر.",
+          "bookPages": "104"
+        },
+        {
+          "id": "html-tf-4-039",
+          "lesson": 4,
+          "question": "max في progress هو القيمة الحالية للتقدم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: value للقيمة الحالية.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-040",
+          "lesson": 4,
+          "question": "label على optgroup يحدد تسمية مجموعة الخيارات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يميز المجموعة داخل القائمة.",
+          "bookPages": "101"
+        },
+        {
+          "id": "html-tf-4-041",
+          "lesson": 4,
+          "question": "<select name=\"course\"><optgroup label=\"Web\"><option value=\"h\">HTML</option><option value=\"c\">CSS</option></optgroup></select><input list=\"cities\"><datalist id=\"cities\"><option value=\"طولكرم\"><option value=\"نابلس\"></datalist>\nتغيير id إلى towns دون تعديل list يبقي الربط مطابقًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المعرف لم يعد مطابقًا.",
+          "bookPages": "101,103"
+        },
+        {
+          "id": "html-tf-4-042",
+          "lesson": 4,
+          "question": "<textarea name=\"msg\" rows=\"4\" cols=\"25\">أهلًا</textarea><input type=\"text\" name=\"city\" placeholder=\"اسم المدينة\">\nالقيمة rows=\"4\" تمنع المستخدم من كتابة أكثر من سطر واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: rows تضبط عدد الأسطر المرئية تقريبًا ولا تمنع كتابة أسطر متعددة.",
+          "bookPages": "95,103"
+        },
+        {
+          "id": "html-tf-4-043",
+          "lesson": 4,
+          "question": "في مشروع مجلد html بداخله signup.html وmain.html، ومجلد multimedia شقيق له. داخل signup.html: <form action=\"main.html\"><fieldset><legend>بيانات الطالب</legend><input name=\"name\"><button type=\"submit\"><img src=\"../multimedia/send.png\" alt=\"إرسال\"></button></fieldset></form>\nمسار الصورة يشير إلى مجلد multimedia داخل مجلد html.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: ../ يعود للمجلد الأب ثم يدخل multimedia.",
+          "bookPages": "105-106,107-114"
+        },
+        {
+          "id": "html-tf-4-044",
+          "lesson": 4,
+          "question": "<form><input type=\"file\" name=\"docs\" multiple><input type=\"text\" name=\"student\" value=\"نجي\"><input type=\"reset\" value=\"مسح\"><button type=\"button\">معاينة</button><button type=\"submit\">إرسال</button></form>\nreset يمحو دائمًا قيمة نجي ويجعل الحقل فارغًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يعيد القيمة الابتدائية نجي.",
+          "bookPages": "104-105"
+        },
+        {
+          "id": "html-tf-4-045",
+          "lesson": 4,
+          "question": "<input type=\"range\" min=\"0\" max=\"20\" value=\"5\"><input type=\"color\" value=\"#ff0000\"><input type=\"search\" name=\"q\">\nحقل q نوعه search وليس range.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: type تحدد وظيفة الحقل.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-046",
+          "lesson": 4,
+          "question": "في مشروع مجلد html بداخله signup.html وmain.html، ومجلد multimedia شقيق له. داخل signup.html: <form action=\"main.html\"><fieldset><legend>بيانات الطالب</legend><input name=\"name\"><button type=\"submit\"><img src=\"../multimedia/send.png\" alt=\"إرسال\"></button></fieldset></form>\naction يشير إلى main.html في مجلد html نفسه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: مسار نسبي بلا اسم مجلد.",
+          "bookPages": "105-106,107-114"
+        },
+        {
+          "id": "html-tf-4-047",
+          "lesson": 4,
+          "question": "<textarea name=\"msg\" rows=\"4\" cols=\"25\">أهلًا</textarea><input type=\"text\" name=\"city\" placeholder=\"اسم المدينة\">\nاسم المدينة قيمة city المرسلة حتى لو بقي الحقل فارغًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: placeholder إرشاد وليس قيمة.",
+          "bookPages": "95,103"
+        },
+        {
+          "id": "html-tf-4-048",
+          "lesson": 4,
+          "question": "<form><input type=\"number\" name=\"mark\" min=\"0\" max=\"100\" value=\"75\"><input type=\"email\" name=\"mail\"><input type=\"submit\"></form>\nmin=\"0\" يعني أن القيمة الابتدائية صفر رغم وجود value=\"75\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: min حد أدنى وليس قيمة ابتدائية.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-049",
+          "lesson": 4,
+          "question": "<textarea name=\"msg\" rows=\"4\" cols=\"25\">أهلًا</textarea><input type=\"text\" name=\"city\" placeholder=\"اسم المدينة\">\nأهلًا قيمة ابتدائية لحقل الرسالة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: مكتوبة بين وسمي textarea.",
+          "bookPages": "95,103"
+        },
+        {
+          "id": "html-tf-4-050",
+          "lesson": 4,
+          "question": "<progress value=\"30\" max=\"60\"></progress><progress value=\"15\" max=\"100\"></progress><meter min=\"0\" max=\"10\" value=\"8\"></meter>\nشريط التقدم الأول يمثل 50% من الحد الأقصى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 30÷60=0.5.",
+          "bookPages": "99-100"
+        },
+        {
+          "id": "html-tf-4-051",
+          "lesson": 4,
+          "question": "<input type=\"date\" name=\"d\"><input type=\"time\" name=\"t\"><input type=\"month\" name=\"m\"><input type=\"week\" name=\"w\">\nm يختص بإدخال وقت بالساعات والدقائق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: month للشهر والسنة.",
+          "bookPages": "96-98"
+        },
+        {
+          "id": "html-tf-4-052",
+          "lesson": 4,
+          "question": "<form oninput=\"out.value=a.valueAsNumber+b.valueAsNumber\"><input id=\"a\" type=\"number\" value=\"4\"><input id=\"b\" type=\"number\" value=\"3\"><output name=\"out\" for=\"a b\"></output></form> (عند حدوث input بقيم صالحة).\nfor=\"a b\" يحدد لون الناتج.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يربط الناتج بالحقول ذات المعرفات.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-053",
+          "lesson": 4,
+          "question": "<form action=\"register.php\" method=\"get\"><input type=\"text\" name=\"student\" value=\"Ali\"><input type=\"submit\"></form>\nتغيير method إلى post يستلزم تغيير اسم الحقل student.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: method مستقلة عن name.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-054",
+          "lesson": 4,
+          "question": "<input type=\"range\" min=\"0\" max=\"20\" value=\"5\"><input type=\"color\" value=\"#ff0000\"><input type=\"search\" name=\"q\">\nالمنزلق يبدأ بالقيمة 5 ضمن المجال من 0 إلى 20.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: value ضمن الحدود.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-055",
+          "lesson": 4,
+          "question": "<form action=\"login.php\" method=\"post\"><input type=\"text\" name=\"user\"><input type=\"password\" name=\"pass\"><input type=\"submit\" value=\"دخول\"></form>\nالعبارة دخول هي اسم حقل كلمة المرور.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي النص الظاهر لزر الإرسال.",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-056",
+          "lesson": 4,
+          "question": "في مشروع مجلد html بداخله signup.html وmain.html، ومجلد multimedia شقيق له. داخل signup.html: <form action=\"main.html\"><fieldset><legend>بيانات الطالب</legend><input name=\"name\"><button type=\"submit\"><img src=\"../multimedia/send.png\" alt=\"إرسال\"></button></fieldset></form>\nname هو اسم الحقل عند إرسال قيمته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: name يحدد مفتاح بيانات النموذج.",
+          "bookPages": "105-106,107-114"
+        },
+        {
+          "id": "html-tf-4-057",
+          "lesson": 4,
+          "question": "<input type=\"range\" min=\"0\" max=\"20\" value=\"5\"><input type=\"color\" value=\"#ff0000\"><input type=\"search\" name=\"q\">\nالقيمة #ff0000 تشير إلى الأزرق الخالص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي الأحمر الخالص.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-058",
+          "lesson": 4,
+          "question": "<progress value=\"30\" max=\"60\"></progress><progress value=\"15\" max=\"100\"></progress><meter min=\"0\" max=\"10\" value=\"8\"></meter>\nتغيير max للأول إلى 30 مع إبقاء value=30 يجعله نصف ممتلئ.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يصبح مكتملًا.",
+          "bookPages": "99-100"
+        },
+        {
+          "id": "html-tf-4-059",
+          "lesson": 4,
+          "question": "<input type=\"radio\" name=\"course\" value=\"html\"> HTML <input type=\"radio\" name=\"course\" value=\"css\"> CSS <input type=\"checkbox\" name=\"extra\" value=\"js\"> JS (داخل نموذج واحد).\nقيمة radio المختار تحدد ما يرسل باسم course.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: value تمثل خيار المجموعة.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-060",
+          "lesson": 4,
+          "question": "<form><input type=\"file\" name=\"docs\" multiple><input type=\"text\" name=\"student\" value=\"نجي\"><input type=\"reset\" value=\"مسح\"><button type=\"button\">معاينة</button><button type=\"submit\">إرسال</button></form>\nحذف multiple يقيد اختيار الملف بالطريقة المفردة المعتادة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: multiple يسمح بالتعدد.",
+          "bookPages": "104-105"
+        },
+        {
+          "id": "html-tf-4-061",
+          "lesson": 4,
+          "question": "<input type=\"date\" name=\"d\"><input type=\"time\" name=\"t\"><input type=\"month\" name=\"m\"><input type=\"week\" name=\"w\">\nw يمثل اختيار أسبوع وسنة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: week مخصص للأسبوع.",
+          "bookPages": "96-98"
+        },
+        {
+          "id": "html-tf-4-062",
+          "lesson": 4,
+          "question": "<textarea name=\"msg\" rows=\"4\" cols=\"25\">أهلًا</textarea><input type=\"text\" name=\"city\" placeholder=\"اسم المدينة\">\nrows يحدد العدد المرئي التقريبي للأسطر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: خاصية صفوف الحقل.",
+          "bookPages": "95,103"
+        },
+        {
+          "id": "html-tf-4-063",
+          "lesson": 4,
+          "question": "<form><input type=\"number\" name=\"mark\" min=\"0\" max=\"100\" value=\"75\"><input type=\"email\" name=\"mail\"><input type=\"submit\"></form>\nتغيير max إلى 90 يبقي 75 ضمن المجال.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 0 ≤ 75 ≤ 90.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-064",
+          "lesson": 4,
+          "question": "<form><input type=\"file\" name=\"docs\" multiple><input type=\"text\" name=\"student\" value=\"نجي\"><input type=\"reset\" value=\"مسح\"><button type=\"button\">معاينة</button><button type=\"submit\">إرسال</button></form>\nمعاينة لا ترسل النموذج افتراضيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: نوعها button.",
+          "bookPages": "104-105"
+        },
+        {
+          "id": "html-tf-4-065",
+          "lesson": 4,
+          "question": "<form><input type=\"file\" name=\"docs\" multiple><input type=\"text\" name=\"student\" value=\"نجي\"><input type=\"reset\" value=\"مسح\"><button type=\"button\">معاينة</button><button type=\"submit\">إرسال</button></form>\nإرسال يعيد النموذج إلى حالته الابتدائية دون إرسال.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو submit.",
+          "bookPages": "104-105"
+        },
+        {
+          "id": "html-tf-4-066",
+          "lesson": 4,
+          "question": "في مشروع مجلد html بداخله signup.html وmain.html، ومجلد multimedia شقيق له. داخل signup.html: <form action=\"main.html\"><fieldset><legend>بيانات الطالب</legend><input name=\"name\"><button type=\"submit\"><img src=\"../multimedia/send.png\" alt=\"إرسال\"></button></fieldset></form>\nlegend عنوان لمجموعة عناصر fieldset.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يوضح الغرض من الحقول.",
+          "bookPages": "105-106,107-114"
+        },
+        {
+          "id": "html-tf-4-067",
+          "lesson": 4,
+          "question": "<select name=\"course\"><optgroup label=\"Web\"><option value=\"h\">HTML</option><option value=\"c\">CSS</option></optgroup></select><input list=\"cities\"><datalist id=\"cities\"><option value=\"طولكرم\"><option value=\"نابلس\"></datalist>\ndatalist في المثال تنشئ عنصر select مستقلًا ظاهرًا بجوار input.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تظهر عبر الحقل المرتبط.",
+          "bookPages": "101,103"
+        },
+        {
+          "id": "html-tf-4-068",
+          "lesson": 4,
+          "question": "<select name=\"course\"><optgroup label=\"Web\"><option value=\"h\">HTML</option><option value=\"c\">CSS</option></optgroup></select><input list=\"cities\"><datalist id=\"cities\"><option value=\"طولكرم\"><option value=\"نابلس\"></datalist>\nاختيار CSS في القائمة يرسل القيمة HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: قيمة خيار CSS هي c.",
+          "bookPages": "101,103"
+        },
+        {
+          "id": "html-tf-4-069",
+          "lesson": 4,
+          "question": "<form action=\"login.php\" method=\"post\"><input type=\"text\" name=\"user\"><input type=\"password\" name=\"pass\"><input type=\"submit\" value=\"دخول\"></form>\nحقل pass يعرض الأحرف بصورة مقنعة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: password يخفيها بصريًا.",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-070",
+          "lesson": 4,
+          "question": "<progress value=\"30\" max=\"60\"></progress><progress value=\"15\" max=\"100\"></progress><meter min=\"0\" max=\"10\" value=\"8\"></meter>\nشريط التقدم الثاني يمثل 85% ممتلئًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 15÷100=15%.",
+          "bookPages": "99-100"
+        },
+        {
+          "id": "html-tf-4-071",
+          "lesson": 4,
+          "question": "<form action=\"login.php\" method=\"post\"><input type=\"text\" name=\"user\"><input type=\"password\" name=\"pass\"><input type=\"submit\" value=\"دخول\"></form>\nزر الدخول مخصص لإرسال النموذج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: type=\"submit\".",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-072",
+          "lesson": 4,
+          "question": "<form><input type=\"number\" name=\"mark\" min=\"0\" max=\"100\" value=\"75\"><input type=\"email\" name=\"mail\"><input type=\"submit\"></form>\n120 قيمة تقع في المجال المحدد للحقل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تتجاوز max=100.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-073",
+          "lesson": 4,
+          "question": "<textarea name=\"msg\" rows=\"4\" cols=\"25\">أهلًا</textarea><input type=\"text\" name=\"city\" placeholder=\"اسم المدينة\">\ncols=\"25\" يضع حدًا أقصى قدره 25 حرفًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يحدد العرض التقريبي لا طول الإدخال الأقصى.",
+          "bookPages": "95,103"
+        },
+        {
+          "id": "html-tf-4-074",
+          "lesson": 4,
+          "question": "<progress value=\"30\" max=\"60\"></progress><progress value=\"15\" max=\"100\"></progress><meter min=\"0\" max=\"10\" value=\"8\"></meter>\nmeter يمثل قياس 8 من مجال 0 إلى 10.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة في المجال.",
+          "bookPages": "99-100"
+        },
+        {
+          "id": "html-tf-4-075",
+          "lesson": 4,
+          "question": "<input type=\"radio\" name=\"course\" value=\"html\"> HTML <input type=\"radio\" name=\"course\" value=\"css\"> CSS <input type=\"checkbox\" name=\"extra\" value=\"js\"> JS (داخل نموذج واحد).\nتغيير name لأحد الراديوين مع بقاء value يمنع تحديد الاثنين معًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: اختلاف الاسم يفصل المجموعتين.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-076",
+          "lesson": 4,
+          "question": "في مشروع مجلد html بداخله signup.html وmain.html، ومجلد multimedia شقيق له. داخل signup.html: <form action=\"main.html\"><fieldset><legend>بيانات الطالب</legend><input name=\"name\"><button type=\"submit\"><img src=\"../multimedia/send.png\" alt=\"إرسال\"></button></fieldset></form>\nوجود img يجعل زر submit يتحول إلى حقل file.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الصورة محتوى داخل الزر.",
+          "bookPages": "105-106,107-114"
+        },
+        {
+          "id": "html-tf-4-077",
+          "lesson": 4,
+          "question": "<form action=\"register.php\" method=\"get\"><input type=\"text\" name=\"student\" value=\"Ali\"><input type=\"submit\"></form>\nstudent هو اسم ملف المعالجة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو اسم الحقل.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-078",
+          "lesson": 4,
+          "question": "<form><input type=\"file\" name=\"docs\" multiple><input type=\"text\" name=\"student\" value=\"نجي\"><input type=\"reset\" value=\"مسح\"><button type=\"button\">معاينة</button><button type=\"submit\">إرسال</button></form>\nحقل docs يسمح باختيار أكثر من ملف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: multiple تحقق ذلك.",
+          "bookPages": "104-105"
+        },
+        {
+          "id": "html-tf-4-079",
+          "lesson": 4,
+          "question": "<input type=\"date\" name=\"d\"><input type=\"time\" name=\"t\"><input type=\"month\" name=\"m\"><input type=\"week\" name=\"w\">\nالأربعة عناصر input ولا تحتاج textarea لتمثيلها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تستخدم أنواع الإدخال الزمنية.",
+          "bookPages": "96-98"
+        },
+        {
+          "id": "html-tf-4-080",
+          "lesson": 4,
+          "question": "<input type=\"range\" min=\"0\" max=\"20\" value=\"5\"><input type=\"color\" value=\"#ff0000\"><input type=\"search\" name=\"q\">\nإدخال عبارة في search يكفي لاسترجاع نتائج من خادم دون برنامج معالجة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الحقل وحده لا يقوم بالبحث.",
+          "bookPages": "98"
+        },
+        {
+          "id": "html-tf-4-081",
+          "lesson": 4,
+          "question": "<form><input type=\"number\" name=\"mark\" min=\"0\" max=\"100\" value=\"75\"><input type=\"email\" name=\"mail\"><input type=\"submit\"></form>\nالقيمة الابتدائية للحقل العددي 75.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: value تحددها.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-082",
+          "lesson": 4,
+          "question": "<form action=\"register.php\" method=\"get\"><input type=\"text\" name=\"student\" value=\"Ali\"><input type=\"submit\"></form>\nيُخفي GET القيم من عنوان URL تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: البيانات تظهر في الاستعلام.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-083",
+          "lesson": 4,
+          "question": "<select name=\"course\"><optgroup label=\"Web\"><option value=\"h\">HTML</option><option value=\"c\">CSS</option></optgroup></select><input list=\"cities\"><datalist id=\"cities\"><option value=\"طولكرم\"><option value=\"نابلس\"></datalist>\nlist=\"cities\" يرتبط بمعرف datalist.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الربط بين الخاصيتين.",
+          "bookPages": "101,103"
+        },
+        {
+          "id": "html-tf-4-084",
+          "lesson": 4,
+          "question": "<input type=\"radio\" name=\"course\" value=\"html\"> HTML <input type=\"radio\" name=\"course\" value=\"css\"> CSS <input type=\"checkbox\" name=\"extra\" value=\"js\"> JS (داخل نموذج واحد).\nلا يمكن تحديد HTML وCSS معًا ضمن المجموعة العادية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لديهما name مشترك.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-085",
+          "lesson": 4,
+          "question": "<input type=\"radio\" name=\"course\" value=\"html\"> HTML <input type=\"radio\" name=\"course\" value=\"css\"> CSS <input type=\"checkbox\" name=\"extra\" value=\"js\"> JS (داخل نموذج واحد).\ncheckbox غير المحدد لا يرسل قيمته عادة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ترسل المربعات المحددة عند الإرسال.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-086",
+          "lesson": 4,
+          "question": "<form oninput=\"out.value=a.valueAsNumber+b.valueAsNumber\"><input id=\"a\" type=\"number\" value=\"4\"><input id=\"b\" type=\"number\" value=\"3\"><output name=\"out\" for=\"a b\"></output></form> (عند حدوث input بقيم صالحة).\nاستبدال + بـ * مع القيمتين يعطي 7.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: نتيجة الضرب 12.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-087",
+          "lesson": 4,
+          "question": "<form><input type=\"number\" name=\"mark\" min=\"0\" max=\"100\" value=\"75\"><input type=\"email\" name=\"mail\"><input type=\"submit\"></form>\nالبريد بدون صيغة عنوان صالحة يمكن أن يمنع الإرسال بسبب التحقق المدمج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: type=email يتحقق من الصيغة.",
+          "bookPages": "96"
+        },
+        {
+          "id": "html-tf-4-088",
+          "lesson": 4,
+          "question": "<select name=\"course\"><optgroup label=\"Web\"><option value=\"h\">HTML</option><option value=\"c\">CSS</option></optgroup></select><input list=\"cities\"><datalist id=\"cities\"><option value=\"طولكرم\"><option value=\"نابلس\"></datalist>\nWeb عنوان مجموعة الخيارات داخل القائمة الأولى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: optgroup label.",
+          "bookPages": "101,103"
+        },
+        {
+          "id": "html-tf-4-089",
+          "lesson": 4,
+          "question": "<input type=\"date\" name=\"d\"><input type=\"time\" name=\"t\"><input type=\"month\" name=\"m\"><input type=\"week\" name=\"w\">\nتغيير name=\"d\" إلى time يحول منتقي التاريخ إلى منتقي وقت.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: النوع تحدده type.",
+          "bookPages": "96-98"
+        },
+        {
+          "id": "html-tf-4-090",
+          "lesson": 4,
+          "question": "<form oninput=\"out.value=a.valueAsNumber+b.valueAsNumber\"><input id=\"a\" type=\"number\" value=\"4\"><input id=\"b\" type=\"number\" value=\"3\"><output name=\"out\" for=\"a b\"></output></form> (عند حدوث input بقيم صالحة).\noutput يعرض نتيجة التعبير لا ينفذ الجمع بمجرد وجوده دون شيفرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: oninput يسند القيمة.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-091",
+          "lesson": 4,
+          "question": "<form action=\"register.php\" method=\"get\"><input type=\"text\" name=\"student\" value=\"Ali\"><input type=\"submit\"></form>\nعند الإرسال الناجح قد يتضمن عنوان الطلب student=Ali.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: GET يضع بيانات النموذج في الاستعلام.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-092",
+          "lesson": 4,
+          "question": "<input type=\"date\" name=\"d\"><input type=\"time\" name=\"t\"><input type=\"month\" name=\"m\"><input type=\"week\" name=\"w\">\nالحقل d يجمع التاريخ والوقت بينما t يكرر القيمة نفسها تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: d نوعه date للتاريخ، وt نوعه time للوقت، وهما حقلان مستقلان.",
+          "bookPages": "96-98"
+        },
+        {
+          "id": "html-tf-4-093",
+          "lesson": 4,
+          "question": "<form action=\"login.php\" method=\"post\"><input type=\"text\" name=\"user\"><input type=\"password\" name=\"pass\"><input type=\"submit\" value=\"دخول\"></form>\nتغيير نص الزر دخول إلى تسجيل يغير action تلقائيًا إلى تسجيل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الوجهة مستقلة عن تسمية الزر.",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-094",
+          "lesson": 4,
+          "question": "<form oninput=\"out.value=a.valueAsNumber+b.valueAsNumber\"><input id=\"a\" type=\"number\" value=\"4\"><input id=\"b\" type=\"number\" value=\"3\"><output name=\"out\" for=\"a b\"></output></form> (عند حدوث input بقيم صالحة).\nvalueAsNumber تحول قيمة الحقل العددي إلى قيمة عددية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تمنع الجمع النصي في التعبير.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-095",
+          "lesson": 4,
+          "question": "<input type=\"radio\" name=\"course\" value=\"html\"> HTML <input type=\"radio\" name=\"course\" value=\"css\"> CSS <input type=\"checkbox\" name=\"extra\" value=\"js\"> JS (داخل نموذج واحد).\nتحديد JS يلغي اختيار HTML بالضرورة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: checkbox مستقل عن مجموعة radio.",
+          "bookPages": "94-95"
+        },
+        {
+          "id": "html-tf-4-096",
+          "lesson": 4,
+          "question": "<progress value=\"30\" max=\"60\"></progress><progress value=\"15\" max=\"100\"></progress><meter min=\"0\" max=\"10\" value=\"8\"></meter>\nلا يمكن للشريطين عرض نسب مختلفة إلا إذا أضفنا JavaScript.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيم والحدود تحدد التقدم.",
+          "bookPages": "99-100"
+        },
+        {
+          "id": "html-tf-4-097",
+          "lesson": 4,
+          "question": "<form action=\"login.php\" method=\"post\"><input type=\"text\" name=\"user\"><input type=\"password\" name=\"pass\"><input type=\"submit\" value=\"دخول\"></form>\nطريقة POST تجعل استعمال HTTPS غير ضروري لحماية البيانات.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: POST لا يوفر تشفير النقل.",
+          "bookPages": "93-94"
+        },
+        {
+          "id": "html-tf-4-098",
+          "lesson": 4,
+          "question": "<form oninput=\"out.value=a.valueAsNumber+b.valueAsNumber\"><input id=\"a\" type=\"number\" value=\"4\"><input id=\"b\" type=\"number\" value=\"3\"><output name=\"out\" for=\"a b\"></output></form> (عند حدوث input بقيم صالحة).\nإذا أصبحت القيمتان 4 و3 بعد حدث الإدخال فالنتيجة 7.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التعبير يجمع عددين.",
+          "bookPages": "99"
+        },
+        {
+          "id": "html-tf-4-099",
+          "lesson": 4,
+          "question": "<form action=\"register.php\" method=\"get\"><input type=\"text\" name=\"student\" value=\"Ali\"><input type=\"submit\"></form>\nوجهة الإرسال هي register.php.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: action يحدد الوجهة.",
+          "bookPages": "93"
+        },
+        {
+          "id": "html-tf-4-100",
+          "lesson": 4,
+          "question": "<input type=\"range\" min=\"0\" max=\"20\" value=\"5\"><input type=\"color\" value=\"#ff0000\"><input type=\"search\" name=\"q\">\nmax=\"20\" يحدد أقصى عدد أحرف في حقل البحث اللاحق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يخص المنزلق.",
+          "bookPages": "98"
+        }
+      ]
+    }
+  ]
+}

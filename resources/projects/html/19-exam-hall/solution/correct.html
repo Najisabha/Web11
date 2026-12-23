@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طلب تصحيح | مركز القاعات</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مركز القاعات</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="rooms/A.html">القاعة الشرقية</a> |
+      <a href="rooms/B.html">القاعة الغربية</a> |
+      <a href="cards.html">بطاقات الجلوس</a> |
+      <a href="schedule.html">برنامج الجلسات</a> |
+      <a href="correct.html" aria-current="page">طلب تصحيح</a>
+    </nav>
+    <h1>طلب تصحيح</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="result.html">
+      <fieldset>
+        <legend>تفاصيل الملاحظة</legend>
+        <p><label>رقم الجلوس <input name="student" type="number" min="101" max="112" required></label></p>
+        <p><label>المشكلة <select name="category" required><option value="">اختر</option><option value="room">قاعة غير صحيحة</option><option value="seat">رقم مكرر</option><option value="date">تعارض موعد</option></select></label></p>
+        <p><label><input name="location" type="radio" value="index" required> في الفهرس</label> <label><input name="location" type="radio" value="card" required> في البطاقة</label> <label><input name="location" type="radio" value="map" required> في الخريطة</label></p>
+        <p><label>بيّن الفرق بين الموضعين<br><textarea name="reason" rows="4" cols="28" minlength="12" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مراجعة الطلب</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

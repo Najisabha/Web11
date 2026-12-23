@@ -1,0 +1,1012 @@
+{
+  "subjectId": "bootstrap",
+  "subject": "Bootstrap",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "مكتبة البوتستراب",
+      "questions": [
+        {
+          "id": "bootstrap-tf-1-001",
+          "lesson": 1,
+          "question": "btn فئة مخصصة لعناصر الصور فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تستخدم لتنسيق الأزرار.",
+          "bookPages": "304"
+        },
+        {
+          "id": "bootstrap-tf-1-002",
+          "lesson": 1,
+          "question": "bootstrap.min.css يحتوي شيفرة JavaScript بدل قواعد التنسيق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هو ملف CSS مضغوط.",
+          "bookPages": "281-282"
+        },
+        {
+          "id": "bootstrap-tf-1-003",
+          "lesson": 1,
+          "question": "Bootstrap مخصصة لإدارة قواعد البيانات على الخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هي إطار أدوات لتصميم واجهات الويب.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-tf-1-004",
+          "lesson": 1,
+          "question": "ظهرت مكتبة Bootstrap رسميًا عام 2011 وفق الكتاب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: طورها مبرمجون في Twitter.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-tf-1-005",
+          "lesson": 1,
+          "question": "alert عنصر مخصص لتشغيل الفيديو.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: alert مكوّن للتنبيهات.",
+          "bookPages": "291"
+        },
+        {
+          "id": "bootstrap-tf-1-006",
+          "lesson": 1,
+          "question": "يمكن ربط ملف CSS الخاص بالمكتبة باستخدام link.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحدد href موقع الملف.",
+          "bookPages": "282"
+        },
+        {
+          "id": "bootstrap-tf-1-007",
+          "lesson": 1,
+          "question": "row هي الفئة الأساسية لإنشاء شارة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: row لتنظيم الأعمدة في صف.",
+          "bookPages": "285"
+        },
+        {
+          "id": "bootstrap-tf-1-008",
+          "lesson": 1,
+          "question": "getbootstrap.com هو الموقع الرسمي للمكتبة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يوضح الكتاب طريقة تنزيلها منه.",
+          "bookPages": "280"
+        },
+        {
+          "id": "bootstrap-tf-1-009",
+          "lesson": 1,
+          "question": "نظام Grid في Bootstrap يقسم الصف إلى 12 وحدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحدد فئات الأعمدة حصتها منها.",
+          "bookPages": "285"
+        },
+        {
+          "id": "bootstrap-tf-1-010",
+          "lesson": 1,
+          "question": "navbar تعني شريط التقدم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هي حاوية شريط التنقل.",
+          "bookPages": "318"
+        },
+        {
+          "id": "bootstrap-tf-1-011",
+          "lesson": 1,
+          "question": "text-success تضبط لون النص وفق نمط النجاح.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تؤثر في لون الخط.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-tf-1-012",
+          "lesson": 1,
+          "question": "table فئة أساسية لتنسيق جدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تضاف إلى وسم table.",
+          "bookPages": "292"
+        },
+        {
+          "id": "bootstrap-tf-1-013",
+          "lesson": 1,
+          "question": "container-fluid تحدد عرضًا ثابتًا بغض النظر عن مساحة العرض.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تمتد بكامل العرض المتاح.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-tf-1-014",
+          "lesson": 1,
+          "question": "form-control تستخدم لتنسيق حقول نصية ونحوها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تمنحها نمط Bootstrap.",
+          "bookPages": "298"
+        },
+        {
+          "id": "bootstrap-tf-1-015",
+          "lesson": 1,
+          "question": "توفر Bootstrap عناصر وأنماطًا جاهزة للاستخدام.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل الأزرار والنماذج والجداول.",
+          "bookPages": "279"
+        },
+        {
+          "id": "bootstrap-tf-1-016",
+          "lesson": 1,
+          "question": "card-footer قسم تذييل البطاقة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يقع داخل card.",
+          "bookPages": "308"
+        },
+        {
+          "id": "bootstrap-tf-1-017",
+          "lesson": 1,
+          "question": "table-hover تبرز صفوف جسم الجدول عند مرور المؤشر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: اختلافها عن table-striped أنها ترتبط بالمرور.",
+          "bookPages": "293"
+        },
+        {
+          "id": "bootstrap-tf-1-018",
+          "lesson": 1,
+          "question": "abbr مع title يمكن أن يوضح معنى الاختصار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الخاصية تحمل وصفه أو توسعته.",
+          "bookPages": "289"
+        },
+        {
+          "id": "bootstrap-tf-1-019",
+          "lesson": 1,
+          "question": "mark تصغر حجم النص كما تفعل small.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: mark تميز النص بخلفية.",
+          "bookPages": "289"
+        },
+        {
+          "id": "bootstrap-tf-1-020",
+          "lesson": 1,
+          "question": "width=device-width ضمن viewport تضبط عرض إطار العرض وفق عرض الجهاز.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يساعد ذلك على استجابة الصفحة للهاتف.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-tf-1-021",
+          "lesson": 1,
+          "question": "form-check-inline تساعد على عرض الاختيارات أفقيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تضاف إلى حاوية الاختيار مع form-check.",
+          "bookPages": "300"
+        },
+        {
+          "id": "bootstrap-tf-1-022",
+          "lesson": 1,
+          "question": "btn-outline-danger تعطي زرًا بخلفية حمراء مصمتة في حالته الافتراضية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعطي نمطًا محيطيًا.",
+          "bookPages": "305"
+        },
+        {
+          "id": "bootstrap-tf-1-023",
+          "lesson": 1,
+          "question": "page-item فئة توضع على عناصر li في ترقيم الصفحات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: أما page-link فتضاف للرابط داخلها.",
+          "bookPages": "312"
+        },
+        {
+          "id": "bootstrap-tf-1-024",
+          "lesson": 1,
+          "question": "disabled تجعل حقل الإدخال أكبر حجمًا فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تجعله معطلًا.",
+          "bookPages": "301"
+        },
+        {
+          "id": "bootstrap-tf-1-025",
+          "lesson": 1,
+          "question": "table-responsive تحيط بالجدول لتتيح التمرير الأفقي عند الحاجة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تضاف عادة إلى div خارجي.",
+          "bookPages": "296"
+        },
+        {
+          "id": "bootstrap-tf-1-026",
+          "lesson": 1,
+          "question": "data-toggle=\"tab\" هو الخيار المعتاد لتشغيل collapse في Bootstrap 4.3.1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يستخدم data-toggle=\"collapse\".",
+          "bookPages": "313"
+        },
+        {
+          "id": "bootstrap-tf-1-027",
+          "lesson": 1,
+          "question": "لا يكفي تحميل CSS وحده لتشغيل مكونات الطي التفاعلية في Bootstrap 4.3.1.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحتاج JavaScript الخاصة بالمكتبة واعتماداتها.",
+          "bookPages": "282-284"
+        },
+        {
+          "id": "bootstrap-tf-1-028",
+          "lesson": 1,
+          "question": "bg-danger تضبط لون النص لا خلفيته.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تضبط خلفية العنصر.",
+          "bookPages": "290"
+        },
+        {
+          "id": "bootstrap-tf-1-029",
+          "lesson": 1,
+          "question": "display-1 أكبر فئات عناوين العرض الأربع افتراضيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تستخدم لإبراز العناوين.",
+          "bookPages": "288"
+        },
+        {
+          "id": "bootstrap-tf-1-030",
+          "lesson": 1,
+          "question": "tab-pane تمثل لوحة محتوى علامة تبويب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: توضع ضمن tab-content.",
+          "bookPages": "317"
+        },
+        {
+          "id": "bootstrap-tf-1-031",
+          "lesson": 1,
+          "question": "rounded-circle تعطي الصورة المربعة مجرد زوايا مستديرة قليلًا كما تفعل rounded.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تجعل الصورة المربعة دائرية.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-tf-1-032",
+          "lesson": 1,
+          "question": "container وcontainer-fluid لها دائمًا أقصى عرض ثابت ومتماثل على الشاشات الكبيرة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأولى لها حد عرض متجاوب والثانية بعرض كامل.",
+          "bookPages": "284"
+        },
+        {
+          "id": "bootstrap-tf-1-033",
+          "lesson": 1,
+          "question": "alert alert-warning تركيب مناسب لتنبيه تحذيري.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يجمع المكوّن الأساسي والنمط التحذيري.",
+          "bookPages": "291"
+        },
+        {
+          "id": "bootstrap-tf-1-034",
+          "lesson": 1,
+          "question": "form-inline تجبر جميع الحقول على البقاء في سطر واحد بعرض 320px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: التنسيق الأفقي يبدأ من 576px وتسمح العناصر بالالتفاف.",
+          "bookPages": "299"
+        },
+        {
+          "id": "bootstrap-tf-1-035",
+          "lesson": 1,
+          "question": "@media (min-width:600px) تطبق عند عرض 599px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تطبق من 600px فأعلى.",
+          "bookPages": "287"
+        },
+        {
+          "id": "bootstrap-tf-1-036",
+          "lesson": 1,
+          "question": "badge-pill مخصصة لإزالة شكل الشارة بالكامل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تمنح الشارة شكلًا كبسوليًا.",
+          "bookPages": "310-311"
+        },
+        {
+          "id": "bootstrap-tf-1-037",
+          "lesson": 1,
+          "question": "btn-block تجعل الزر يمتد على عرض حاويته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد عرضًا قدره 100%.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-tf-1-038",
+          "lesson": 1,
+          "question": "table-active تجعل الصف يحدد تلقائيًا عند النقر عليه دون أي منطق إضافي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعطي تمييزًا بصريًا للصف أو الخلية.",
+          "bookPages": "294"
+        },
+        {
+          "id": "bootstrap-tf-1-039",
+          "lesson": 1,
+          "question": "input-group-append تستخدم لإضافة محتوى بعد حقل الإدخال.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تستخدم داخل input-group.",
+          "bookPages": "302"
+        },
+        {
+          "id": "bootstrap-tf-1-040",
+          "lesson": 1,
+          "question": "فئة col-md-* تنطبق من عرض 768px وفق Bootstrap 4.3.1.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هذا هو الحد الصحيح للإصدار رغم الخطأ المطبعي في الكتاب.",
+          "bookPages": "285"
+        },
+        {
+          "id": "bootstrap-tf-1-041",
+          "lesson": 1,
+          "question": "<div class=\"container\"><div class=\"row\"><div class=\"col-sm-3\">A</div><div class=\"col-sm-9\">B</div></div></div>\nعند عرض إطار العرض 600px، تشغل A ربع عرض الصف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 3 من 12 وحدة.",
+          "bookPages": "284-286"
+        },
+        {
+          "id": "bootstrap-tf-1-042",
+          "lesson": 1,
+          "question": "<div class=\"table-responsive\"><table class=\"table table-striped table-bordered\"><tbody><tr class=\"table-success\"><td>A</td></tr><tr><td>B</td></tr></tbody></table></div>.\nالحاوية الخارجية تتيح التمرير الأفقي عند تجاوز عرض الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: table-responsive.",
+          "bookPages": "292-296"
+        },
+        {
+          "id": "bootstrap-tf-1-043",
+          "lesson": 1,
+          "question": "أربعة عناصر داخل row، يحمل كل منها class=\"col-sm-6 col-lg-3\".\nعند 992px يمكن أن تظهر العناصر الأربعة في صف واحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: كل عنصر 3 وحدات.",
+          "bookPages": "285-287"
+        },
+        {
+          "id": "bootstrap-tf-1-044",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light badge-pill\">7</span></button><div class=\"progress\"><div class=\"progress-bar bg-success\" style=\"width:40%\">70%</div></div>.\nالتعبئة المرئية لشريط التقدم تمثل 40% من عرض حاويته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تتبع width.",
+          "bookPages": "310-312"
+        },
+        {
+          "id": "bootstrap-tf-1-045",
+          "lesson": 1,
+          "question": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul><button data-toggle=\"collapse\" data-target=\"#info\">عرض</button><div class=\"collapse\" id=\"details\">تفاصيل</div>. مع تحميل الاعتمادات اللازمة.\nالرابط 2 ضمن مكوّن ترقيم الصفحات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: page-link داخل page-item.",
+          "bookPages": "312-314"
+        },
+        {
+          "id": "bootstrap-tf-1-046",
+          "lesson": 1,
+          "question": "<div class=\"row\"><div class=\"col-md-5\">A</div><div class=\"col-md-5\">B</div><div class=\"col-md-4\">C</div></div>، داخل حاوية صحيحة.\nيختفي C عند تجاوز مجموع الأعمدة 12.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يلتف إلى سطر جديد.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-047",
+          "lesson": 1,
+          "question": "<ul class=\"nav nav-tabs\"><li class=\"nav-item\"><a class=\"nav-link\" data-toggle=\"tab\" href=\"#info\">معلومات</a></li></ul><div class=\"tab-content\"><div class=\"tab-pane\" id=\"details\">تفاصيل</div></div>، مع تحميل JavaScript اللازمة. النقر على معلومات يفعّل لوحة details رغم اختلاف المعرف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحدد #info يجب أن يطابق id اللوحة المستهدفة، وهنا المعرف details.",
+          "bookPages": "317"
+        },
+        {
+          "id": "bootstrap-tf-1-048",
+          "lesson": 1,
+          "question": "<div class=\"table-responsive\"><table class=\"table table-striped table-bordered\"><tbody><tr class=\"table-success\"><td>A</td></tr><tr><td>B</td></tr></tbody></table></div>.\ntable-bordered تضيف حدودًا لخلايا الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: فئة الحدود.",
+          "bookPages": "292-296"
+        },
+        {
+          "id": "bootstrap-tf-1-049",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light badge-pill\">7</span></button><div class=\"progress\"><div class=\"progress-bar bg-success\" style=\"width:40%\">70%</div></div>.\nbadge-pill تغير حجم الزر كله إلى عرض كامل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تؤثر في استدارة الشارة.",
+          "bookPages": "310-312"
+        },
+        {
+          "id": "bootstrap-tf-1-050",
+          "lesson": 1,
+          "question": "في مستند عادي: <h2 class=\"display-2 text-danger\">تنبيه</h2><p class=\"bg-warning text-muted\"><mark>راجع</mark> <small>الملاحظة</small></p>.\nعنوان h2 يحتفظ بمستواه الدلالي رغم display-2.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الفئة تغير المظهر لا نوع الوسم.",
+          "bookPages": "287-291"
+        },
+        {
+          "id": "bootstrap-tf-1-051",
+          "lesson": 1,
+          "question": "توجد حاوية id=\"faq\" وفيها لوحتان collapse بمعرفين a وb، وكلتاهما تحمل data-parent=\"#faq\"، مع أزرار صحيحة ومكوّن JavaScript محمل.\nفتح إحدى اللوحتين يغلق الأخرى إذا كانت مفتوحة ضمن المجموعة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: data-parent تجمعهما في أكورديون.",
+          "bookPages": "313-317"
+        },
+        {
+          "id": "bootstrap-tf-1-052",
+          "lesson": 1,
+          "question": "توجد حاوية id=\"faq\" وفيها لوحتان collapse بمعرفين a وb، وكلتاهما تحمل data-parent=\"#faq\"، مع أزرار صحيحة ومكوّن JavaScript محمل.\nينبغي أن تحمل اللوحتان id=\"faq\" ذاته.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يجب أن يكون لكل لوحة معرف مستقل.",
+          "bookPages": "313-317"
+        },
+        {
+          "id": "bootstrap-tf-1-053",
+          "lesson": 1,
+          "question": "<div class=\"container\"><div class=\"row\"><div class=\"col-sm-3\">A</div><div class=\"col-sm-9\">B</div></div></div>\nتبديل container إلى container-fluid يغير النسبة بين عرضي A وB إلى 1:1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يتغير عرض الحاوية لا تقسيم الأعمدة.",
+          "bookPages": "284-286"
+        },
+        {
+          "id": "bootstrap-tf-1-054",
+          "lesson": 1,
+          "question": "توجد حاوية id=\"faq\" وفيها لوحتان collapse بمعرفين a وb، وكلتاهما تحمل data-parent=\"#faq\"، مع أزرار صحيحة ومكوّن JavaScript محمل.\ndata-toggle=\"tab\" على أزرار الطي يعوض تلقائيًا data-toggle=\"collapse\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: مكوّنان مختلفان.",
+          "bookPages": "313-317"
+        },
+        {
+          "id": "bootstrap-tf-1-055",
+          "lesson": 1,
+          "question": "أربعة عناصر داخل row، يحمل كل منها class=\"col-sm-6 col-lg-3\".\nعند 1200px يستمر تأثير col-lg-3 ما لم توجد فئة أكبر تغيره.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تعتمد الشبكة على حد أدنى للعرض.",
+          "bookPages": "285-287"
+        },
+        {
+          "id": "bootstrap-tf-1-056",
+          "lesson": 1,
+          "question": "أربعة عناصر داخل row، يحمل كل منها class=\"col-sm-6 col-lg-3\".\nعند 900px تطبق col-lg-3 قبل بلوغ حد lg.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: lg تبدأ عند 992px.",
+          "bookPages": "285-287"
+        },
+        {
+          "id": "bootstrap-tf-1-057",
+          "lesson": 1,
+          "question": "في مستند عادي: <h2 class=\"display-2 text-danger\">تنبيه</h2><p class=\"bg-warning text-muted\"><mark>راجع</mark> <small>الملاحظة</small></p>.\nmark يميز كلمة راجع بخلفية مستقلة عن لون خلفية الفقرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصر التمييز يطبق على الجزء المحدد.",
+          "bookPages": "287-291"
+        },
+        {
+          "id": "bootstrap-tf-1-058",
+          "lesson": 1,
+          "question": "<nav class=\"navbar navbar-expand-md navbar-light bg-warning\"><a class=\"navbar-brand\" href=\"#\">الموقع</a><button class=\"navbar-toggler\" data-toggle=\"collapse\" data-target=\"#menu\"><span class=\"navbar-toggler-icon\"></span></button><div class=\"collapse navbar-collapse\" id=\"menu\"><ul class=\"navbar-nav\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"index.html\">الرئيسية</a></li></ul></div></nav>. مع تحميل JS اللازمة.\nنقل navbar-brand داخل menu يبقيها ظاهرة دائمًا على الهاتف عند إغلاق القسم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: ستتبع إخفاء قسم الطي.",
+          "bookPages": "315-320"
+        },
+        {
+          "id": "bootstrap-tf-1-059",
+          "lesson": 1,
+          "question": "<div class=\"row\"><div class=\"col-md-5\">A</div><div class=\"col-md-5\">B</div><div class=\"col-md-4\">C</div></div>، داخل حاوية صحيحة.\nعند 800px تغيير C إلى col-md-2 يجعل مجموع الوحدات 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 5+5+2.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-060",
+          "lesson": 1,
+          "question": "<div class=\"card border-primary\"><img class=\"card-img-top img-fluid\" src=\"photo.jpg\"><div class=\"card-body\">وصف</div><div class=\"card-footer\">السعر</div></div>.\nنص السعر داخل card-body في هذا الكود.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو داخل card-footer.",
+          "bookPages": "306-309"
+        },
+        {
+          "id": "bootstrap-tf-1-061",
+          "lesson": 1,
+          "question": "<div class=\"row\"><div class=\"col-md-5\">A</div><div class=\"col-md-5\">B</div><div class=\"col-md-4\">C</div></div>، داخل حاوية صحيحة.\nعند 768px لا يعمل تقسيم md بعد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: md تبدأ عند 768px.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-062",
+          "lesson": 1,
+          "question": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul><button data-toggle=\"collapse\" data-target=\"#info\">عرض</button><div class=\"collapse\" id=\"details\">تفاصيل</div>. مع تحميل الاعتمادات اللازمة.\nالفئة collapse تساوي page-item في الوظيفة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الأولى للطي والثانية لعنصر الترقيم.",
+          "bookPages": "312-314"
+        },
+        {
+          "id": "bootstrap-tf-1-063",
+          "lesson": 1,
+          "question": "<form class=\"form-inline\"><div class=\"form-group\"><label>الاسم</label><input class=\"form-control\"></div><select class=\"form-control\" multiple disabled><option>HTML</option><option>CSS</option></select></form>.\nform-control تعطي حقل الاسم مظهر حقول Bootstrap المعتاد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: منسقة للحقل النصي.",
+          "bookPages": "298-301"
+        },
+        {
+          "id": "bootstrap-tf-1-064",
+          "lesson": 1,
+          "question": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul><button data-toggle=\"collapse\" data-target=\"#info\">عرض</button><div class=\"collapse\" id=\"details\">تفاصيل</div>. مع تحميل الاعتمادات اللازمة.\nتغيير data-target إلى #details يصل الزر بالمحتوى المقصود.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يجب تطابق المحدد مع المعرف.",
+          "bookPages": "312-314"
+        },
+        {
+          "id": "bootstrap-tf-1-065",
+          "lesson": 1,
+          "question": "في مستند عادي: <h2 class=\"display-2 text-danger\">تنبيه</h2><p class=\"bg-warning text-muted\"><mark>راجع</mark> <small>الملاحظة</small></p>.\nsmall تجعل كل الفقرة أصغر حجمًا رغم انحصارها حول كلمة الملاحظة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تصغر محتواها فقط.",
+          "bookPages": "287-291"
+        },
+        {
+          "id": "bootstrap-tf-1-066",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\"><span class=\"spinner-border btn-sm\"></span> جارٍ التحميل</button>. استخدام btn-sm على span يصغّر مؤشر الدوران إلى الحجم القياسي الصغير للمؤشر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لتصغير المؤشر في Bootstrap 4.3.1 تُستخدم spinner-border-sm مع spinner-border؛ btn-sm مخصصة لحجم الزر.",
+          "bookPages": "306"
+        },
+        {
+          "id": "bootstrap-tf-1-067",
+          "lesson": 1,
+          "question": "<div class=\"container\"><div class=\"row\"><div class=\"col-sm-3\">A</div><div class=\"col-sm-9\">B</div></div></div>\nعند 575px تظل B تشغل ثلاثة أرباع الصف بجوار A.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: أقل من sm فتتراص الأعمدة.",
+          "bookPages": "284-286"
+        },
+        {
+          "id": "bootstrap-tf-1-068",
+          "lesson": 1,
+          "question": "<div class=\"card border-primary\"><img class=\"card-img-top img-fluid\" src=\"photo.jpg\"><div class=\"card-body\">وصف</div><div class=\"card-footer\">السعر</div></div>.\nborder-primary تلون حد البطاقة بالنمط الأساسي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لا تعني تعبئة خلفيتها كاملة.",
+          "bookPages": "306-309"
+        },
+        {
+          "id": "bootstrap-tf-1-069",
+          "lesson": 1,
+          "question": "صف يحتوي ثلاث أعمدة col-4 داخل row. عند عرض 400px تتراص الأعمدة الثلاثة عموديًا لأن col-4 تعمل على الأجهزة الأكبر فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: col-4 دون لاحقة نقطة توقف تعمل من أصغر عرض، لذلك تظهر الأعمدة الثلاثة في صف واحد بعرض الثلث لكل منها.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-070",
+          "lesson": 1,
+          "question": "<div class=\"input-group\"><div class=\"input-group-prepend\"><span class=\"input-group-text\">$</span></div><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">.00</span></div></div><button class=\"btn btn-outline-success btn-sm btn-block\">حفظ</button>.\nالزر صغير ومحيطي بحسب فئاته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: btn-sm وbtn-outline-success.",
+          "bookPages": "302-306"
+        },
+        {
+          "id": "bootstrap-tf-1-071",
+          "lesson": 1,
+          "question": "<form class=\"form-inline\"><div class=\"form-group\"><label>الاسم</label><input class=\"form-control\"></div><select class=\"form-control\" multiple disabled><option>HTML</option><option>CSS</option></select></form>.\nform-group تغير نوع input إلى radio.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي مجموعة تنسيق.",
+          "bookPages": "298-301"
+        },
+        {
+          "id": "bootstrap-tf-1-072",
+          "lesson": 1,
+          "question": "<ul class=\"nav justify-content-center\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"#\">الرئيسية</a></li></ul>. justify-content-center تحوّل القائمة الأفقية إلى عمودية وتضعها في وسط الشاشة رأسيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: justify-content-center تضبط محاذاة المحور الرئيس؛ flex-column هي التي تحول اتجاه القائمة إلى عمودي.",
+          "bookPages": "315-317"
+        },
+        {
+          "id": "bootstrap-tf-1-073",
+          "lesson": 1,
+          "question": "<nav class=\"navbar navbar-expand-md navbar-light bg-warning\"><a class=\"navbar-brand\" href=\"#\">الموقع</a><button class=\"navbar-toggler\" data-toggle=\"collapse\" data-target=\"#menu\"><span class=\"navbar-toggler-icon\"></span></button><div class=\"collapse navbar-collapse\" id=\"menu\"><ul class=\"navbar-nav\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"index.html\">الرئيسية</a></li></ul></div></nav>. مع تحميل JS اللازمة.\nbg-warning تغير لون النص وحده دون خلفية الشريط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تضبط الخلفية.",
+          "bookPages": "315-320"
+        },
+        {
+          "id": "bootstrap-tf-1-074",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light badge-pill\">7</span></button><div class=\"progress\"><div class=\"progress-bar bg-success\" style=\"width:40%\">70%</div></div>.\nbg-success تحدد لون الجزء المعبأ وفق نمط النجاح.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تضاف إلى progress-bar.",
+          "bookPages": "310-312"
+        },
+        {
+          "id": "bootstrap-tf-1-075",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light badge-pill\">7</span></button><div class=\"progress\"><div class=\"progress-bar bg-success\" style=\"width:40%\">70%</div></div>.\nالرقم 7 شارة داخل الزر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: عنصر span مستقل.",
+          "bookPages": "310-312"
+        },
+        {
+          "id": "bootstrap-tf-1-076",
+          "lesson": 1,
+          "question": "<div class=\"table-responsive\"><table class=\"table table-striped table-bordered\"><tbody><tr class=\"table-success\"><td>A</td></tr><tr><td>B</td></tr></tbody></table></div>.\ntable-success على الصف الأول يلون كل صفوف الجدول باللون نفسه بالضرورة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الفئة السياقية تحدد الصف الأول.",
+          "bookPages": "292-296"
+        },
+        {
+          "id": "bootstrap-tf-1-077",
+          "lesson": 1,
+          "question": "أربعة عناصر داخل row، يحمل كل منها class=\"col-sm-6 col-lg-3\".\nعند 400px تظهر أربعة عناصر في سطر واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تتراص العناصر أسفل 576px.",
+          "bookPages": "285-287"
+        },
+        {
+          "id": "bootstrap-tf-1-078",
+          "lesson": 1,
+          "question": "أربعة عناصر داخل row، يحمل كل منها class=\"col-sm-6 col-lg-3\".\nعند 700px يظهر عنصران في كل سطر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: كل عنصر 6 وحدات.",
+          "bookPages": "285-287"
+        },
+        {
+          "id": "bootstrap-tf-1-079",
+          "lesson": 1,
+          "question": "في مستند عادي: <h2 class=\"display-2 text-danger\">تنبيه</h2><p class=\"bg-warning text-muted\"><mark>راجع</mark> <small>الملاحظة</small></p>.\nbg-warning على الفقرة تضبط خلفيتها التحذيرية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: بادئة bg للخلفية.",
+          "bookPages": "287-291"
+        },
+        {
+          "id": "bootstrap-tf-1-080",
+          "lesson": 1,
+          "question": "<nav class=\"navbar navbar-expand-md navbar-light bg-warning\"><a class=\"navbar-brand\" href=\"#\">الموقع</a><button class=\"navbar-toggler\" data-toggle=\"collapse\" data-target=\"#menu\"><span class=\"navbar-toggler-icon\"></span></button><div class=\"collapse navbar-collapse\" id=\"menu\"><ul class=\"navbar-nav\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"index.html\">الرئيسية</a></li></ul></div></nav>. مع تحميل JS اللازمة.\nعند عرض 800px يظل زر التبديل ظاهرًا في الحالة الافتراضية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: navbar-expand-md توسع الشريط وتخفي زر التبديل عند هذا العرض.",
+          "bookPages": "315-320"
+        },
+        {
+          "id": "bootstrap-tf-1-081",
+          "lesson": 1,
+          "question": "<nav class=\"navbar navbar-expand-md navbar-light bg-warning\"><a class=\"navbar-brand\" href=\"#\">الموقع</a><button class=\"navbar-toggler\" data-toggle=\"collapse\" data-target=\"#menu\"><span class=\"navbar-toggler-icon\"></span></button><div class=\"collapse navbar-collapse\" id=\"menu\"><ul class=\"navbar-nav\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"index.html\">الرئيسية</a></li></ul></div></nav>. مع تحميل JS اللازمة.\nالعلامة التجارية تبقى خارج قسم الروابط المطوي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: navbar-brand خارج collapse.",
+          "bookPages": "315-320"
+        },
+        {
+          "id": "bootstrap-tf-1-082",
+          "lesson": 1,
+          "question": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul><button data-toggle=\"collapse\" data-target=\"#info\">عرض</button><div class=\"collapse\" id=\"details\">تفاصيل</div>. مع تحميل الاعتمادات اللازمة.\nحذف # من المحدد مع بقاء id=\"details\" هو التصحيح المعتاد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: # تستهدف المعرف.",
+          "bookPages": "312-314"
+        },
+        {
+          "id": "bootstrap-tf-1-083",
+          "lesson": 1,
+          "question": "<form class=\"form-inline\"><div class=\"form-group\"><label>الاسم</label><input class=\"form-control\"></div><select class=\"form-control\" multiple disabled><option>HTML</option><option>CSS</option></select></form>.\ndisabled على select تعطل حقل الاسم أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تخص القائمة المحددة.",
+          "bookPages": "298-301"
+        },
+        {
+          "id": "bootstrap-tf-1-084",
+          "lesson": 1,
+          "question": "<nav class=\"navbar navbar-expand-md navbar-light bg-warning\"><a class=\"navbar-brand\" href=\"#\">الموقع</a><button class=\"navbar-toggler\" data-toggle=\"collapse\" data-target=\"#menu\"><span class=\"navbar-toggler-icon\"></span></button><div class=\"collapse navbar-collapse\" id=\"menu\"><ul class=\"navbar-nav\"><li class=\"nav-item\"><a class=\"nav-link\" href=\"index.html\">الرئيسية</a></li></ul></div></nav>. مع تحميل JS اللازمة.\nعند عرض 700px يكون الشريط في الوضع القابل للطي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: أقل من md (768px).",
+          "bookPages": "315-320"
+        },
+        {
+          "id": "bootstrap-tf-1-085",
+          "lesson": 1,
+          "question": "<div class=\"input-group\"><div class=\"input-group-prepend\"><span class=\"input-group-text\">$</span></div><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">.00</span></div></div><button class=\"btn btn-outline-success btn-sm btn-block\">حفظ</button>.\n.00 جزء من input يضاف إلى قيمة الحقل تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو عنصر مساعد مستقل.",
+          "bookPages": "302-306"
+        },
+        {
+          "id": "bootstrap-tf-1-086",
+          "lesson": 1,
+          "question": "<div class=\"input-group\"><div class=\"input-group-prepend\"><span class=\"input-group-text\">$</span></div><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">.00</span></div></div><button class=\"btn btn-outline-success btn-sm btn-block\">حفظ</button>.\nالرمز $ يأتي قبل الحقل من حيث ترتيب البنية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: داخل prepend.",
+          "bookPages": "302-306"
+        },
+        {
+          "id": "bootstrap-tf-1-087",
+          "lesson": 1,
+          "question": "في مستند عادي: <h2 class=\"display-2 text-danger\">تنبيه</h2><p class=\"bg-warning text-muted\"><mark>راجع</mark> <small>الملاحظة</small></p>.\ntext-danger تجعل خلفية العنوان حمراء بدل لون النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي فئة لون نص.",
+          "bookPages": "287-291"
+        },
+        {
+          "id": "bootstrap-tf-1-088",
+          "lesson": 1,
+          "question": "<button class=\"btn btn-primary\">الرسائل <span class=\"badge badge-light badge-pill\">7</span></button><div class=\"progress\"><div class=\"progress-bar bg-success\" style=\"width:40%\">70%</div></div>.\nالنص 70% يجعل التعبئة المرئية 70% رغم عرض 40%.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: النص مستقل عن العرض.",
+          "bookPages": "310-312"
+        },
+        {
+          "id": "bootstrap-tf-1-089",
+          "lesson": 1,
+          "question": "<div class=\"table-responsive\"><table class=\"table table-striped table-bordered\"><tbody><tr class=\"table-success\"><td>A</td></tr><tr><td>B</td></tr></tbody></table></div>.\ntable-striped تضيف تأثيرًا مرتبطًا بالنقر على كل خلية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تضيف تظليلًا بالتناوب.",
+          "bookPages": "292-296"
+        },
+        {
+          "id": "bootstrap-tf-1-090",
+          "lesson": 1,
+          "question": "<div class=\"card border-primary\"><img class=\"card-img-top img-fluid\" src=\"photo.jpg\"><div class=\"card-body\">وصف</div><div class=\"card-footer\">السعر</div></div>.\nimg-fluid تساعد الصورة على التلاؤم مع عرض الحاوية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تطبق max-width:100% وheight:auto.",
+          "bookPages": "306-309"
+        },
+        {
+          "id": "bootstrap-tf-1-091",
+          "lesson": 1,
+          "question": "<div class=\"row\"><div class=\"col-md-5\">A</div><div class=\"col-md-5\">B</div><div class=\"col-md-4\">C</div></div>، داخل حاوية صحيحة.\nعند 800px يظهر A وB في السطر الأول وتنتقل C إلى سطر جديد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 10+4 يتجاوز سعة الصف 12.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-092",
+          "lesson": 1,
+          "question": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"p2.html\">2</a></li></ul><button data-toggle=\"collapse\" data-target=\"#info\">عرض</button><div class=\"collapse\" id=\"details\">تفاصيل</div>. مع تحميل الاعتمادات اللازمة.\nالزر سيطوي details تلقائيًا في هذه البنية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: data-target يشير إلى info لا details.",
+          "bookPages": "312-314"
+        },
+        {
+          "id": "bootstrap-tf-1-093",
+          "lesson": 1,
+          "question": "<form class=\"form-inline\"><div class=\"form-group\"><label>الاسم</label><input class=\"form-control\"></div><select class=\"form-control\" multiple disabled><option>HTML</option><option>CSS</option></select></form>.\nmultiple تسمح بتعدد الخيارات من حيث بنية القائمة لكنها معطلة حاليًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: disabled تمنع استخدامها.",
+          "bookPages": "298-301"
+        },
+        {
+          "id": "bootstrap-tf-1-094",
+          "lesson": 1,
+          "question": "<img src=\"p.jpg\" class=\"mx-auto d-block\" width=\"100\"> داخل حاوية عرضها 300px. تتوسط الصورة أفقيًا في الظروف العادية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: d-block يجعل الصورة عنصرًا كتليًا، وmx-auto توزع الهوامش الأفقية التلقائية بالتساوي.",
+          "bookPages": "307"
+        },
+        {
+          "id": "bootstrap-tf-1-095",
+          "lesson": 1,
+          "question": "<div class=\"container\"><div class=\"row\"><div class=\"col-sm-3\">A</div><div class=\"col-sm-9\">B</div></div></div>\nمجموع الوحدات المخصصة عند تفعيل sm يساوي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 3+9=12.",
+          "bookPages": "284-286"
+        },
+        {
+          "id": "bootstrap-tf-1-096",
+          "lesson": 1,
+          "question": "<ul class=\"nav nav-tabs\"><li class=\"nav-item\"><a class=\"nav-link\" data-toggle=\"tab\" href=\"#a\">A</a></li></ul><div class=\"tab-content\"><div class=\"tab-pane\" id=\"a\">A</div></div>. تُعرض اللوحة A افتراضيًا عند التحميل رغم عدم وجود active وعدم النقر على الرابط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: tab-pane لا تظهر افتراضيًا دون active أو تفعيل التبويب بالنقر.",
+          "bookPages": "317"
+        },
+        {
+          "id": "bootstrap-tf-1-097",
+          "lesson": 1,
+          "question": "<div class=\"card border-primary\"><img class=\"card-img-top img-fluid\" src=\"photo.jpg\"><div class=\"card-body\">وصف</div><div class=\"card-footer\">السعر</div></div>.\nإضافة rounded-circle للصورة المستطيلة تجعلها دائرة تامة مهما كانت أبعادها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: قد تصبح بيضاوية؛ الدائرة تتطلب أبعادًا مربعة.",
+          "bookPages": "306-309"
+        },
+        {
+          "id": "bootstrap-tf-1-098",
+          "lesson": 1,
+          "question": "<div class=\"input-group\"><div class=\"input-group-prepend\"><span class=\"input-group-text\">$</span></div><input class=\"form-control\"><div class=\"input-group-append\"><span class=\"input-group-text\">.00</span></div></div><button class=\"btn btn-outline-success btn-sm btn-block\">حفظ</button>.\nbtn-block تجعل الزر دائمًا بعرض شاشة الجهاز حتى لو كانت الحاوية أضيق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تملأ عرض الحاوية.",
+          "bookPages": "302-306"
+        },
+        {
+          "id": "bootstrap-tf-1-099",
+          "lesson": 1,
+          "question": "<div class=\"row\"><div class=\"col-md-5\">A</div><div class=\"col-md-5\">B</div><div class=\"col-md-4\">C</div></div>، داخل حاوية صحيحة.\nعند 767px تتراص الأعمدة الثلاثة بعرض كامل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لم يصل إطار العرض إلى md ولا توجد فئة أصغر محددة.",
+          "bookPages": "285-286"
+        },
+        {
+          "id": "bootstrap-tf-1-100",
+          "lesson": 1,
+          "question": "<div class=\"card border-primary\"><img class=\"card-img-top img-fluid\" src=\"photo.jpg\"><div class=\"card-body\">وصف</div><div class=\"card-footer\">السعر</div></div>.\ncard-img-top تدل على أن الصورة توجد في تذييل البطاقة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي مناسبة لصورة أعلى البطاقة.",
+          "bookPages": "306-309"
+        }
+      ]
+    }
+  ]
+}

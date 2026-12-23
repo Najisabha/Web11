@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طلب مراجعة | كأس الفصول</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>كأس الفصول</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="rounds/r1.html">الجولة 1</a> |
+      <a href="rounds/r2.html">الجولة 2</a> |
+      <a href="rounds/r3.html">الجولة 3</a> |
+      <a href="appeal.html" aria-current="page">طلب مراجعة</a>
+    </nav>
+    <h1>طلب مراجعة</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="check.html">
+      <fieldset>
+        <legend>النتيجة المقترحة بالترتيب الوارد في القائمة</legend>
+        <p><label>المباراة <select name="match" required><option value="">اختر</option><option value="M1">البرق 3 · الموج 1</option><option value="M2">النورس 1 · الصخر 1</option><option value="M3">البرق 0 · النورس 2</option><option value="M4">الموج 2 · الصخر 0</option><option value="M5">البرق 4 · الصخر 0</option><option value="M6">الموج 1 · النورس 0</option></select></label></p>
+        <p><label>أهداف الفريق الأول <input name="team1" type="number" min="0" step="1" required></label></p>
+        <p><label>أهداف الفريق الثاني <input name="team2" type="number" min="0" step="1" required></label></p>
+        <p><label>سبب الاعتراض (20 حرفًا على الأقل)<br><textarea name="reason" rows="4" cols="28" minlength="20" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مراجعة الطلب</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

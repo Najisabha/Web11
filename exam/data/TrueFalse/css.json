@@ -1,0 +1,4030 @@
+{
+  "subjectId": "css",
+  "subject": "CSS",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "استخدامات لغة CSS ومميزاتها",
+      "questions": [
+        {
+          "id": "css-tf-1-001",
+          "lesson": 1,
+          "question": "يبدأ محدد id بنقطة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يبدأ بعلامة #.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-002",
+          "lesson": 1,
+          "question": "تعديل جميع صفحات الموقع يتطلب دائمًا ملف CSS مختلفًا لكل صفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يمكن مشاركة ملف خارجي.",
+          "bookPages": "128"
+        },
+        {
+          "id": "css-tf-1-003",
+          "lesson": 1,
+          "question": "CSS بديل عن HTML في إنشاء بنية المستند.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: HTML للبنية وCSS للمظهر.",
+          "bookPages": "125"
+        },
+        {
+          "id": "css-tf-1-004",
+          "lesson": 1,
+          "question": "تستخدم CSS لتنسيق مظهر عناصر صفحة الويب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تفصل التنسيق عن البنية.",
+          "bookPages": "124-125"
+        },
+        {
+          "id": "css-tf-1-005",
+          "lesson": 1,
+          "question": "يُستخدم link لربط ملف CSS خارجي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يوضع عادة في head.",
+          "bookPages": "133"
+        },
+        {
+          "id": "css-tf-1-006",
+          "lesson": 1,
+          "question": "px وحدة قياس بالبكسل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم للأطوال.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-007",
+          "lesson": 1,
+          "question": "style خاصية تستخدم لكتابة CSS داخل وسم بداية العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: هذا هو التنسيق السطري.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-008",
+          "lesson": 1,
+          "question": "وفق الكتاب ظهر CSS1 رسميًا عام 1996.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يذكر الدرس إصدار CSS1 سنة 1996.",
+          "bookPages": "127"
+        },
+        {
+          "id": "css-tf-1-009",
+          "lesson": 1,
+          "question": "s تمثل الثانية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم للمدد الزمنية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-010",
+          "lesson": 1,
+          "question": "محدد class يبدأ بنقطة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل .note.",
+          "bookPages": "138"
+        },
+        {
+          "id": "css-tf-1-011",
+          "lesson": 1,
+          "question": "تكتب قواعد التنسيق الداخلي داخل عنصر title.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تكتب داخل style.",
+          "bookPages": "131"
+        },
+        {
+          "id": "css-tf-1-012",
+          "lesson": 1,
+          "question": "تُفصل الخاصية عن قيمتها بعلامة المساواة في قاعدة CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: الفاصل هو النقطتان.",
+          "bookPages": "135"
+        },
+        {
+          "id": "css-tf-1-013",
+          "lesson": 1,
+          "question": "deg وحدة قياس للزمن.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هي وحدة زاوية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-014",
+          "lesson": 1,
+          "question": "المحدد يقرر العناصر التي تنطبق عليها القاعدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: هو selector.",
+          "bookPages": "136"
+        },
+        {
+          "id": "css-tf-1-015",
+          "lesson": 1,
+          "question": "JavaScript تستخدم لإضافة التفاعل إلى الصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تختلف وظيفتها عن CSS.",
+          "bookPages": "126"
+        },
+        {
+          "id": "css-tf-1-016",
+          "lesson": 1,
+          "question": "#title يطابق عنصر h1 لمجرد أن نوعه h1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يطابق عنصرًا له id=\"title\".",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-017",
+          "lesson": 1,
+          "question": "يمكن إسناد عدة خصائص إلى style واحدة باستخدام الفاصلة المنقوطة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تفصل التصريحات.",
+          "bookPages": "130-131"
+        },
+        {
+          "id": "css-tf-1-018",
+          "lesson": 1,
+          "question": "كل 1em يساوي 16px مهما كان حجم الخط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يعتمد على حجم الخط المرجعي.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-019",
+          "lesson": 1,
+          "question": "em وحدة نسبية إلى حجم الخط المناسب لسياق الخاصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: ليست مقدارًا ثابتًا دائمًا.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-020",
+          "lesson": 1,
+          "question": "CSS لغة برمجة إجرائية مثل JavaScript.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: CSS لغة أنماط وصفية.",
+          "bookPages": "126"
+        },
+        {
+          "id": "css-tf-1-021",
+          "lesson": 1,
+          "question": "يجب أن يشير المسار في href إلى موقع الملف الفعلي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: المسار الخاطئ يمنع تحميل التنسيق.",
+          "bookPages": "134"
+        },
+        {
+          "id": "css-tf-1-022",
+          "lesson": 1,
+          "question": "الأقواس المربعة هي الغلاف المعتاد لتصريحات قاعدة CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأقواس المعقوفة هي المطلوبة.",
+          "bookPages": "136"
+        },
+        {
+          "id": "css-tf-1-023",
+          "lesson": 1,
+          "question": ".note يطابق عناصر note فقط ولا يعتمد على class.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يطابق class=\"note\".",
+          "bookPages": "138"
+        },
+        {
+          "id": "css-tf-1-024",
+          "lesson": 1,
+          "question": "كتابة color red دون نقطتين تصريح صالح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يلزم color: red.",
+          "bookPages": "135"
+        },
+        {
+          "id": "css-tf-1-025",
+          "lesson": 1,
+          "question": "ملف CSS الخارجي لا يحتاج إلى غلاف style.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يحتوي القواعد مباشرة.",
+          "bookPages": "133"
+        },
+        {
+          "id": "css-tf-1-026",
+          "lesson": 1,
+          "question": "يمكن دمج التنسيق المشترك لصفحتين في ملف خارجي واحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: كلاهما يربطان الملف.",
+          "bookPages": "139-140"
+        },
+        {
+          "id": "css-tf-1-027",
+          "lesson": 1,
+          "question": "إعادة استخدام ملف CSS تسهل تعديل مظهر صفحات الموقع دفعة واحدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: جميع الصفحات المرتبطة تتأثر بالقواعد المناسبة.",
+          "bookPages": "125"
+        },
+        {
+          "id": "css-tf-1-028",
+          "lesson": 1,
+          "question": "1in يساوي 96px في وحدات CSS القياسية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: العلاقة بين وحدات CSS المطلقة ثابتة.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-029",
+          "lesson": 1,
+          "question": "البادئة -webkit- تستخدم لتمييز ملفات HTML لا خصائص CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هي بادئة تاريخية لبعض خصائص CSS.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-030",
+          "lesson": 1,
+          "question": "المحدد color في p {color:red} هو color.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: المحدد p والخاصية color.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-031",
+          "lesson": 1,
+          "question": "يجب أن يكون id فريدًا داخل مستند HTML الصحيح.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: المعرف يميز عنصرًا.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-032",
+          "lesson": 1,
+          "question": "وفق الكتاب صدر CSS2 عام 1998.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يذكر الدرس هذا التسلسل.",
+          "bookPages": "127"
+        },
+        {
+          "id": "css-tf-1-033",
+          "lesson": 1,
+          "question": "التنسيق السطري يوضع في ملف مستقل بامتداد css.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يوضع في خاصية style.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-034",
+          "lesson": 1,
+          "question": "يستخدم src بدل href في link لربط ملف CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: link يستعمل href.",
+          "bookPages": "133"
+        },
+        {
+          "id": "css-tf-1-035",
+          "lesson": 1,
+          "question": "البادئة -moz- ارتبطت بمتصفح Firefox.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هذه من بادئات المتصفحات المذكورة.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-036",
+          "lesson": 1,
+          "question": "يمكن تكرار قيمة class في عدة عناصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الفئة قابلة لإعادة الاستخدام.",
+          "bookPages": "138"
+        },
+        {
+          "id": "css-tf-1-037",
+          "lesson": 1,
+          "question": "يمكن جمع محددين مفصولين بفاصلة لتطبيق نفس القواعد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل h1,h2.",
+          "bookPages": "136"
+        },
+        {
+          "id": "css-tf-1-038",
+          "lesson": 1,
+          "question": "التنسيق الداخلي يطبق تلقائيًا على جميع ملفات HTML المجاورة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يقتصر على المستند الذي يحتويه.",
+          "bookPages": "131"
+        },
+        {
+          "id": "css-tf-1-039",
+          "lesson": 1,
+          "question": "يمكن كتابة التصريحات في سطر واحد أو أكثر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: المهم الصياغة الصحيحة.",
+          "bookPages": "135"
+        },
+        {
+          "id": "css-tf-1-040",
+          "lesson": 1,
+          "question": "توحيد التنسيق يستلزم نسخ القواعد ذاتها داخل كل عنصر HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الملف الخارجي يغني عن النسخ.",
+          "bookPages": "128"
+        },
+        {
+          "id": "css-tf-1-041",
+          "lesson": 1,
+          "question": "موقع فيه 10 صفحات HTML يربط كل منها style.css.\nتعديل قاعدة عامة في style.css لا يمكن أن يؤثر إلا على صفحة واحدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الملف مشترك.",
+          "bookPages": "125-126"
+        },
+        {
+          "id": "css-tf-1-042",
+          "lesson": 1,
+          "question": "داخل head: <style>p {color:blue;} h1 {color:green;}</style> ثم داخل body فقرتان وعنوان h1.\nكلتا الفقرتين تطابقان محدد p.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تأخذان اللون الأزرق ما لم يوجد تعارض.",
+          "bookPages": "131-132"
+        },
+        {
+          "id": "css-tf-1-043",
+          "lesson": 1,
+          "question": "تأمل القيم: 2s و90deg و50% و12pt و2pc.\n50% قيمة نسبية يتحدد مرجعها حسب الخاصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: النسبة ليست طولًا ثابتًا.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-044",
+          "lesson": 1,
+          "question": "<p id=\"intro\" class=\"note\">أ</p><p class=\"note\">ب</p><h2>ج</h2>؛ CSS: .note {color:red;}\nلا يمكن استهداف أ وحدها باستخدام #intro رغم أن معرفها intro.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: #intro يطابق العنصر صاحب المعرف intro وهو أ فقط في المثال.",
+          "bookPages": "136-138"
+        },
+        {
+          "id": "css-tf-1-045",
+          "lesson": 1,
+          "question": "<h1 id=\"one\">أ</h1><p id=\"two\">ب</p><p>ج</p>؛ CSS: #two {color:blue;}\nب وحدها تطابق #two.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: معرفها two.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-046",
+          "lesson": 1,
+          "question": "في عنصر حجمه الأساسي 20px، تم ضبط عرض عنصر داخلي إلى 3em مع حجم خط 20px.\n3em تعني ثلاث ثوانٍ.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: em طول نسبي.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-047",
+          "lesson": 1,
+          "question": "ملف مشترك: .news {color:green;}؛ صفحة أولى فيها <p class=\"news\">أ</p> وصفحة ثانية فيها <h2 class=\"news\">ب</h2>.\nتغيير اسم الفئة في CSS وحدها إلى .story يفقد التطابق مع العناصر الحالية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تحتاج الفئات إلى التطابق.",
+          "bookPages": "138-140"
+        },
+        {
+          "id": "css-tf-1-048",
+          "lesson": 1,
+          "question": "داخل head: <style>p {color:blue;} h1 {color:green;}</style> ثم داخل body فقرتان وعنوان h1.\nهذا تنسيق داخلي لا خارجي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القواعد في style داخل المستند.",
+          "bookPages": "131-132"
+        },
+        {
+          "id": "css-tf-1-049",
+          "lesson": 1,
+          "question": "<p id=\"intro\" class=\"note\">أ</p><p class=\"note\">ب</p><h2>ج</h2>؛ CSS: .note {color:red;}\nج يطابق .note لكونه عنوانًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يحمل الفئة.",
+          "bookPages": "136-138"
+        },
+        {
+          "id": "css-tf-1-050",
+          "lesson": 1,
+          "question": "<h1 style=\"color:red; text-align:center\">عنوان</h1><h1>عنوان آخر</h1>\nالتصريح الأول يحدد اللون الأحمر للعنوان الأول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: style محلية.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-051",
+          "lesson": 1,
+          "question": "ملف مشترك: .news {color:green;}؛ صفحة أولى فيها <p class=\"news\">أ</p> وصفحة ثانية فيها <h2 class=\"news\">ب</h2>.\nأ وب تطابقان القاعدة رغم اختلاف العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: class لا تقيد النوع هنا.",
+          "bookPages": "138-140"
+        },
+        {
+          "id": "css-tf-1-052",
+          "lesson": 1,
+          "question": "ملف مشترك: .news {color:green;}؛ صفحة أولى فيها <p class=\"news\">أ</p> وصفحة ثانية فيها <h2 class=\"news\">ب</h2>.\nحصر المحدد إلى p.news يبقي ب مطابقة له.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: ب عنصر h2.",
+          "bookPages": "138-140"
+        },
+        {
+          "id": "css-tf-1-053",
+          "lesson": 1,
+          "question": "موقع فيه 10 صفحات HTML يربط كل منها style.css.\nCSS تنشئ نصوص جميع المقالات تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: CSS للتنسيق أساسًا.",
+          "bookPages": "125-126"
+        },
+        {
+          "id": "css-tf-1-054",
+          "lesson": 1,
+          "question": "ملف مشترك: .news {color:green;}؛ صفحة أولى فيها <p class=\"news\">أ</p> وصفحة ثانية فيها <h2 class=\"news\">ب</h2>.\nيلزم أن يكون class=\"news\" فريدًا في كل صفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الفئة يمكن تكرارها.",
+          "bookPages": "138-140"
+        },
+        {
+          "id": "css-tf-1-055",
+          "lesson": 1,
+          "question": "تأمل القيم: 2s و90deg و50% و12pt و2pc.\n12pt تساوي 1pc.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هذه علاقة وحدات قياس.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-056",
+          "lesson": 1,
+          "question": "تأمل القيم: 2s و90deg و50% و12pt و2pc.\n2pc تساوي نقطتين pt.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: كل pc يساوي 12pt.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-057",
+          "lesson": 1,
+          "question": "<h1 style=\"color:red; text-align:center\">عنوان</h1><h1>عنوان آخر</h1>\nينبغي فصل كل تصريح إضافي في style بفاصلة عادية بدل الفاصلة المنقوطة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تفصل التصريحات.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-058",
+          "lesson": 1,
+          "question": "CSS: p {color: red;} .info {color: blue;} #main {color: green;}؛ عنصر <p id=\"main\" class=\"info\">أ</p>، دون !important.\nتغيير class إلى info2 يمنع p من المطابقة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: محدد النوع لا يعتمد على الفئة.",
+          "bookPages": "135-138"
+        },
+        {
+          "id": "css-tf-1-059",
+          "lesson": 1,
+          "question": "في عنصر حجمه الأساسي 20px، تم ضبط عرض عنصر داخلي إلى 3em مع حجم خط 20px.\n3px و3em متساويان في هذا المثال.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 3px ثابتة و3em تساوي 60px.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-060",
+          "lesson": 1,
+          "question": "h1,h2 {color:blue;} p {color:green;}\nحذف الفاصلة بين h1 وh2 يبقي المعنى نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المسافة أو دمج الأسماء لا يعطي قائمة محددات.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-061",
+          "lesson": 1,
+          "question": "في عنصر حجمه الأساسي 20px، تم ضبط عرض عنصر داخلي إلى 3em مع حجم خط 20px.\nالعرض يساوي 48px حتمًا لأن em ثابتة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: em نسبية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-062",
+          "lesson": 1,
+          "question": "<h1 id=\"one\">أ</h1><p id=\"two\">ب</p><p>ج</p>؛ CSS: #two {color:blue;}\n#one يطابق جميع عناصر h1 دون النظر إلى المعرف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يعتمد على id.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-063",
+          "lesson": 1,
+          "question": "ملف page.html يقع في مجلد pages وملف style.css في مجلد css الشقيق لهما، ويستخدم <link rel=\"stylesheet\" href=\"../css/style.css\">.\nالمسار ينتقل إلى المجلد الأب ثم css.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ../ يصعد مستوى.",
+          "bookPages": "133-134"
+        },
+        {
+          "id": "css-tf-1-064",
+          "lesson": 1,
+          "question": "<h1 id=\"one\">أ</h1><p id=\"two\">ب</p><p>ج</p>؛ CSS: #two {color:blue;}\nاستبدال #two بـ p يجعل الفقرتين تطابقان القاعدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: محدد نوع.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-065",
+          "lesson": 1,
+          "question": "<h1 style=\"color:red; text-align:center\">عنوان</h1><h1>عنوان آخر</h1>\nيتطلب التنسيق ملف CSS خارجيًا حتى يعمل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: inline يعمل مباشرة.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-066",
+          "lesson": 1,
+          "question": "داخل head: <style>p {color:blue;} h1 {color:green;}</style> ثم داخل body فقرتان وعنوان h1.\nيمكن إضافة محدد h1 ثانٍ بقواعد أخرى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يسمح بوجود قواعد متعددة.",
+          "bookPages": "131-132"
+        },
+        {
+          "id": "css-tf-1-067",
+          "lesson": 1,
+          "question": "موقع فيه 10 صفحات HTML يربط كل منها style.css.\nتعديل محتوى عنوان صفحة HTML يغير تلقائيًا عناوين الصفحات التسع الأخرى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى مستقل.",
+          "bookPages": "125-126"
+        },
+        {
+          "id": "css-tf-1-068",
+          "lesson": 1,
+          "question": "h1,h2 {color:blue;} p {color:green;}\nh1 وh2 يشتركان في القاعدة الأولى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الفاصلة تجمع المحددات.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-069",
+          "lesson": 1,
+          "question": "موقع فيه 10 صفحات HTML يربط كل منها style.css.\nاستخدام ملف CSS نفسه يفرض أن يكون نص الصفحات العشر متطابقًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: التنسيق مستقل عن النص.",
+          "bookPages": "125-126"
+        },
+        {
+          "id": "css-tf-1-070",
+          "lesson": 1,
+          "question": "p { color: red; text-align: right; }\nتوجد خاصيتان داخل القاعدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: color وtext-align.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-071",
+          "lesson": 1,
+          "question": "ملف page.html يقع في مجلد pages وملف style.css في مجلد css الشقيق لهما، ويستخدم <link rel=\"stylesheet\" href=\"../css/style.css\">.\nينبغي استبدال href بـ src ليعمل link.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: href هو الصحيح.",
+          "bookPages": "133-134"
+        },
+        {
+          "id": "css-tf-1-072",
+          "lesson": 1,
+          "question": "ملف page.html يقع في مجلد pages وملف style.css في مجلد css الشقيق لهما، ويستخدم <link rel=\"stylesheet\" href=\"../css/style.css\">.\nيمكن تعديل ملف CSS دون تعديل وسم link إذا بقي مساره نفسه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المسار يظل صحيحًا.",
+          "bookPages": "133-134"
+        },
+        {
+          "id": "css-tf-1-073",
+          "lesson": 1,
+          "question": "CSS: p {color: red;} .info {color: blue;} #main {color: green;}؛ عنصر <p id=\"main\" class=\"info\">أ</p>، دون !important.\nحذف id يجعل لون النص أخضر رغم عدم تطابق #main.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تسود .info باللون الأزرق.",
+          "bookPages": "135-138"
+        },
+        {
+          "id": "css-tf-1-074",
+          "lesson": 1,
+          "question": "<p id=\"intro\" class=\"note\">أ</p><p class=\"note\">ب</p><h2>ج</h2>؛ CSS: .note {color:red;}\nإزالة class من ب تمنع تطابقها مع .note.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المحدد يعتمد على الفئة.",
+          "bookPages": "136-138"
+        },
+        {
+          "id": "css-tf-1-075",
+          "lesson": 1,
+          "question": "<p id=\"intro\" class=\"note\">أ</p><p class=\"note\">ب</p><h2>ج</h2>؛ CSS: .note {color:red;}\nأ وب تطابقان .note.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الفئة مشتركة.",
+          "bookPages": "136-138"
+        },
+        {
+          "id": "css-tf-1-076",
+          "lesson": 1,
+          "question": "داخل head: <style>p {color:blue;} h1 {color:green;}</style> ثم داخل body فقرتان وعنوان h1.\nمستند آخر لا يربط هذا الملف يتلقى القواعد تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الداخلية محلية.",
+          "bookPages": "131-132"
+        },
+        {
+          "id": "css-tf-1-077",
+          "lesson": 1,
+          "question": "تأمل القيم: 2s و90deg و50% و12pt و2pc.\n90deg طول بالبكسل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: deg زاوية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-078",
+          "lesson": 1,
+          "question": "تأمل القيم: 2s و90deg و50% و12pt و2pc.\n2s مدة زمنية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: s ثانية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-079",
+          "lesson": 1,
+          "question": "<h1 style=\"color:red; text-align:center\">عنوان</h1><h1>عنوان آخر</h1>\ntext-align في الأول يحدد المحاذاة وسطًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: center للمحاذاة.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-080",
+          "lesson": 1,
+          "question": "CSS: p {color: red;} .info {color: blue;} #main {color: green;}؛ عنصر <p id=\"main\" class=\"info\">أ</p>، دون !important.\nمحدد p أعلى خصوصية من #main.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: معرف id أعلى خصوصية.",
+          "bookPages": "135-138"
+        },
+        {
+          "id": "css-tf-1-081",
+          "lesson": 1,
+          "question": "CSS: p {color: red;} .info {color: blue;} #main {color: green;}؛ عنصر <p id=\"main\" class=\"info\">أ</p>، دون !important.\nيكون اللون الأخضر هو الناتج في هذا المثال.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: قاعدة المعرف أعلى خصوصية.",
+          "bookPages": "135-138"
+        },
+        {
+          "id": "css-tf-1-082",
+          "lesson": 1,
+          "question": "<h1 id=\"one\">أ</h1><p id=\"two\">ب</p><p>ج</p>؛ CSS: #two {color:blue;}\nنقل id=\"two\" إلى h1 مع حذفه من ب يبقي القاعدة مطبقة على ب.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تصبح مطابقة للعنوان.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-083",
+          "lesson": 1,
+          "question": "ملف page.html يقع في مجلد pages وملف style.css في مجلد css الشقيق لهما، ويستخدم <link rel=\"stylesheet\" href=\"../css/style.css\">.\nhref=\"css/style.css\" يشير إلى css الشقيق نفسه في هذه البنية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: سيبحث داخل pages.",
+          "bookPages": "133-134"
+        },
+        {
+          "id": "css-tf-1-084",
+          "lesson": 1,
+          "question": "CSS: p {color: red;} .info {color: blue;} #main {color: green;}؛ عنصر <p id=\"main\" class=\"info\">أ</p>، دون !important.\nالمحددات الثلاثة تطابق العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: نوعه p وفئته info ومعرفه main.",
+          "bookPages": "135-138"
+        },
+        {
+          "id": "css-tf-1-085",
+          "lesson": 1,
+          "question": "p { color: red; text-align: right; }\nred اسم الخاصية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: red قيمة color.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-086",
+          "lesson": 1,
+          "question": "p { color: red; text-align: right; }\np محدد عنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يطابق الفقرات.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-087",
+          "lesson": 1,
+          "question": "<h1 style=\"color:red; text-align:center\">عنوان</h1><h1>عنوان آخر</h1>\nالعنوان الثاني يأخذ بالضرورة اللون الأحمر من style الأولى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا تطبق عليه مباشرة.",
+          "bookPages": "130"
+        },
+        {
+          "id": "css-tf-1-088",
+          "lesson": 1,
+          "question": "<p id=\"intro\" class=\"note\">أ</p><p class=\"note\">ب</p><h2>ج</h2>؛ CSS: .note {color:red;}\nاستخدام #note يطابق الفقرتين بفعل class.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: # يطابق id.",
+          "bookPages": "136-138"
+        },
+        {
+          "id": "css-tf-1-089",
+          "lesson": 1,
+          "question": "داخل head: <style>p {color:blue;} h1 {color:green;}</style> ثم داخل body فقرتان وعنوان h1.\nh1 يتلقى اللون الأزرق من محدد p مباشرة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: قاعدته خضراء.",
+          "bookPages": "131-132"
+        },
+        {
+          "id": "css-tf-1-090",
+          "lesson": 1,
+          "question": "h1,h2 {color:blue;} p {color:green;}\nتغيير blue إلى red يؤثر بالقواعد المطابقة لـ h1 وh2.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الخاصية مشتركة.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-091",
+          "lesson": 1,
+          "question": "في عنصر حجمه الأساسي 20px، تم ضبط عرض عنصر داخلي إلى 3em مع حجم خط 20px.\nالعرض المحسوب 60px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 3×20.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-092",
+          "lesson": 1,
+          "question": "<h1 id=\"one\">أ</h1><p id=\"two\">ب</p><p>ج</p>؛ CSS: #two {color:blue;}\nج تطابق #two بسبب كونها p.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا تحمل المعرف.",
+          "bookPages": "137"
+        },
+        {
+          "id": "css-tf-1-093",
+          "lesson": 1,
+          "question": "ملف page.html يقع في مجلد pages وملف style.css في مجلد css الشقيق لهما، ويستخدم <link rel=\"stylesheet\" href=\"../css/style.css\">.\nrel=\"stylesheet\" تحدد نوع العلاقة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الرابط لورقة أنماط.",
+          "bookPages": "133-134"
+        },
+        {
+          "id": "css-tf-1-094",
+          "lesson": 1,
+          "question": "p { color: red; text-align: right; }\nالقوس المعقوف الأخير يغلق كتلة التصريحات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يحدد نهاية القاعدة.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-095",
+          "lesson": 1,
+          "question": "موقع فيه 10 صفحات HTML يربط كل منها style.css.\nفصل التنسيق يقلل تكرار الأكواد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: قاعدة واحدة يعاد استخدامها.",
+          "bookPages": "125-126"
+        },
+        {
+          "id": "css-tf-1-096",
+          "lesson": 1,
+          "question": "ملف مشترك: .news {color:green;}؛ صفحة أولى فيها <p class=\"news\">أ</p> وصفحة ثانية فيها <h2 class=\"news\">ب</h2>.\nتغيير اللون في الملف المشترك يغير مظهر العناصر المطابقة في الصفحتين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القاعدة يعاد استخدامها.",
+          "bookPages": "138-140"
+        },
+        {
+          "id": "css-tf-1-097",
+          "lesson": 1,
+          "question": "h1,h2 {color:blue;} p {color:green;}\nيوجد ثلاثة أقواس افتتاحية معقوفة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يوجد قاعدتان فقط.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-098",
+          "lesson": 1,
+          "question": "p { color: red; text-align: right; }\nالفاصلة المنقوطة تفصل الخاصية عن قيمتها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: النقطتان تقومان بذلك.",
+          "bookPages": "135-136"
+        },
+        {
+          "id": "css-tf-1-099",
+          "lesson": 1,
+          "question": "في عنصر حجمه الأساسي 20px، تم ضبط عرض عنصر داخلي إلى 3em مع حجم خط 20px.\nإذا تغير حجم خط العنصر إلى 10px يصبح 3em مساويًا 30px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يعاد حساب الوحدة النسبية.",
+          "bookPages": "129"
+        },
+        {
+          "id": "css-tf-1-100",
+          "lesson": 1,
+          "question": "h1,h2 {color:blue;} p {color:green;}\np جزء من قائمة محددات القاعدة الأولى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: له قاعدة مستقلة.",
+          "bookPages": "135-136"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "توظيف خصائص CSS3 لتحسين مظهر الصفحات",
+      "questions": [
+        {
+          "id": "css-tf-2-001",
+          "lesson": 2,
+          "question": "border-radius تستعمل لتدوير الزوايا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحدد انحناءها.",
+          "bookPages": "160"
+        },
+        {
+          "id": "css-tf-2-002",
+          "lesson": 2,
+          "question": "font خاصية مختصرة لعدد من خصائص الخط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تجمع عدة إعدادات.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-003",
+          "lesson": 2,
+          "question": "color تحدد لون النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقبل قيمًا لونية.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-004",
+          "lesson": 2,
+          "question": "font-family تحدد عائلة الخط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحدد اسم الخط أو بدائله.",
+          "bookPages": "146"
+        },
+        {
+          "id": "css-tf-2-005",
+          "lesson": 2,
+          "question": "rgb يرمز إلى red وgray وblack.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: red وgreen وblue.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-006",
+          "lesson": 2,
+          "question": "margin مسافة خارج الحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تمثل الهامش الخارجي.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-007",
+          "lesson": 2,
+          "question": "text-align: center يجعل كل النصوص خضراء.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يضبط المحاذاة لا اللون.",
+          "bookPages": "155"
+        },
+        {
+          "id": "css-tf-2-008",
+          "lesson": 2,
+          "question": "font-size تعدل لون النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تتحكم في الحجم.",
+          "bookPages": "146"
+        },
+        {
+          "id": "css-tf-2-009",
+          "lesson": 2,
+          "question": "@font-face يسمح بتعريف خط مخصص من ملف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحدد الاسم والمصدر.",
+          "bookPages": "153"
+        },
+        {
+          "id": "css-tf-2-010",
+          "lesson": 2,
+          "question": "padding مسافة خارج الإطار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: padding مسافة داخلية.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-011",
+          "lesson": 2,
+          "question": "italic قيمة صالحة لخاصية font-style.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تطلب خطًا مائلًا.",
+          "bookPages": "146"
+        },
+        {
+          "id": "css-tf-2-012",
+          "lesson": 2,
+          "question": "border-color تتحكم في سمك الحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تضبط اللون.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-013",
+          "lesson": 2,
+          "question": "font-weight يحدد المسافة بين الحروف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يحدد وزن الخط.",
+          "bookPages": "146"
+        },
+        {
+          "id": "css-tf-2-014",
+          "lesson": 2,
+          "question": "word-spacing تضبط المسافات بين الكلمات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تختلف عن letter-spacing.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-015",
+          "lesson": 2,
+          "question": "letter-spacing تضبط التباعد بين الأحرف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تعمل على المسافة الحرفية.",
+          "bookPages": "154"
+        },
+        {
+          "id": "css-tf-2-016",
+          "lesson": 2,
+          "question": "border:5px solid blue تضبط الهامش الخارجي على 5px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تضبط الحد.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-017",
+          "lesson": 2,
+          "question": "text-align:justify يسعى لتسوية عرض السطور المؤهلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: عادة لا يمد السطر الأخير بالافتراض.",
+          "bookPages": "155"
+        },
+        {
+          "id": "css-tf-2-018",
+          "lesson": 2,
+          "question": "rgb(0,255,0) يمثل الأخضر الصافي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: قناة G هي القصوى.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-019",
+          "lesson": 2,
+          "question": "margin-left تتحكم في الهامش الداخلي الأيسر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تتحكم في الهامش الخارجي الأيسر.",
+          "bookPages": "162"
+        },
+        {
+          "id": "css-tf-2-020",
+          "lesson": 2,
+          "question": "border-top-style تغير نمط الجهات الأربع.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تغير الحد العلوي فقط.",
+          "bookPages": "162"
+        },
+        {
+          "id": "css-tf-2-021",
+          "lesson": 2,
+          "question": "direction:ltr تحول النص الإنجليزي إلى عربي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: لا تترجم اللغة.",
+          "bookPages": "154"
+        },
+        {
+          "id": "css-tf-2-022",
+          "lesson": 2,
+          "question": "text-align:top قيمة صحيحة للمحاذاة الأفقية في CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: top ليست قيمة text-align القياسية.",
+          "bookPages": "155"
+        },
+        {
+          "id": "css-tf-2-023",
+          "lesson": 2,
+          "question": "border-image يستخدم صورة لرسم حدود العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن تعيين مصدر للصورة.",
+          "bookPages": "160"
+        },
+        {
+          "id": "css-tf-2-024",
+          "lesson": 2,
+          "question": "text-align-last تنسق جميع السطور سوى السطر الأخير.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تختص بمحاذاة السطر الأخير أو السابق لكسر إجباري.",
+          "bookPages": "158"
+        },
+        {
+          "id": "css-tf-2-025",
+          "lesson": 2,
+          "question": "تعريف @font-face وحده يطبق الخط تلقائيًا على كل عناصر الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يلزم اختيار العائلة في القواعد.",
+          "bookPages": "153"
+        },
+        {
+          "id": "css-tf-2-026",
+          "lesson": 2,
+          "question": "box-shadow يستخدم لتلوين الحروف فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يضيف ظلًا للصندوق.",
+          "bookPages": "160"
+        },
+        {
+          "id": "css-tf-2-027",
+          "lesson": 2,
+          "question": "font-style: bold الطريقة الصحيحة لزيادة وزن الخط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: bold تستخدم مع font-weight.",
+          "bookPages": "149"
+        },
+        {
+          "id": "css-tf-2-028",
+          "lesson": 2,
+          "question": "font-stretch تختار نسخة خط أضيق أو أوسع عند توفرها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تؤثر في عرض شكل الخط.",
+          "bookPages": "146"
+        },
+        {
+          "id": "css-tf-2-029",
+          "lesson": 2,
+          "question": "direction:rtl تحدد اتجاه القراءة من اليمين إلى اليسار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تضبط الاتجاه الأساسي.",
+          "bookPages": "154"
+        },
+        {
+          "id": "css-tf-2-030",
+          "lesson": 2,
+          "question": "outline يرسم إطارًا خارجيًا لا يأخذ حيزًا في نموذج الصندوق.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن تمييز العنصر بإطار إضافي.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-031",
+          "lesson": 2,
+          "question": "text-transform:uppercase تحول الحروف اللاتينية المعروضة إلى كبيرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تنسيق مرئي للنص.",
+          "bookPages": "158"
+        },
+        {
+          "id": "css-tf-2-032",
+          "lesson": 2,
+          "question": "#ff0000 يمثل الأزرق الصافي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمثل الأحمر.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-033",
+          "lesson": 2,
+          "question": "line-height تتحكم بعرض الإطار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد ارتفاع السطر.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-034",
+          "lesson": 2,
+          "question": "يمكن تعيين أربع قيم مختلفة لـ padding.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تمثل الجهات بالترتيب أعلى يمين أسفل يسار.",
+          "bookPages": "162"
+        },
+        {
+          "id": "css-tf-2-035",
+          "lesson": 2,
+          "question": "font المختصرة تتطلب في صيغة الخط المعتادة حجمًا وعائلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: font-size وfont-family لازمان.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-036",
+          "lesson": 2,
+          "question": "text-decoration-color تضبط لون خط التزيين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: ليست بالضرورة لون النص.",
+          "bookPages": "155"
+        },
+        {
+          "id": "css-tf-2-037",
+          "lesson": 2,
+          "question": "ترتيب أسماء الخطوط البديلة لا يؤثر في الاختيار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يجرب المتصفح العائلات بالترتيب.",
+          "bookPages": "148"
+        },
+        {
+          "id": "css-tf-2-038",
+          "lesson": 2,
+          "question": "يفصل بين ظلال text-shadow المتعددة بفاصلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: كل ظل قيمة مستقلة.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-039",
+          "lesson": 2,
+          "question": "dotted قيمة لنمط الحد المنقط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: من قيم border-style.",
+          "bookPages": "159"
+        },
+        {
+          "id": "css-tf-2-040",
+          "lesson": 2,
+          "question": "يمكن كتابة اسم خط متعدد الكلمات بين علامات اقتباس.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل \"Times New Roman\".",
+          "bookPages": "148"
+        },
+        {
+          "id": "css-tf-2-041",
+          "lesson": 2,
+          "question": "صندوق بنموذج content-box الافتراضي: width:100px; padding:10px; border:2px solid red; margin:5px;\nعرض صندوق الحد 124px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 100+20+4.",
+          "bookPages": "158-159"
+        },
+        {
+          "id": "css-tf-2-042",
+          "lesson": 2,
+          "question": "صندوق: width:200px; padding:5px 10px 15px 20px; border:3px solid black; margin:0؛ مع content-box.\nزيادة border-width إلى 4px تزيد عرض صندوق الحد بمقدار 2px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: كل حد جانبي يزيد 1px.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-043",
+          "lesson": 2,
+          "question": "p {text-shadow: 2px 3px 4px red, -2px 1px 0 blue;}\nالظل الثاني يمتد أفقيًا في الاتجاه السالب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الإزاحة -2px.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-044",
+          "lesson": 2,
+          "question": "article{border:3px solid red; outline:5px dotted blue; padding:10px; box-shadow:4px 4px 6px gray;}\npadding تقيس المسافة خارج outline.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي بين المحتوى والحد.",
+          "bookPages": "159-161"
+        },
+        {
+          "id": "css-tf-2-045",
+          "lesson": 2,
+          "question": "div{margin:10px 20px; padding:4px 8px; border-radius:12px; border-bottom-style:solid; border-bottom-width:2px;}\nالحشو العلوي والسفلي 4px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الأولى.",
+          "bookPages": "159-162"
+        },
+        {
+          "id": "css-tf-2-046",
+          "lesson": 2,
+          "question": "صندوق بنموذج content-box الافتراضي: width:100px; padding:10px; border:2px solid red; margin:5px;\nعرض المحتوى 124px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحتوى 100px.",
+          "bookPages": "158-159"
+        },
+        {
+          "id": "css-tf-2-047",
+          "lesson": 2,
+          "question": "p{border-style:solid dotted dashed double; border-width:2px; border-color:blue;}\nالحد العلوي أزرق فقط، وباقي الحدود لا تتأثر بـ border-color.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: border-color قيمة واحدة.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-048",
+          "lesson": 2,
+          "question": "@font-face {font-family:School;src:url(\"school.ttf\");} h2 {font-family:School, sans-serif;}\nSchool الاسم المعرف لعائلة الخط المخصص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: font-family في تعريف الخط.",
+          "bookPages": "151-154"
+        },
+        {
+          "id": "css-tf-2-049",
+          "lesson": 2,
+          "question": "div{margin:10px 20px; padding:4px 8px; border-radius:12px; border-bottom-style:solid; border-bottom-width:2px;}\nborder-radius تعطي الصندوق ظلًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تدور الزوايا.",
+          "bookPages": "159-162"
+        },
+        {
+          "id": "css-tf-2-050",
+          "lesson": 2,
+          "question": "h2 {text-decoration: underline dotted red; text-transform:uppercase; text-align:center;}\nلون خط التزيين أحمر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: red تخص التزيين.",
+          "bookPages": "155-158"
+        },
+        {
+          "id": "css-tf-2-051",
+          "lesson": 2,
+          "question": "p {direction:rtl; text-align:left; letter-spacing:2px; word-spacing:5px; line-height:30px;}\nالتباعد الحرفي المعلن 2px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: letter-spacing.",
+          "bookPages": "154-157"
+        },
+        {
+          "id": "css-tf-2-052",
+          "lesson": 2,
+          "question": "p{border-style:solid dotted dashed double; border-width:2px; border-color:blue;}\nالحد الأيمن dashed.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو dotted.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-053",
+          "lesson": 2,
+          "question": "p{border-style:solid dotted dashed double; border-width:2px; border-color:blue;}\nالحد السفلي dashed.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الثالثة.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-054",
+          "lesson": 2,
+          "question": "h1{color:#f00;} h2{color:rgb(0,0,255);} p{color:#00ff00;}\nh2 يعرض الأخضر الصافي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القناة الزرقاء هي القصوى.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-055",
+          "lesson": 2,
+          "question": "صندوق: width:200px; padding:5px 10px 15px 20px; border:3px solid black; margin:0؛ مع content-box.\nالحشو السفلي 10px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو 15px.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-056",
+          "lesson": 2,
+          "question": "p {font: italic bold 20px Georgia;}\nfont: italic bold Georgia; يظل تصريحًا صالحًا بذات المعنى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الحجم مفقود.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-057",
+          "lesson": 2,
+          "question": "p {text-shadow: 2px 3px 4px red, -2px 1px 0 blue;}\nفي الظل الأول، 4px إزاحة أفقية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 4px نصف قطر التمويه.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-058",
+          "lesson": 2,
+          "question": "div{margin:10px 20px; padding:4px 8px; border-radius:12px; border-bottom-style:solid; border-bottom-width:2px;}\nborder-bottom-style تغير نمط الحد العلوي أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تقتصر على السفلي.",
+          "bookPages": "159-162"
+        },
+        {
+          "id": "css-tf-2-059",
+          "lesson": 2,
+          "question": "صندوق: width:200px; padding:5px 10px 15px 20px; border:3px solid black; margin:0؛ مع content-box.\nمجموع الحشو الأفقي 25px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 10px يمينًا + 20px يسارًا = 30px.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-060",
+          "lesson": 2,
+          "question": "p{border-style:solid dotted dashed double; border-width:2px; border-color:blue;}\nالحد العلوي متصل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: solid أولًا.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-061",
+          "lesson": 2,
+          "question": "h1{color:#f00;} h2{color:rgb(0,0,255);} p{color:#00ff00;}\nh1 يعرض الأحمر الصافي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: #f00 اختصار #ff0000.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-062",
+          "lesson": 2,
+          "question": "p {text-shadow: 2px 3px 4px red, -2px 1px 0 blue;}\nblue يحدد لون النص الأصلي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو لون الظل الثاني.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-063",
+          "lesson": 2,
+          "question": "p {direction:rtl; text-align:left; letter-spacing:2px; word-spacing:5px; line-height:30px;}\nword-spacing:5px يجعل ارتفاع السطر 5px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحتفظ line-height بقيمتها.",
+          "bookPages": "154-157"
+        },
+        {
+          "id": "css-tf-2-064",
+          "lesson": 2,
+          "question": "article{border:3px solid red; outline:5px dotted blue; padding:10px; box-shadow:4px 4px 6px gray;}\nالحد الداخلي من حيث ترتيب الإطارات أحمر متصل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: border.",
+          "bookPages": "159-161"
+        },
+        {
+          "id": "css-tf-2-065",
+          "lesson": 2,
+          "question": "p {font: italic bold 20px Georgia;}\n20px يحدد مقدار الهامش.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو حجم الخط.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-066",
+          "lesson": 2,
+          "question": "صندوق بنموذج content-box الافتراضي: width:100px; padding:10px; border:2px solid red; margin:5px;\nالهامش لا يدخل ضمن عرض صندوق الحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يقع خارجه.",
+          "bookPages": "158-159"
+        },
+        {
+          "id": "css-tf-2-067",
+          "lesson": 2,
+          "question": "p {direction:rtl; text-align:left; letter-spacing:2px; word-spacing:5px; line-height:30px;}\nالنص محاذى إلى اليمين بسبب direction رغم text-align:left.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: المحاذاة الصريحة إلى اليسار.",
+          "bookPages": "154-157"
+        },
+        {
+          "id": "css-tf-2-068",
+          "lesson": 2,
+          "question": "@font-face {font-family:School;src:url(\"school.ttf\");} h2 {font-family:School, sans-serif;}\nإذا لم يتوفر School يمكن استخدام sans-serif.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هو البديل في القائمة.",
+          "bookPages": "151-154"
+        },
+        {
+          "id": "css-tf-2-069",
+          "lesson": 2,
+          "question": "صندوق بنموذج content-box الافتراضي: width:100px; padding:10px; border:2px solid red; margin:5px;\nالمساحة الأفقية الكلية مع الهامشين 134px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 124+10.",
+          "bookPages": "158-159"
+        },
+        {
+          "id": "css-tf-2-070",
+          "lesson": 2,
+          "question": "p {text-shadow: 2px 3px 4px red, -2px 1px 0 blue;}\nإضافة ظلين للنص تفرض أن يصبح لون النص الأصلي أزرق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: blue لون الظل الثاني، أما لون النص نفسه فيحدد بواسطة color.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-071",
+          "lesson": 2,
+          "question": "@font-face {font-family:School;src:url(\"school.ttf\");} h2 {font-family:School, sans-serif;}\np تُجبر على استخدام School لمجرد تعريفه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: التعريف لا يطبَّق وحده.",
+          "bookPages": "151-154"
+        },
+        {
+          "id": "css-tf-2-072",
+          "lesson": 2,
+          "question": "h2 {text-decoration: underline dotted red; text-transform:uppercase; text-align:center;}\ncenter تضع العنصر نفسه في منتصف الشاشة رأسيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحاذي المحتوى السطري أفقيًا.",
+          "bookPages": "155-158"
+        },
+        {
+          "id": "css-tf-2-073",
+          "lesson": 2,
+          "question": "p {direction:rtl; text-align:left; letter-spacing:2px; word-spacing:5px; line-height:30px;}\nline-height يضبط ارتفاع صندوق السطر على 30px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هذه القيمة محددة مباشرة.",
+          "bookPages": "154-157"
+        },
+        {
+          "id": "css-tf-2-074",
+          "lesson": 2,
+          "question": "div{margin:10px 20px; padding:4px 8px; border-radius:12px; border-bottom-style:solid; border-bottom-width:2px;}\nالهامش السفلي 20px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو 10px.",
+          "bookPages": "159-162"
+        },
+        {
+          "id": "css-tf-2-075",
+          "lesson": 2,
+          "question": "div{margin:10px 20px; padding:4px 8px; border-radius:12px; border-bottom-style:solid; border-bottom-width:2px;}\nالهامش الأيمن والأيسر 20px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمتان: رأسي وأفقي.",
+          "bookPages": "159-162"
+        },
+        {
+          "id": "css-tf-2-076",
+          "lesson": 2,
+          "question": "p {font: italic bold 20px Georgia;}\nGeorgia اسم عائلة الخط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تأتي بعد الحجم.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-077",
+          "lesson": 2,
+          "question": "h1 {font-family:Arial, Verdana, sans-serif; font-size:30px; font-style:italic; font-weight:bold;}\nحذف bold لا يحول italic إلى normal بذاته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الخاصيتان مستقلتان.",
+          "bookPages": "146-150"
+        },
+        {
+          "id": "css-tf-2-078",
+          "lesson": 2,
+          "question": "h1 {font-family:Arial, Verdana, sans-serif; font-size:30px; font-style:italic; font-weight:bold;}\nحجم الخط المعلن 30px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: font-size.",
+          "bookPages": "146-150"
+        },
+        {
+          "id": "css-tf-2-079",
+          "lesson": 2,
+          "question": "h2 {text-decoration: underline dotted red; text-transform:uppercase; text-align:center;}\nuppercase تغير الحروف العربية إلى لاتينية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تغير حالة الحروف ذات الحالة.",
+          "bookPages": "155-158"
+        },
+        {
+          "id": "css-tf-2-080",
+          "lesson": 2,
+          "question": "@font-face {font-family:School;src:url(\"school.ttf\");} h2 {font-family:School, sans-serif;}\nsrc تشير إلى عنصر h2.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تشير إلى ملف الخط.",
+          "bookPages": "151-154"
+        },
+        {
+          "id": "css-tf-2-081",
+          "lesson": 2,
+          "question": "h1 {font-family:Arial, Verdana, sans-serif; font-size:30px; font-style:italic; font-weight:bold;}\nArial الخيار الأول لعائلة الخط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يُجرب أولًا.",
+          "bookPages": "146-150"
+        },
+        {
+          "id": "css-tf-2-082",
+          "lesson": 2,
+          "question": "صندوق: width:200px; padding:5px 10px 15px 20px; border:3px solid black; margin:0؛ مع content-box.\nعرض صندوق الحد 230px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 200+30+6=236.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-083",
+          "lesson": 2,
+          "question": "صندوق: width:200px; padding:5px 10px 15px 20px; border:3px solid black; margin:0؛ مع content-box.\nالحشو الأيسر 20px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الرابعة.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-084",
+          "lesson": 2,
+          "question": "p {font: italic bold 20px Georgia;}\nلا يمكن استبدال font المختصرة بالخصائص المنفصلة لتحقيق الإعدادات الأساسية نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمكن ضبط font-style وfont-weight وfont-size وfont-family كل على حدة.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-085",
+          "lesson": 2,
+          "question": "h1 {font-family:Arial, Verdana, sans-serif; font-size:30px; font-style:italic; font-weight:bold;}\nitalic تحدد الوزن الغامق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحدد الميل.",
+          "bookPages": "146-150"
+        },
+        {
+          "id": "css-tf-2-086",
+          "lesson": 2,
+          "question": "p {direction:rtl; text-align:left; letter-spacing:2px; word-spacing:5px; line-height:30px;}\nاتجاه النص الأساسي من اليمين إلى اليسار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: rtl.",
+          "bookPages": "154-157"
+        },
+        {
+          "id": "css-tf-2-087",
+          "lesson": 2,
+          "question": "h2 {text-decoration: underline dotted red; text-transform:uppercase; text-align:center;}\ndotted ترسم حدودًا منقطة حول صندوق h2.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحدد نمط خط التزيين.",
+          "bookPages": "155-158"
+        },
+        {
+          "id": "css-tf-2-088",
+          "lesson": 2,
+          "question": "h1{color:#f00;} h2{color:rgb(0,0,255);} p{color:#00ff00;}\nrgb(255,0,0) ينتج لونًا مختلفًا عن #f00.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: كلاهما أحمر.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-089",
+          "lesson": 2,
+          "question": "article{border:3px solid red; outline:5px dotted blue; padding:10px; box-shadow:4px 4px 6px gray;}\nالإطار الخارجي dotted أزرق.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: outline تحدده.",
+          "bookPages": "159-161"
+        },
+        {
+          "id": "css-tf-2-090",
+          "lesson": 2,
+          "question": "h1{color:#f00;} h2{color:rgb(0,0,255);} p{color:#00ff00;}\n#f00 يطابق #000f00.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الاختصار يكرر كل رقم.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-091",
+          "lesson": 2,
+          "question": "h1{color:#f00;} h2{color:rgb(0,0,255);} p{color:#00ff00;}\np يعرض الأخضر الصافي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: #00ff00.",
+          "bookPages": "151"
+        },
+        {
+          "id": "css-tf-2-092",
+          "lesson": 2,
+          "question": "p {text-shadow: 2px 3px 4px red, -2px 1px 0 blue;}\nيتضمن التصريح ظلين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الفاصلة تفصل الظلين.",
+          "bookPages": "157"
+        },
+        {
+          "id": "css-tf-2-093",
+          "lesson": 2,
+          "question": "h1 {font-family:Arial, Verdana, sans-serif; font-size:30px; font-style:italic; font-weight:bold;}\nVerdana لها أولوية قبل Arial.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تأتي بعدها.",
+          "bookPages": "146-150"
+        },
+        {
+          "id": "css-tf-2-094",
+          "lesson": 2,
+          "question": "صندوق بنموذج content-box الافتراضي: width:100px; padding:10px; border:2px solid red; margin:5px;\npadding يضيف 10px فقط إلى إجمالي العرض.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 10 لكل جهة.",
+          "bookPages": "158-159"
+        },
+        {
+          "id": "css-tf-2-095",
+          "lesson": 2,
+          "question": "p {font: italic bold 20px Georgia;}\nالخط مائل وغامق.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: italic وbold.",
+          "bookPages": "150"
+        },
+        {
+          "id": "css-tf-2-096",
+          "lesson": 2,
+          "question": "article{border:3px solid red; outline:5px dotted blue; padding:10px; box-shadow:4px 4px 6px gray;}\noutline يضيف 5px إلى قياس صندوق الحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يأخذ حيزًا في النموذج.",
+          "bookPages": "159-161"
+        },
+        {
+          "id": "css-tf-2-097",
+          "lesson": 2,
+          "question": "article{border:3px solid red; outline:5px dotted blue; padding:10px; box-shadow:4px 4px 6px gray;}\nbox-shadow يغير لون الحدود إلى رمادي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يرسم ظلًا لا يغير border-color.",
+          "bookPages": "159-161"
+        },
+        {
+          "id": "css-tf-2-098",
+          "lesson": 2,
+          "question": "@font-face {font-family:School;src:url(\"school.ttf\");} h2 {font-family:School, sans-serif;}\nh2 يطلب استخدام School.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القاعدة تشير إلى العائلة.",
+          "bookPages": "151-154"
+        },
+        {
+          "id": "css-tf-2-099",
+          "lesson": 2,
+          "question": "p{border-style:solid dotted dashed double; border-width:2px; border-color:blue;}\nالحد الأيسر solid.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو double.",
+          "bookPages": "159,162"
+        },
+        {
+          "id": "css-tf-2-100",
+          "lesson": 2,
+          "question": "h2 {text-decoration: underline dotted red; text-transform:uppercase; text-align:center;}\nيوجد خط تزيين أسفل النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: underline.",
+          "bookPages": "155-158"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "توظيف خصائص CSS3 لمعالجة الصور والمستندات",
+      "questions": [
+        {
+          "id": "css-tf-3-001",
+          "lesson": 3,
+          "question": "background-color تحدد لون خلفية العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقبل قيمة لونية.",
+          "bookPages": "168"
+        },
+        {
+          "id": "css-tf-3-002",
+          "lesson": 3,
+          "question": "min-width تحدد أقصى عرض للعنصر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحدد الحد الأدنى.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-003",
+          "lesson": 3,
+          "question": "opacity تضبط شفافية العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: من صفر إلى واحد عادة.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-004",
+          "lesson": 3,
+          "question": "repeat-y تكرر الخلفية أفقيًا فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تكرر عموديًا.",
+          "bookPages": "168"
+        },
+        {
+          "id": "css-tf-3-005",
+          "lesson": 3,
+          "question": "background-image تحدد وزن الخط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحدد صورة خلفية.",
+          "bookPages": "168"
+        },
+        {
+          "id": "css-tf-3-006",
+          "lesson": 3,
+          "question": "cursor:pointer يطلب مؤشرًا يشبه اليد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يدل على قابلية التفاعل.",
+          "bookPages": "176"
+        },
+        {
+          "id": "css-tf-3-007",
+          "lesson": 3,
+          "question": "transform:rotate يدور العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يأخذ زاوية.",
+          "bookPages": "180"
+        },
+        {
+          "id": "css-tf-3-008",
+          "lesson": 3,
+          "question": "background-size تضبط حجم صورة الخلفية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن تعيين العرض والارتفاع.",
+          "bookPages": "169"
+        },
+        {
+          "id": "css-tf-3-009",
+          "lesson": 3,
+          "question": "position:fixed تستخدم لتثبيت عنصر بالنسبة لإطار العرض عادة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يظل ثابتًا عند التمرير.",
+          "bookPages": "174"
+        },
+        {
+          "id": "css-tf-3-010",
+          "lesson": 3,
+          "question": "no-repeat تمنع تكرار صورة الخلفية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: من قيم background-repeat.",
+          "bookPages": "168"
+        },
+        {
+          "id": "css-tf-3-011",
+          "lesson": 3,
+          "question": "display:inline يجعل العنصر كتلة مستقلة دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يجعله سطريًا.",
+          "bookPages": "175"
+        },
+        {
+          "id": "css-tf-3-012",
+          "lesson": 3,
+          "question": "radial-gradient ينشئ تدرجًا شعاعيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: ينتشر من مركز.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-013",
+          "lesson": 3,
+          "question": ":hover تطبق عند مرور المؤشر على العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: حالة تفاعل.",
+          "bookPages": "177"
+        },
+        {
+          "id": "css-tf-3-014",
+          "lesson": 3,
+          "question": "linear-gradient يولد تدرجًا دائريًا بالضرورة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هو تدرج خطي.",
+          "bookPages": "169"
+        },
+        {
+          "id": "css-tf-3-015",
+          "lesson": 3,
+          "question": ":visited تعني أن الرابط لم يزر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تعني رابطًا تمت زيارته.",
+          "bookPages": "177"
+        },
+        {
+          "id": "css-tf-3-016",
+          "lesson": 3,
+          "question": "min-height تحدد ارتفاعًا أقصى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: حد أدنى للارتفاع.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-017",
+          "lesson": 3,
+          "question": "resize:none تمنع المستخدم من تغيير حجم العنصر عبر آلية resize.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تعطل إمكانية تغيير الحجم.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-018",
+          "lesson": 3,
+          "question": "z-index الأصغر يظهر بالضرورة أعلى الأكبر في سياق التراص نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأكبر عادة فوق الأصغر.",
+          "bookPages": "174"
+        },
+        {
+          "id": "css-tf-3-019",
+          "lesson": 3,
+          "question": "transition:width 4s; تعني تغير كل الخصائص خلال 4 ثوانٍ.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد العرض وحده.",
+          "bookPages": "181"
+        },
+        {
+          "id": "css-tf-3-020",
+          "lesson": 3,
+          "question": "@media print يمكن أن تنسق الصفحة للطباعة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد نوع الوسيط.",
+          "bookPages": "178"
+        },
+        {
+          "id": "css-tf-3-021",
+          "lesson": 3,
+          "question": "max-width تمنع اتساع العنصر فوق حد معين عند انطباقها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد العرض الأقصى.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-022",
+          "lesson": 3,
+          "question": "translateY تحرك العنصر على المحور الرأسي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تمثل إزاحة على Y.",
+          "bookPages": "180"
+        },
+        {
+          "id": "css-tf-3-023",
+          "lesson": 3,
+          "question": "background-origin:content-box تجعل منطقة تحديد موضع الخلفية صندوق المحتوى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد مرجع الموضع.",
+          "bookPages": "169"
+        },
+        {
+          "id": "css-tf-3-024",
+          "lesson": 3,
+          "question": "float:left تعوم العنصر يسارًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: قد يلتف المحتوى السطري حوله.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-025",
+          "lesson": 3,
+          "question": "background-image لا تقبل أكثر من صورة في التصريح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن فصل طبقات متعددة بفواصل.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-026",
+          "lesson": 3,
+          "question": ":active تشير إلى فترة تفعيل العنصر أثناء الضغط عادة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: ليست فئة الصفحة الحالية.",
+          "bookPages": "177"
+        },
+        {
+          "id": "css-tf-3-027",
+          "lesson": 3,
+          "question": "skew تستخدم لإجراء حسابات قاعدة البيانات.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هي تحويل هندسي.",
+          "bookPages": "180"
+        },
+        {
+          "id": "css-tf-3-028",
+          "lesson": 3,
+          "question": "background-position: top right تحدد مكان الصورة أعلى اليمين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد محورين.",
+          "bookPages": "168"
+        },
+        {
+          "id": "css-tf-3-029",
+          "lesson": 3,
+          "question": "display:none تخفي العنصر وتحتفظ بحيزه كما كان.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تزيل صندوقه من التخطيط.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-030",
+          "lesson": 3,
+          "question": "clear:both تزيد شفافية العنصر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تمنع وجود العوامات على جانبيه.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-031",
+          "lesson": 3,
+          "question": "transition تربط تغير الخاصية بمدة زمنية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تسمح بانتقال تدريجي للقيم القابلة للتحريك.",
+          "bookPages": "181"
+        },
+        {
+          "id": "css-tf-3-032",
+          "lesson": 3,
+          "question": "scaleX(2) يضاعف الارتفاع وحده.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يضاعف البعد الأفقي المرئي.",
+          "bookPages": "180"
+        },
+        {
+          "id": "css-tf-3-033",
+          "lesson": 3,
+          "question": "@keyframes تعرف مراحل الحركة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تربط بحركة عبر خصائص animation.",
+          "bookPages": "179"
+        },
+        {
+          "id": "css-tf-3-034",
+          "lesson": 3,
+          "question": "background-blend-mode تتحكم بطريقة مزج طبقات الخلفية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تؤثر في المزج اللوني.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-035",
+          "lesson": 3,
+          "question": "position:absolute تخرج العنصر من التدفق الطبيعي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يتموضع نسبة إلى كتلته الحاوية.",
+          "bookPages": "174"
+        },
+        {
+          "id": "css-tf-3-036",
+          "lesson": 3,
+          "question": "@media screen and (min-width:600px) تعمل فقط تحت 600px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعمل من 600px فأعلى على الشاشة.",
+          "bookPages": "178"
+        },
+        {
+          "id": "css-tf-3-037",
+          "lesson": 3,
+          "question": ":focus يطابق الروابط التي زارها المستخدم فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يطابق العنصر الذي يحمل التركيز.",
+          "bookPages": "177"
+        },
+        {
+          "id": "css-tf-3-038",
+          "lesson": 3,
+          "question": "visibility:hidden تخفي العنصر مع الاحتفاظ بحيزه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا تزيله من التخطيط.",
+          "bookPages": "174"
+        },
+        {
+          "id": "css-tf-3-039",
+          "lesson": 3,
+          "question": "position:relative تزيل العنصر من التدفق الطبيعي كليًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يبقى الحيز الأصلي محفوظًا.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-040",
+          "lesson": 3,
+          "question": "background-size:70px 50px تعني أن ارتفاع الصورة 70px وعرضها 50px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: العرض أولًا ثم الارتفاع.",
+          "bookPages": "169"
+        },
+        {
+          "id": "css-tf-3-041",
+          "lesson": 3,
+          "question": "div{background-image:url(\"logo.png\"),linear-gradient(to bottom,white,gray);background-repeat:no-repeat;}\nطبقة logo هي الأعلى ترتيبًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: العنصر الأول يرسم فوق التالي.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-042",
+          "lesson": 3,
+          "question": "الحاوية position:relative؛ العنصر A داخله position:absolute;top:20px;left:40px؛ العنصر B position:relative;top:10px;\nleft:40px تضع A بإزاحة من اليسار حسب الكتلة الحاوية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: left خاصية موضع.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-043",
+          "lesson": 3,
+          "question": "a:link{color:blue;} a:visited{color:purple;} a:hover{color:red;} input:focus{background-color:yellow;}\n:hover يمكن استخدامها على عناصر أخرى غير a.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: لا تقتصر على الروابط.",
+          "bookPages": "177-178"
+        },
+        {
+          "id": "css-tf-3-044",
+          "lesson": 3,
+          "question": "div{background-image:url(\"tile.png\");background-repeat:repeat-x;background-position:top left;background-size:40px 20px;}\nحجم الصورة المعلن 20px عرضًا و40px ارتفاعًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 40 عرضًا و20 ارتفاعًا.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-045",
+          "lesson": 3,
+          "question": "h1{display:inline;} span{display:block;} p{display:none;} a{cursor:pointer;}\nspan يبقى سطريًا رغم display:block.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يصبح كتلة.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-046",
+          "lesson": 3,
+          "question": "div{width:500px;max-width:300px;min-height:100px;height:60px;opacity:0.5;}\nopacity:0.5 تخفض العرض إلى النصف.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا تغير الأبعاد.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-047",
+          "lesson": 3,
+          "question": "div{width:500px;max-width:300px;min-height:100px;height:60px;opacity:0.5;}\nالارتفاع المستخدم 60px رغم min-height.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يصبح 100px على الأقل.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-048",
+          "lesson": 3,
+          "question": "عنصران متداخلان في سياق تراص واحد: A position:absolute;z-index:5 وB position:absolute;z-index:2؛ وعنصر C visibility:hidden.\nتغيير C إلى display:none يبقي الحيز نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: display:none يزيل صندوقه.",
+          "bookPages": "174-176"
+        },
+        {
+          "id": "css-tf-3-049",
+          "lesson": 3,
+          "question": "h1{display:inline;} span{display:block;} p{display:none;} a{cursor:pointer;}\nh1 يعرض سطريًا بدل الكتلة الافتراضية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: display:inline.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-050",
+          "lesson": 3,
+          "question": "div{width:100px;transition:width 2s,transform 1s;} div:hover{width:200px;transform:translateX(30px) scaleY(2);}\nمدة انتقال العرض ثانية واحدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي ثانيتان.",
+          "bookPages": "180-181"
+        },
+        {
+          "id": "css-tf-3-051",
+          "lesson": 3,
+          "question": "a:link{color:blue;} a:visited{color:purple;} a:hover{color:red;} input:focus{background-color:yellow;}\nعند مرور المؤشر على الرابط يطبق لون hover عند عدم وجود تعارض أعلى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الأحمر محدد لحالة المرور.",
+          "bookPages": "177-178"
+        },
+        {
+          "id": "css-tf-3-052",
+          "lesson": 3,
+          "question": "div{background-image:url(\"tile.png\");background-repeat:repeat-x;background-position:top left;background-size:40px 20px;}\nموضع البداية أعلى اليسار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: top left.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-053",
+          "lesson": 3,
+          "question": "h1{display:inline;} span{display:block;} p{display:none;} a{cursor:pointer;}\ndisplay:inline يحول وسم h1 إلى span في بنية HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يغير العرض لا دلالة العنصر.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-054",
+          "lesson": 3,
+          "question": "div{background-image:url(\"logo.png\"),linear-gradient(to bottom,white,gray);background-repeat:no-repeat;}\nbackground-blend-mode مخصصة لدمج عناصر HTML في عنصر واحد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تتحكم في مزج طبقات الخلفية لا في دمج عناصر HTML.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-055",
+          "lesson": 3,
+          "question": "الحاوية position:relative؛ العنصر A داخله position:absolute;top:20px;left:40px؛ العنصر B position:relative;top:10px;\nB يفقد حيزه الأصلي عند إزاحته.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: relative يحافظ عليه.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-056",
+          "lesson": 3,
+          "question": "p{background: gray url(\"pic.png\") no-repeat bottom right;}\nرمادي هو لون الخلفية الأساسي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: gray لون خلفية.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-057",
+          "lesson": 3,
+          "question": "الحاوية position:relative؛ العنصر A داخله position:absolute;top:20px;left:40px؛ العنصر B position:relative;top:10px;\nA يحتفظ دائمًا بمساحته الأصلية في التدفق.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: absolute يخرجه منه.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-058",
+          "lesson": 3,
+          "question": "@media screen and (max-width:600px){p{color:red;}} @media print{p{color:black;}}\nعلى شاشة بعرض 500px تنطبق قاعدة الأحمر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 500 ضمن الحد الأقصى.",
+          "bookPages": "178-179"
+        },
+        {
+          "id": "css-tf-3-059",
+          "lesson": 3,
+          "question": "div{background-image:url(\"tile.png\");background-repeat:repeat-x;background-position:top left;background-size:40px 20px;}\nتغيير repeat-x إلى repeat-y يبقي اتجاه التكرار أفقيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يصبح عموديًا.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-060",
+          "lesson": 3,
+          "question": "div{width:100px;transition:width 2s,transform 1s;} div:hover{width:200px;transform:translateX(30px) scaleY(2);}\nمدة انتقال transform ثانية واحدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: التصريح يحددها منفصلة.",
+          "bookPages": "180-181"
+        },
+        {
+          "id": "css-tf-3-061",
+          "lesson": 3,
+          "question": "@media screen and (max-width:600px){p{color:red;}} @media print{p{color:black;}}\nعلى شاشة بعرض 700px تنطبق قاعدة الأحمر بسبب max-width.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 700 أكبر من 600.",
+          "bookPages": "178-179"
+        },
+        {
+          "id": "css-tf-3-062",
+          "lesson": 3,
+          "question": "section{background:linear-gradient(to right,red,blue);} article{background:radial-gradient(circle,red,blue);}\nتدرج article خطي من اليسار إلى اليمين.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: شعاعي دائري.",
+          "bookPages": "169-170"
+        },
+        {
+          "id": "css-tf-3-063",
+          "lesson": 3,
+          "question": "div{width:100px;transition:width 2s,transform 1s;} div:hover{width:200px;transform:translateX(30px) scaleY(2);}\nعند المرور يصبح العرض المستهدف 200px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: قاعدة hover.",
+          "bookPages": "180-181"
+        },
+        {
+          "id": "css-tf-3-064",
+          "lesson": 3,
+          "question": "الحاوية position:relative؛ العنصر A داخله position:absolute;top:20px;left:40px؛ العنصر B position:relative;top:10px;\nB يزاح مرئيًا إلى أسفل 10px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: top موجب في relative.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-065",
+          "lesson": 3,
+          "question": "img{float:left;} p.next{clear:both;}\nالصورة تعوم جهة اليسار.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: float:left.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-066",
+          "lesson": 3,
+          "question": "div{width:500px;max-width:300px;min-height:100px;height:60px;opacity:0.5;}\nحذف max-width يبقي القيد 300px قائمًا رغم عدم وجود قيود أخرى.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيد يزال.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-067",
+          "lesson": 3,
+          "question": "div{width:500px;max-width:300px;min-height:100px;height:60px;opacity:0.5;}\nopacity تجعل العنصر ومحتواه بشفافية جزئية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تطبق على العنصر ككل.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-068",
+          "lesson": 3,
+          "question": "div{width:100px;transition:width 2s,transform 1s;} div:hover{width:200px;transform:translateX(30px) scaleY(2);}\nscaleY(2) يضاعف العرض الأفقي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يضاعف الارتفاع المرئي.",
+          "bookPages": "180-181"
+        },
+        {
+          "id": "css-tf-3-069",
+          "lesson": 3,
+          "question": "div{background-image:url(\"tile.png\");background-repeat:repeat-x;background-position:top left;background-size:40px 20px;}\nالتصريح background-size لا يغير أبعاد div بذاته.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يغير حجم الخلفية.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-070",
+          "lesson": 3,
+          "question": "section{background:linear-gradient(to right,red,blue);} article{background:radial-gradient(circle,red,blue);}\nتدرج section يتجه نحو اليمين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: to right.",
+          "bookPages": "169-170"
+        },
+        {
+          "id": "css-tf-3-071",
+          "lesson": 3,
+          "question": "p{background: gray url(\"pic.png\") no-repeat bottom right;}\npic.png يحدد صورة عنصر img مستقل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي خلفية p.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-072",
+          "lesson": 3,
+          "question": "img{float:left;} p.next{clear:both;}\nfloat:left تمنع التفاف أي نص بجانب الصورة العائمة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يسمح التعويم بالتفاف النص حول الصورة، ويمكن استخدام clear لمنع المجاورة.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-073",
+          "lesson": 3,
+          "question": "a:link{color:blue;} a:visited{color:purple;} a:hover{color:red;} input:focus{background-color:yellow;}\nالتركيز على input لا يمكن أن يغير الخلفية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصفراء تطبق عليه.",
+          "bookPages": "177-178"
+        },
+        {
+          "id": "css-tf-3-074",
+          "lesson": 3,
+          "question": "عنصران متداخلان في سياق تراص واحد: A position:absolute;z-index:5 وB position:absolute;z-index:2؛ وعنصر C visibility:hidden.\nB يظهر فوق A لأن 2 أصغر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الأكبر فوق الأصغر في هذا السياق.",
+          "bookPages": "174-176"
+        },
+        {
+          "id": "css-tf-3-075",
+          "lesson": 3,
+          "question": "div{background-image:url(\"logo.png\"),linear-gradient(to bottom,white,gray);background-repeat:no-repeat;}\nالخلفية تتضمن طبقتين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الفاصلة تفصل الطبقات.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-076",
+          "lesson": 3,
+          "question": "p{background: gray url(\"pic.png\") no-repeat bottom right;}\nلا يمكن ظهور gray في أي منطقة غير مغطاة بصورة الخلفية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تظهر طبقة اللون خلف الصورة.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-077",
+          "lesson": 3,
+          "question": "@media screen and (max-width:600px){p{color:red;}} @media print{p{color:black;}}\nعند 600px تمامًا لا تطابق قاعدة max-width.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الحد شامل.",
+          "bookPages": "178-179"
+        },
+        {
+          "id": "css-tf-3-078",
+          "lesson": 3,
+          "question": "@media screen and (max-width:600px){p{color:red;}} @media print{p{color:black;}}\nقاعدتا الوسائط تعدلان ملف HTML الأصلي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تغيران طريقة العرض.",
+          "bookPages": "178-179"
+        },
+        {
+          "id": "css-tf-3-079",
+          "lesson": 3,
+          "question": "section{background:linear-gradient(to right,red,blue);} article{background:radial-gradient(circle,red,blue);}\ncircle تحدد زاوية الدوران بـ 360deg.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحدد شكل التدرج الشعاعي.",
+          "bookPages": "169-170"
+        },
+        {
+          "id": "css-tf-3-080",
+          "lesson": 3,
+          "question": "عنصران متداخلان في سياق تراص واحد: A position:absolute;z-index:5 وB position:absolute;z-index:2؛ وعنصر C visibility:hidden.\nA يظهر فوق B عند التداخل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: z-index أكبر.",
+          "bookPages": "174-176"
+        },
+        {
+          "id": "css-tf-3-081",
+          "lesson": 3,
+          "question": "section{background:linear-gradient(to right,red,blue);} article{background:radial-gradient(circle,red,blue);}\nتغيير ألوان التدرج يبدل نوع العنصر HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يغير الخلفية فقط.",
+          "bookPages": "169-170"
+        },
+        {
+          "id": "css-tf-3-082",
+          "lesson": 3,
+          "question": "الحاوية position:relative؛ العنصر A داخله position:absolute;top:20px;left:40px؛ العنصر B position:relative;top:10px;\nA يتموضع بالنسبة إلى الحاوية المتموضعة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هي المرجع الأقرب.",
+          "bookPages": "173-174"
+        },
+        {
+          "id": "css-tf-3-083",
+          "lesson": 3,
+          "question": "img{float:left;} p.next{clear:both;}\nclear:both تجعل الفقرة نصف شفافة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تضبط مكانها بالنسبة للعوامات.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-084",
+          "lesson": 3,
+          "question": "img{float:left;} p.next{clear:both;}\nالفقرة next تبدأ أسفل العوامات السابقة عند الحاجة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: clear يمنع مجاورتها.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-085",
+          "lesson": 3,
+          "question": "div{background-image:url(\"tile.png\");background-repeat:repeat-x;background-position:top left;background-size:40px 20px;}\nتكرر الصورة أفقيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: repeat-x.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-086",
+          "lesson": 3,
+          "question": "a:link{color:blue;} a:visited{color:purple;} a:hover{color:red;} input:focus{background-color:yellow;}\nالرابط غير المزور يطابق :link.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: هذه حالته المعتادة.",
+          "bookPages": "177-178"
+        },
+        {
+          "id": "css-tf-3-087",
+          "lesson": 3,
+          "question": "img{float:left;} p.next{clear:both;}\nfloat:left يطابق position:fixed عند التمرير.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يثبّت الصورة بإطار العرض.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-088",
+          "lesson": 3,
+          "question": "a:link{color:blue;} a:visited{color:purple;} a:hover{color:red;} input:focus{background-color:yellow;}\n:visited تطابق حقل input عند التركيز.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي للروابط المزارة.",
+          "bookPages": "177-178"
+        },
+        {
+          "id": "css-tf-3-089",
+          "lesson": 3,
+          "question": "section{background:linear-gradient(to right,red,blue);} article{background:radial-gradient(circle,red,blue);}\nكلاهما تدرج مولّد لا يتطلب ملف صورة خارجيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: دوال CSS.",
+          "bookPages": "169-170"
+        },
+        {
+          "id": "css-tf-3-090",
+          "lesson": 3,
+          "question": "div{width:500px;max-width:300px;min-height:100px;height:60px;opacity:0.5;}\nالعرض المستخدم يقيد عند 300px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: max-width تقيد width.",
+          "bookPages": "173"
+        },
+        {
+          "id": "css-tf-3-091",
+          "lesson": 3,
+          "question": "عنصران متداخلان في سياق تراص واحد: A position:absolute;z-index:5 وB position:absolute;z-index:2؛ وعنصر C visibility:hidden.\nC يبقى له حيز في التخطيط المعتاد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: visibility:hidden تخفي دون إزالة الصندوق.",
+          "bookPages": "174-176"
+        },
+        {
+          "id": "css-tf-3-092",
+          "lesson": 3,
+          "question": "h1{display:inline;} span{display:block;} p{display:none;} a{cursor:pointer;}\ncursor:pointer يشغل الرابط تلقائيًا عند مرور المؤشر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يغير شكل المؤشر فقط.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-093",
+          "lesson": 3,
+          "question": "div{background-image:url(\"logo.png\"),linear-gradient(to bottom,white,gray);background-repeat:no-repeat;}\nلا يمكن استخدام صورة وتدرج ضمن خلفية واحدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يمكن استخدامهما معًا.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-094",
+          "lesson": 3,
+          "question": "div{background-image:url(\"logo.png\"),linear-gradient(to bottom,white,gray);background-repeat:no-repeat;}\nno-repeat تعني حذف طبقة التدرج.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحدد التكرار لا وجود الطبقات.",
+          "bookPages": "170"
+        },
+        {
+          "id": "css-tf-3-095",
+          "lesson": 3,
+          "question": "h1{display:inline;} span{display:block;} p{display:none;} a{cursor:pointer;}\np لا يولد صندوق عرض.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: display:none.",
+          "bookPages": "175-176"
+        },
+        {
+          "id": "css-tf-3-096",
+          "lesson": 3,
+          "question": "@media screen and (max-width:600px){p{color:red;}} @media print{p{color:black;}}\nعند الطباعة تطابق قاعدة الأسود نوع الوسيط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: print للطباعة.",
+          "bookPages": "178-179"
+        },
+        {
+          "id": "css-tf-3-097",
+          "lesson": 3,
+          "question": "عنصران متداخلان في سياق تراص واحد: A position:absolute;z-index:5 وB position:absolute;z-index:2؛ وعنصر C visibility:hidden.\nz-index يحدد شفافية A بنسبة 5%.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو ترتيب التراص.",
+          "bookPages": "174-176"
+        },
+        {
+          "id": "css-tf-3-098",
+          "lesson": 3,
+          "question": "p{background: gray url(\"pic.png\") no-repeat bottom right;}\nالصورة تتكرر على المحورين.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: no-repeat تمنع التكرار.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-099",
+          "lesson": 3,
+          "question": "p{background: gray url(\"pic.png\") no-repeat bottom right;}\nتتموضع الصورة أسفل اليمين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: bottom right.",
+          "bookPages": "168-169"
+        },
+        {
+          "id": "css-tf-3-100",
+          "lesson": 3,
+          "question": "div{width:100px;transition:width 2s,transform 1s;} div:hover{width:200px;transform:translateX(30px) scaleY(2);}\ntranslateX تطلب إزاحة أفقية 30px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تحويل المحور X.",
+          "bookPages": "180-181"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "توظيف خصائص CSS3 لمعالجة القوائم والجداول",
+      "questions": [
+        {
+          "id": "css-tf-4-001",
+          "lesson": 4,
+          "question": "يمكن تمييز رابط الصفحة الحالية بفئة active.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تعرف الفئة في HTML وCSS.",
+          "bookPages": "190"
+        },
+        {
+          "id": "css-tf-4-002",
+          "lesson": 4,
+          "question": "display:inline يمكن أن يساعد على عرض عناصر القائمة أفقيًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحول عرضها إلى سطري.",
+          "bookPages": "191"
+        },
+        {
+          "id": "css-tf-4-003",
+          "lesson": 4,
+          "question": "column-count تحدد عدد أعمدة تدفق النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم في التخطيط متعدد الأعمدة.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-004",
+          "lesson": 4,
+          "question": "list-style-image تسمح باستخدام صورة كعلامة قائمة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقبل url.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-005",
+          "lesson": 4,
+          "question": "column-rule تضبط خط الفصل بين الأعمدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: اختصار لسمكه ونمطه ولونه.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-006",
+          "lesson": 4,
+          "question": "يمكن إدراج أيقونات خارجية بواسطة مكتبة أنماط مرتبطة بالصفحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يوضح الدرس ربط Font Awesome.",
+          "bookPages": "188"
+        },
+        {
+          "id": "css-tf-4-007",
+          "lesson": 4,
+          "question": "list-style-type:none تعرض علامة مربعة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تزيل علامة القائمة.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-008",
+          "lesson": 4,
+          "question": "فجوات Grid هي المسافات بين المسارات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحدد تباعد الصفوف والأعمدة.",
+          "bookPages": "197"
+        },
+        {
+          "id": "css-tf-4-009",
+          "lesson": 4,
+          "question": "شريط التنقل العمودي يعني عرض جميع الروابط في السطر نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تظهر الروابط عموديًا.",
+          "bookPages": "189"
+        },
+        {
+          "id": "css-tf-4-010",
+          "lesson": 4,
+          "question": "caption-side يحدد عدد صفوف الجدول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يضبط موضع العنوان.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-011",
+          "lesson": 4,
+          "question": "list-style-type تحدد شكل علامة عنصر القائمة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل square أو decimal.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-012",
+          "lesson": 4,
+          "question": "border-collapse:collapse يدمج الحدود المتجاورة للجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: ينشئ نموذج حدود مدمجة.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-013",
+          "lesson": 4,
+          "question": "column-gap يحدد لون الفاصل بين الأعمدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يحدد مسافة الفجوة.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-014",
+          "lesson": 4,
+          "question": "Grid Layout يتطلب استخدام table لبناء كل تخطيط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يعمل عبر CSS Grid على عناصر HTML.",
+          "bookPages": "196"
+        },
+        {
+          "id": "css-tf-4-015",
+          "lesson": 4,
+          "question": "list-style-position يحدد لون خلفية القائمة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يضبط موضع العلامة.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-016",
+          "lesson": 4,
+          "question": "inside تجعل العلامة جزءًا من الصندوق السطري لمحتوى عنصر القائمة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تغير موضع العلامة بالنسبة للمحتوى.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-017",
+          "lesson": 4,
+          "question": "caption-side:bottom يضع عنوان الجدول أسفله.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: قيمة مناسبة للعنوان.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-018",
+          "lesson": 4,
+          "question": "lower-alpha تعرض علامات بالأرقام العشرية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعرض حروفًا صغيرة.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-019",
+          "lesson": 4,
+          "question": "table-layout ترتبط بخوارزمية توزيع عرض أعمدة الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد auto أو fixed.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-020",
+          "lesson": 4,
+          "question": "display:block على روابط التنقل يجعل نطاق صندوقها ككتلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن أن يشغل العرض المتاح.",
+          "bookPages": "191"
+        },
+        {
+          "id": "css-tf-4-021",
+          "lesson": 4,
+          "question": "خطوط Grid لا تستخدم لتحديد بداية ونهاية موضع عنصر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن وضع العناصر بخطوط الشبكة.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-022",
+          "lesson": 4,
+          "question": "column-rule-width تحدد سمك الفاصل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تختلف عن عرض العمود.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-023",
+          "lesson": 4,
+          "question": "دمج حدود الخلايا يحذف عناصر td من HTML.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يغير طريقة رسم الحدود فقط.",
+          "bookPages": "193"
+        },
+        {
+          "id": "css-tf-4-024",
+          "lesson": 4,
+          "question": "class الخاصة بالأيقونة تُنشئ رمز المكتبة حتى إذا لم تحمل مواردها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعتمد على تنسيق وموارد المكتبة.",
+          "bookPages": "187-188"
+        },
+        {
+          "id": "css-tf-4-025",
+          "lesson": 4,
+          "question": ".active و:active محددان يؤديان المعنى نفسه.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأولى فئة والثانية حالة التفعيل.",
+          "bookPages": "190"
+        },
+        {
+          "id": "css-tf-4-026",
+          "lesson": 4,
+          "question": "border-spacing تحدد سمك خط حدود الخلية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد تباعد الحدود في النموذج المنفصل.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-027",
+          "lesson": 4,
+          "question": "columns يمكنها ضبط عدد الأعمدة فقط ولا تقبل العرض.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: اختصار للعدد والعرض.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-028",
+          "lesson": 4,
+          "question": "display:grid ينشئ حاوية شبكة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يستخدم CSS Grid.",
+          "bookPages": "196"
+        },
+        {
+          "id": "css-tf-4-029",
+          "lesson": 4,
+          "question": "خطوط الأعمدة هي الخطوط الأفقية في الشبكة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأعمدة رأسية.",
+          "bookPages": "196"
+        },
+        {
+          "id": "css-tf-4-030",
+          "lesson": 4,
+          "question": "list-style shorthand لا تستطيع الجمع بين النوع والموضع والصورة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تجمع الخصائص الثلاث.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-031",
+          "lesson": 4,
+          "question": "circle علامة دائرية مجوفة في قوائم CSS المعتادة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تختلف عن disc الممتلئة.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-032",
+          "lesson": 4,
+          "question": "upper-roman تعرض علامات أرقام رومانية كبيرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: I وII وIII.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-033",
+          "lesson": 4,
+          "question": "CSS Grid تمنع تخطيط الموقع الذي يتضمن header وfooter معًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن توزيع الرأس والتذييل ومحتوى الصفحة في شبكة CSS.",
+          "bookPages": "196"
+        },
+        {
+          "id": "css-tf-4-034",
+          "lesson": 4,
+          "question": "يمكن تعديل خلفية روابط التنقل عند hover.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: حالة المرور قابلة للتنسيق.",
+          "bookPages": "189"
+        },
+        {
+          "id": "css-tf-4-035",
+          "lesson": 4,
+          "question": "يمكن تحديد فجوات الصفوف والأعمدة بقيم مستقلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل row-gap وcolumn-gap.",
+          "bookPages": "197"
+        },
+        {
+          "id": "css-tf-4-036",
+          "lesson": 4,
+          "question": "column-span:all يمكن أن يمد عنوانًا عبر الأعمدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمد العنصر عبر الأعمدة.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-037",
+          "lesson": 4,
+          "question": "empty-cells:hide تحذف بيانات الجدول كله.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تؤثر في عرض خلايا فارغة في نموذج الحدود المنفصلة.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-038",
+          "lesson": 4,
+          "question": "grid-template-rows تحدد مسارات الأعمدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد الصفوف.",
+          "bookPages": "197"
+        },
+        {
+          "id": "css-tf-4-039",
+          "lesson": 4,
+          "question": "column-rule-color تحدد لون نص جميع الأعمدة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد لون الفاصل فقط.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-040",
+          "lesson": 4,
+          "question": "column-fill ترتبط بكيفية توزيع المحتوى بين الأعمدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل ملء متوازن.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-041",
+          "lesson": 4,
+          "question": "الحاوية .grid{display:grid;grid-template-columns:100px 200px 100px;grid-template-rows:50px 80px;gap:10px;}\nالفجوات الأفقية ثلاثة بمجموع 30px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: بين ثلاثة أعمدة فجوتان.",
+          "bookPages": "196-197"
+        },
+        {
+          "id": "css-tf-4-042",
+          "lesson": 4,
+          "question": "nav ul{list-style:none;} nav li{display:inline;} nav a{color:blue;}\nاستبدال inline بـ block يجعل عناصر li كتلًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يتغير نمط العرض.",
+          "bookPages": "189-191"
+        },
+        {
+          "id": "css-tf-4-043",
+          "lesson": 4,
+          "question": "حاوية Grid بعرض داخلي 320px: grid-template-columns:repeat(3,1fr);column-gap:10px;row-gap:5px؛ دون قيود محتوى إضافية.\nعرض كل عمود 320px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: توزع المساحة الباقية.",
+          "bookPages": "196-199"
+        },
+        {
+          "id": "css-tf-4-044",
+          "lesson": 4,
+          "question": "حاوية grid فيها 3 أعمدة متساوية و3 صفوف صريحة. عنصر A{grid-column:1 / 3;grid-row:1 / 2;}\nA يشغل ثلاثة أعمدة كاملة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الخط الثالث نهاية العمود الثاني.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-045",
+          "lesson": 4,
+          "question": "جدول عرضه 400px، table-layout:fixed؛ أول صف يحتوي خليتين وكل واحدة بدون عرض معين، ولا توجد قيود إضافية؛ border-collapse:collapse.\nتحديد عرض مناسب للجدول مهم لعمل fixed.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: العرض معلوم هنا.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-046",
+          "lesson": 4,
+          "question": "حاوية Grid بعرض داخلي 320px: grid-template-columns:repeat(3,1fr);column-gap:10px;row-gap:5px؛ دون قيود محتوى إضافية.\nعرض كل مسار 100px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: (320-20)÷3.",
+          "bookPages": "196-199"
+        },
+        {
+          "id": "css-tf-4-047",
+          "lesson": 4,
+          "question": "nav ul{list-style:none;} nav li{display:inline;} nav a{color:blue;}\nعناصر li تصبح عمودية حتمًا بسبب inline.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: inline يسمح بتتابعها سطريًا.",
+          "bookPages": "189-191"
+        },
+        {
+          "id": "css-tf-4-048",
+          "lesson": 4,
+          "question": "table{border-collapse:collapse;} td,th{border:2px solid black;padding:5px;}\nحذف border-collapse يزيل كل حدود الخلايا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تبقى الحدود المعرفة وقد تصبح منفصلة.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-049",
+          "lesson": 4,
+          "question": "nav ul{list-style:none;} nav li{display:inline;} nav a{color:blue;}\nعلامات القائمة تُخفى وفق القاعدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: list-style:none.",
+          "bookPages": "189-191"
+        },
+        {
+          "id": "css-tf-4-050",
+          "lesson": 4,
+          "question": "article{column-count:2;column-gap:30px;} h2{column-span:all;}؛ عنوان h2 داخل article.\nيطلب عنوان h2 الامتداد عبر العمودين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: column-span:all.",
+          "bookPages": "194-195"
+        },
+        {
+          "id": "css-tf-4-051",
+          "lesson": 4,
+          "question": "table{border-collapse:separate;border-spacing:12px 4px;caption-side:bottom;empty-cells:hide;}\nالتباعد الرأسي 12px أيضًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الثانية 4px.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-052",
+          "lesson": 4,
+          "question": "article{column-count:3;column-gap:20px;column-rule:2px solid red;}\n20px سماكة خط الفصل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: 20px فجوة؛ السماكة 2px.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-053",
+          "lesson": 4,
+          "question": "ol{list-style-type:upper-roman;} ul{list-style-type:square;} وفي الصفحة ثلاث li داخل كل قائمة.\nCSS تغير العلامات دون تغيير عدد عناصر القائمتين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يبقى المحتوى.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-054",
+          "lesson": 4,
+          "question": "جدول عرضه 400px، table-layout:fixed؛ أول صف يحتوي خليتين وكل واحدة بدون عرض معين، ولا توجد قيود إضافية؛ border-collapse:collapse.\nالخوارزمية الثابتة لا تعتمد على محتوى كل الصفوف لتحديد عرض الأعمدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تستخدم العرض والصف الأول وتعريفات الأعمدة.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-055",
+          "lesson": 4,
+          "question": "ul{list-style:square inside url(\"bullet.png\");}\nurl(\"bullet.png\") يضيف الصورة كخلفية لكامل ul.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هي علامة القائمة.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-056",
+          "lesson": 4,
+          "question": "حاوية Grid بعرض داخلي 320px: grid-template-columns:repeat(3,1fr);column-gap:10px;row-gap:5px؛ دون قيود محتوى إضافية.\nيمكن وضع عنصر على خطي بداية ونهاية ليمتد عبر أكثر من عمود.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: grid-column تحدد نطاقًا.",
+          "bookPages": "196-199"
+        },
+        {
+          "id": "css-tf-4-057",
+          "lesson": 4,
+          "question": "جدول عرضه 400px، table-layout:fixed؛ أول صف يحتوي خليتين وكل واحدة بدون عرض معين، ولا توجد قيود إضافية؛ border-collapse:collapse.\nخلية بنص طويل في صف تالٍ تفرض دائمًا توسيع عمودها تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: قد يتجاوز المحتوى عرضه.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-058",
+          "lesson": 4,
+          "question": "article{column-count:2;column-gap:30px;} h2{column-span:all;}؛ عنوان h2 داخل article.\ncolumn-span:all يزيد عدد الأعمدة إلى أربعة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يغير column-count.",
+          "bookPages": "194-195"
+        },
+        {
+          "id": "css-tf-4-059",
+          "lesson": 4,
+          "question": "<ul><li><a class=\"active\" href=\"index.html\">الرئيسية</a></li><li><a href=\"about.html\">عنّا</a></li></ul>؛ CSS: .active{background:green;} a:hover{color:red;}\nعند مرور المؤشر على عنّا يمكن تطبيق الأحمر على النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: a:hover.",
+          "bookPages": "187-190"
+        },
+        {
+          "id": "css-tf-4-060",
+          "lesson": 4,
+          "question": "حاوية grid فيها 3 أعمدة متساوية و3 صفوف صريحة. عنصر A{grid-column:1 / 3;grid-row:1 / 2;}\nالخطوط ليست هي عدد الخلايا المشغولة؛ الفرق 3-1 يحدد الامتداد هنا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: شبكة ثلاثة أعمدة لها أربعة خطوط.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-061",
+          "lesson": 4,
+          "question": "table{border-collapse:separate;border-spacing:12px 4px;caption-side:bottom;empty-cells:hide;}\nعنوان caption يظهر أسفل الجدول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: caption-side:bottom.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-062",
+          "lesson": 4,
+          "question": "nav ul{list-style:none;} nav li{display:inline;} nav a{color:blue;}\nروابط nav يطبق عليها اللون الأزرق ما لم توجد قاعدة أعلى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: محدد nav a.",
+          "bookPages": "189-191"
+        },
+        {
+          "id": "css-tf-4-063",
+          "lesson": 4,
+          "question": "table{border-collapse:collapse;} td,th{border:2px solid black;padding:5px;}\nزيادة padding لا تؤثر في المسافة بين محتوى الخلية وحدودها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الحشو يزيد المسافة الداخلية بين محتوى الخلية وحدودها.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-064",
+          "lesson": 4,
+          "question": "حاوية grid فيها 3 أعمدة متساوية و3 صفوف صريحة. عنصر A{grid-column:1 / 3;grid-row:1 / 2;}\nA يشغل صفًا واحدًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: من الخط 1 إلى 2.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-065",
+          "lesson": 4,
+          "question": "حاوية grid فيها 3 أعمدة متساوية و3 صفوف صريحة. عنصر A{grid-column:1 / 3;grid-row:1 / 2;}\nتغيير grid-column إلى 2 / 4 يجعل A في العمود الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يبدأ من الخط 2.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-066",
+          "lesson": 4,
+          "question": "حاوية Grid بعرض داخلي 320px: grid-template-columns:repeat(3,1fr);column-gap:10px;row-gap:5px؛ دون قيود محتوى إضافية.\nالفجوتان الأفقيتان تستهلكان 20px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 2×10.",
+          "bookPages": "196-199"
+        },
+        {
+          "id": "css-tf-4-067",
+          "lesson": 4,
+          "question": "الحاوية .grid{display:grid;grid-template-columns:100px 200px 100px;grid-template-rows:50px 80px;gap:10px;}\nالمجموع الرأسي للصفين والفجوة 140px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 50+80+10.",
+          "bookPages": "196-197"
+        },
+        {
+          "id": "css-tf-4-068",
+          "lesson": 4,
+          "question": "الحاوية .grid{display:grid;grid-template-columns:100px 200px 100px;grid-template-rows:50px 80px;gap:10px;}\nيوجد ثلاثة صفوف صريحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: قيمتان للصفوف.",
+          "bookPages": "196-197"
+        },
+        {
+          "id": "css-tf-4-069",
+          "lesson": 4,
+          "question": "ul{list-style:square inside url(\"bullet.png\");}\nإذا حملت الصورة بنجاح تستخدم علامة صورة بدل الشكل square.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: الصورة تأخذ الأولوية.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-070",
+          "lesson": 4,
+          "question": "article{column-count:2;column-gap:30px;} h2{column-span:all;}؛ عنوان h2 داخل article.\ncolumn-gap:30px تجعل كل عمود بعرض 30px.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحدد الفراغ بين الأعمدة.",
+          "bookPages": "194-195"
+        },
+        {
+          "id": "css-tf-4-071",
+          "lesson": 4,
+          "question": "ul{list-style:square inside url(\"bullet.png\");}\nsquare بديل مناسب عند تعذر صورة العلامة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: list-style-type يستخدم بديلًا.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-072",
+          "lesson": 4,
+          "question": "table{border-collapse:collapse;} td,th{border:2px solid black;padding:5px;}\npadding:5px يحدد المسافة خارج حدود الخلايا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: هو حشو داخلي.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-073",
+          "lesson": 4,
+          "question": "nav ul{list-style:none;} nav li{display:inline;} nav a{color:blue;}\nروابط خارج nav تطابق nav a كذلك.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يجب أن تكون منحدرة من nav.",
+          "bookPages": "189-191"
+        },
+        {
+          "id": "css-tf-4-074",
+          "lesson": 4,
+          "question": "article{column-count:2;column-gap:30px;} h2{column-span:all;}؛ عنوان h2 داخل article.\nيمكن أن يستمر تدفق النص في أعمدة بعد العنوان.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: العنوان الفاصل لا يلغي التخطيط.",
+          "bookPages": "194-195"
+        },
+        {
+          "id": "css-tf-4-075",
+          "lesson": 4,
+          "question": "<ul><li><a class=\"active\" href=\"index.html\">الرئيسية</a></li><li><a href=\"about.html\">عنّا</a></li></ul>؛ CSS: .active{background:green;} a:hover{color:red;}\nactive هنا لا تظهر إلا لحظة الضغط على الرابط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الفئة مستقلة عن :active.",
+          "bookPages": "187-190"
+        },
+        {
+          "id": "css-tf-4-076",
+          "lesson": 4,
+          "question": "حاوية Grid بعرض داخلي 320px: grid-template-columns:repeat(3,1fr);column-gap:10px;row-gap:5px؛ دون قيود محتوى إضافية.\nrow-gap:5px تقلل عرض الأعمدة بمقدار 5px لكل عمود.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: فجوة الصفوف رأسية.",
+          "bookPages": "196-199"
+        },
+        {
+          "id": "css-tf-4-077",
+          "lesson": 4,
+          "question": "ol{list-style-type:upper-roman;} ul{list-style-type:square;} وفي الصفحة ثلاث li داخل كل قائمة.\nعلامات ul أرقام رومانية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: مربعات.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-078",
+          "lesson": 4,
+          "question": "حاوية grid فيها 3 أعمدة متساوية و3 صفوف صريحة. عنصر A{grid-column:1 / 3;grid-row:1 / 2;}\nA يمتد عبر عمودين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: من الخط 1 إلى 3.",
+          "bookPages": "197-199"
+        },
+        {
+          "id": "css-tf-4-079",
+          "lesson": 4,
+          "question": "table{border-collapse:separate;border-spacing:12px 4px;caption-side:bottom;empty-cells:hide;}\nborder-spacing تعمل بالطريقة نفسها عند تغيير النموذج إلى collapse.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا تعمل لتباعد الحدود المدمجة.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-080",
+          "lesson": 4,
+          "question": "جدول عرضه 400px، table-layout:fixed؛ أول صف يحتوي خليتين وكل واحدة بدون عرض معين، ولا توجد قيود إضافية؛ border-collapse:collapse.\nborder-collapse:collapse تفرض دائمًا خوارزمية table-layout:fixed.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: دمج الحدود وخوارزمية عرض الأعمدة خاصيتان مستقلتان.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-081",
+          "lesson": 4,
+          "question": "table{border-collapse:collapse;} td,th{border:2px solid black;padding:5px;}\nتندمج حدود الخلايا المتجاورة وفق نموذج collapse.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: رسم حدود مشتركة.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-082",
+          "lesson": 4,
+          "question": "ol{list-style-type:upper-roman;} ul{list-style-type:square;} وفي الصفحة ثلاث li داخل كل قائمة.\nlist-style-type:none تحذف عناصر li نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تزيل العلامات فقط.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-083",
+          "lesson": 4,
+          "question": "الحاوية .grid{display:grid;grid-template-columns:100px 200px 100px;grid-template-rows:50px 80px;gap:10px;}\nالمجموع الأفقي للمسارات والفجوات 420px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: 400+20.",
+          "bookPages": "196-197"
+        },
+        {
+          "id": "css-tf-4-084",
+          "lesson": 4,
+          "question": "<ul><li><a class=\"active\" href=\"index.html\">الرئيسية</a></li><li><a href=\"about.html\">عنّا</a></li></ul>؛ CSS: .active{background:green;} a:hover{color:red;}\nرابط الرئيسية يطابق .active أثناء بقائه يحمل الفئة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: المحدد يعتمد على class.",
+          "bookPages": "187-190"
+        },
+        {
+          "id": "css-tf-4-085",
+          "lesson": 4,
+          "question": "<ul><li><a class=\"active\" href=\"index.html\">الرئيسية</a></li><li><a href=\"about.html\">عنّا</a></li></ul>؛ CSS: .active{background:green;} a:hover{color:red;}\nلا يمكن نقل التمييز إلى رابط عنّا حتى إذا أسندت إليه الفئة active وحذفتها من الرئيسية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: محدد .active يطابق العنصر الذي يحمل الفئة؛ نقل الفئة ينقل التمييز.",
+          "bookPages": "187-190"
+        },
+        {
+          "id": "css-tf-4-086",
+          "lesson": 4,
+          "question": "article{column-count:3;column-gap:20px;column-rule:2px solid red;}\nتغيير column-gap إلى 10px يغير عدد الأعمدة المصرح به إلى 10.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يبقى العدد 3.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-087",
+          "lesson": 4,
+          "question": "table{border-collapse:collapse;} td,th{border:2px solid black;padding:5px;}\nتطبق الحدود على td وth معًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: محددان مفصولان بفاصلة.",
+          "bookPages": "192-193"
+        },
+        {
+          "id": "css-tf-4-088",
+          "lesson": 4,
+          "question": "الحاوية .grid{display:grid;grid-template-columns:100px 200px 100px;grid-template-rows:50px 80px;gap:10px;}\nيوجد ثلاثة مسارات أعمدة صريحة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: ثلاث قيم.",
+          "bookPages": "196-197"
+        },
+        {
+          "id": "css-tf-4-089",
+          "lesson": 4,
+          "question": "table{border-collapse:separate;border-spacing:12px 4px;caption-side:bottom;empty-cells:hide;}\nempty-cells:hide يحذف خلايا HTML من البنية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: يتحكم برسم الخلية الفارغة.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-090",
+          "lesson": 4,
+          "question": "article{column-count:3;column-gap:20px;column-rule:2px solid red;}\nتغيير column-rule-color وحدها يغير عرض كل عمود إلى قيمة اللون.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الخاصية تحدد لون الفاصل، لا عرض العمود.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-091",
+          "lesson": 4,
+          "question": "ol{list-style-type:upper-roman;} ul{list-style-type:square;} وفي الصفحة ثلاث li داخل كل قائمة.\nتغيير upper-roman إلى lower-alpha يبدل العلامات إلى a,b,c.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: يغير النوع.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-092",
+          "lesson": 4,
+          "question": "table{border-collapse:separate;border-spacing:12px 4px;caption-side:bottom;empty-cells:hide;}\nالتباعد الأفقي بين الحدود 12px.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الأولى أفقية.",
+          "bookPages": "192"
+        },
+        {
+          "id": "css-tf-4-093",
+          "lesson": 4,
+          "question": "ul{list-style:square inside url(\"bullet.png\");}\nلا يمكن كتابة خصائص النوع والموضع والصورة منفصلة بدل list-style المختصرة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الاختصار يجمعها.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-094",
+          "lesson": 4,
+          "question": "article{column-count:3;column-gap:20px;column-rule:2px solid red;}\nخط الفصل أحمر ومتصل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: solid red.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-095",
+          "lesson": 4,
+          "question": "<ul><li><a class=\"active\" href=\"index.html\">الرئيسية</a></li><li><a href=\"about.html\">عنّا</a></li></ul>؛ CSS: .active{background:green;} a:hover{color:red;}\nرابط عنّا يطابق .active لأن له href.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا يحمل الفئة.",
+          "bookPages": "187-190"
+        },
+        {
+          "id": "css-tf-4-096",
+          "lesson": 4,
+          "question": "article{column-count:2;column-gap:30px;} h2{column-span:all;}؛ عنوان h2 داخل article.\nإزالة h2 لا تلغي column-count في article.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القاعدة تبقى.",
+          "bookPages": "194-195"
+        },
+        {
+          "id": "css-tf-4-097",
+          "lesson": 4,
+          "question": "ul{list-style:square inside url(\"bullet.png\");}\ninside تعني موضع الصورة خارج صندوق المحتوى السطري.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تجعل العلامة داخله.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-098",
+          "lesson": 4,
+          "question": "article{column-count:3;column-gap:20px;column-rule:2px solid red;}\nيطلب تقسيم النص إلى ثلاثة أعمدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: column-count.",
+          "bookPages": "194"
+        },
+        {
+          "id": "css-tf-4-099",
+          "lesson": 4,
+          "question": "ol{list-style-type:upper-roman;} ul{list-style-type:square;} وفي الصفحة ثلاث li داخل كل قائمة.\nعلامات القائمة المرتبة تظهر عادة I وII وIII.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: upper-roman.",
+          "bookPages": "186"
+        },
+        {
+          "id": "css-tf-4-100",
+          "lesson": 4,
+          "question": "جدول عرضه 400px، table-layout:fixed؛ أول صف يحتوي خليتين وكل واحدة بدون عرض معين، ولا توجد قيود إضافية؛ border-collapse:collapse.\ntable-layout:fixed يعني أن الجدول ثابت عند تمرير الصفحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: لا علاقة له بـ position:fixed.",
+          "bookPages": "192-193"
+        }
+      ]
+    }
+  ]
+}

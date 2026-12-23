@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بطاقة التحكيم | لجنة الابتكار</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>لجنة الابتكار</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a> |
+      <a href="entries/A.html">بذرة</a> |
+      <a href="entries/B.html">ظلّ</a> |
+      <a href="entries/C.html">جسر</a> |
+      <a href="score.html" aria-current="page">بطاقة التحكيم</a> |
+      <a href="ranking.html">ترتيب اللجنة</a>
+    </nav>
+    <h1>بطاقة التحكيم</h1>
+  </header>
+  <hr>
+  <main>
+    <form method="get" action="ranking.html">
+      <fieldset>
+        <legend>تقييم مستقل بدرجات صحيحة</legend>
+        <p><label>الابتكار <select name="entry" required><option value="">اختر</option><option value="A">بذرة</option><option value="B">ظلّ</option><option value="C">جسر</option></select></label></p>
+        <p><label>الدليل من 10 <input name="proof" type="number" min="0" max="10" required></label></p>
+        <p><label>التنفيذ من 10 <input name="build" type="number" min="0" max="10" required></label></p>
+        <p><label>العرض من 5 <input name="talk" type="number" min="0" max="5" required></label></p>
+        <p><label>استشهد بمشاهدة واذكر أثرها في التقييم<br><textarea name="basis" rows="4" cols="28" minlength="20" required></textarea></label></p>
+      </fieldset>
+      <button type="submit">مقارنة بنتائج اللجنة</button> <button type="reset">إعادة الضبط</button>
+    </form>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

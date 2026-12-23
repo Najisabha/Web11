@@ -1,0 +1,4030 @@
+{
+  "subjectId": "javascript",
+  "subject": "JavaScript",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "أساسيات لغة جافا سكربت",
+      "questions": [
+        {
+          "id": "javascript-tf-1-001",
+          "lesson": 1,
+          "question": "JavaScript تضيف التفاعل إلى صفحات الويب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تتيح تنفيذ سلوك برمجي استجابة للمستخدم.",
+          "bookPages": "207"
+        },
+        {
+          "id": "javascript-tf-1-002",
+          "lesson": 1,
+          "question": "القيمة true قيمة منطقية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: نوعها Boolean.",
+          "bookPages": "216"
+        },
+        {
+          "id": "javascript-tf-1-003",
+          "lesson": 1,
+          "question": "alert تعرض رسالة في نافذة تنبيه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تظهر للمستخدم في حوار.",
+          "bookPages": "211-212"
+        },
+        {
+          "id": "javascript-tf-1-004",
+          "lesson": 1,
+          "question": "يجوز أن يبدأ اسم المتغير برقم عادي مثل 2name.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: لا يجوز بدء المعرّف برقم.",
+          "bookPages": "214"
+        },
+        {
+          "id": "javascript-tf-1-005",
+          "lesson": 1,
+          "question": "امتداد ملف JavaScript الخارجي هو .css.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: الامتداد المعتاد .js.",
+          "bookPages": "210"
+        },
+        {
+          "id": "javascript-tf-1-006",
+          "lesson": 1,
+          "question": "document.write تطبع في الكونسول فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تكتب في مستند الويب.",
+          "bookPages": "212"
+        },
+        {
+          "id": "javascript-tf-1-007",
+          "lesson": 1,
+          "question": "يمكن تضمين الشيفرة داخل عنصر script.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: script مخصص لتضمينها أو استدعائها.",
+          "bookPages": "209"
+        },
+        {
+          "id": "javascript-tf-1-008",
+          "lesson": 1,
+          "question": "console.log مفيدة لتتبع النتائج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تعرض القيم في كونسول المطور.",
+          "bookPages": "213"
+        },
+        {
+          "id": "javascript-tf-1-009",
+          "lesson": 1,
+          "question": "تعمل JavaScript في متصفحات الويب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يحتوي المتصفح محرك JavaScript.",
+          "bookPages": "208"
+        },
+        {
+          "id": "javascript-tf-1-010",
+          "lesson": 1,
+          "question": "JavaScript حساسة لحالة الأحرف في أسماء المتغيرات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: x وX معرفان مختلفان.",
+          "bookPages": "215"
+        },
+        {
+          "id": "javascript-tf-1-011",
+          "lesson": 1,
+          "question": "العامل % ينفذ عملية الضرب.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هو باقي القسمة.",
+          "bookPages": "218"
+        },
+        {
+          "id": "javascript-tf-1-012",
+          "lesson": 1,
+          "question": "/* تعليق */ صيغة لتعليق كتلي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن أن يغطي عدة أسطر.",
+          "bookPages": "214"
+        },
+        {
+          "id": "javascript-tf-1-013",
+          "lesson": 1,
+          "question": "التعليق المكتوب بعد // ينفذ مثل الأمر البرمجي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يهمل التعليق حتى نهاية السطر.",
+          "bookPages": "213"
+        },
+        {
+          "id": "javascript-tf-1-014",
+          "lesson": 1,
+          "question": "القيمة \"12\" المكتوبة بين اقتباسين من النوع Number.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: هي String.",
+          "bookPages": "216"
+        },
+        {
+          "id": "javascript-tf-1-015",
+          "lesson": 1,
+          "question": "JavaScript وHTML تؤديان الوظيفة نفسها تمامًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: HTML لغة ترميز وJavaScript لغة برمجة.",
+          "bookPages": "207"
+        },
+        {
+          "id": "javascript-tf-1-016",
+          "lesson": 1,
+          "question": "الأقواس يمكن أن تغير ترتيب تنفيذ العمليات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لها الأولوية في التجميع.",
+          "bookPages": "221"
+        },
+        {
+          "id": "javascript-tf-1-017",
+          "lesson": 1,
+          "question": "prompt ترجع القيمة الرقمية مباشرة إذا كتب المستخدم أرقامًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعيد نصًا عند الموافقة أو null عند الإلغاء.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-018",
+          "lesson": 1,
+          "question": "يمكن الإعلان عن متغير var ثم إسناد قيمة إليه لاحقًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الإعلان والإسناد قد ينفصلان.",
+          "bookPages": "217"
+        },
+        {
+          "id": "javascript-tf-1-019",
+          "lesson": 1,
+          "question": "x++ و++x تعيدان دائمًا القيمة نفسها قبل التحديث.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: البعدية تعيد القديمة والقبلية الجديدة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-020",
+          "lesson": 1,
+          "question": "الجمع باستخدام + قد يربط نصين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدث عملية دمج نصي.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-021",
+          "lesson": 1,
+          "question": "% تعيد ناتج القسمة الكامل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعيد الباقي.",
+          "bookPages": "218"
+        },
+        {
+          "id": "javascript-tf-1-022",
+          "lesson": 1,
+          "question": "&& بين شرطين منطقيين تكفيها صحة واحد منهما.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تتطلب صحة الاثنين.",
+          "bookPages": "220"
+        },
+        {
+          "id": "javascript-tf-1-023",
+          "lesson": 1,
+          "question": "ينبغي احتواء الشيفرة الخارجية على وسمي script دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: ملف js يحتوي الشيفرة دون وسوم HTML.",
+          "bookPages": "209"
+        },
+        {
+          "id": "javascript-tf-1-024",
+          "lesson": 1,
+          "question": "يمكن استدعاء ملف JS عبر src في script.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: src يحدد المسار.",
+          "bookPages": "209-210"
+        },
+        {
+          "id": "javascript-tf-1-025",
+          "lesson": 1,
+          "question": "my2Name اسم متغير صالح.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يسمح بالرقم بعد بدء الاسم بحرف.",
+          "bookPages": "215"
+        },
+        {
+          "id": "javascript-tf-1-026",
+          "lesson": 1,
+          "question": "!true نتيجتها true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: النفي يعكسها إلى false.",
+          "bookPages": "220"
+        },
+        {
+          "id": "javascript-tf-1-027",
+          "lesson": 1,
+          "question": "الكونسول لا يمكنه تنفيذ تعبير حسابي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن استخدامه للتجربة.",
+          "bookPages": "210"
+        },
+        {
+          "id": "javascript-tf-1-028",
+          "lesson": 1,
+          "question": "الكلمة المحجوزة if تصلح اسمًا لمتغير var.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: لا يجوز استخدام الكلمة المحجوزة هكذا.",
+          "bookPages": "214-215"
+        },
+        {
+          "id": "javascript-tf-1-029",
+          "lesson": 1,
+          "question": "كتابة قيمة عبر console.log لا تجعلها نصًا ظاهرًا داخل body.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تظهر في الكونسول.",
+          "bookPages": "213"
+        },
+        {
+          "id": "javascript-tf-1-030",
+          "lesson": 1,
+          "question": "!= تعني المساواة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعني عدم المساواة.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-031",
+          "lesson": 1,
+          "question": "يمكن كتابة JavaScript في محرر نصوص عادي.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا يتطلب محررًا خاصًا للتعلم.",
+          "bookPages": "208"
+        },
+        {
+          "id": "javascript-tf-1-032",
+          "lesson": 1,
+          "question": "كتابة True بدل true تعبر عن القيمة المنطقية المضمنة نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: القيمة المضمنة تكتب true بحروف صغيرة.",
+          "bookPages": "216"
+        },
+        {
+          "id": "javascript-tf-1-033",
+          "lesson": 1,
+          "question": "العامل / يمكن أن ينتج عددًا عشريًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل 5/2.",
+          "bookPages": "218"
+        },
+        {
+          "id": "javascript-tf-1-034",
+          "lesson": 1,
+          "question": "confirm ترجع false عند الإلغاء.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: ترجع قيمة منطقية.",
+          "bookPages": "223"
+        },
+        {
+          "id": "javascript-tf-1-035",
+          "lesson": 1,
+          "question": ">= تشمل حالة المساواة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: أكبر من أو يساوي.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-036",
+          "lesson": 1,
+          "question": "|| بين شرطين منطقيين تكون صحيحة إذا صح أحدهما على الأقل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: عملية أو.",
+          "bookPages": "220"
+        },
+        {
+          "id": "javascript-tf-1-037",
+          "lesson": 1,
+          "question": "My name اسم متغير واحد صالح.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يحتوي على فراغ.",
+          "bookPages": "215"
+        },
+        {
+          "id": "javascript-tf-1-038",
+          "lesson": 1,
+          "question": "يمكن استخدام علامات اقتباس مفردة أو مزدوجة لكتابة سلسلة نصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: كلاهما صالح مع إغلاق مطابق.",
+          "bookPages": "216"
+        },
+        {
+          "id": "javascript-tf-1-039",
+          "lesson": 1,
+          "question": "اسم _score صالح من حيث قواعد التسمية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الشرطة السفلية مسموحة في البداية.",
+          "bookPages": "214"
+        },
+        {
+          "id": "javascript-tf-1-040",
+          "lesson": 1,
+          "question": "= و== لهما الوظيفة نفسها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: = إسناد و== مقارنة.",
+          "bookPages": "218"
+        },
+        {
+          "id": "javascript-tf-1-041",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"35\";var b=\"6\";var sum=parseInt(a)+parseInt(b);\nتكون قيمة التعبير sum هي 41.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 41. parseInt تحوّل إلى أعداد صحيحة قبل الجمع.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-042",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=24/4*2;\nتكون قيمة التعبير x هي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 12. الضرب والقسمة في المرتبة نفسها ويجريان من اليسار إلى اليمين.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-043",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=(9-4)*2;\nتكون قيمة التعبير x هي 1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 10. الأقواس تغير الأولوية.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-044",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=6; var y=9;var z=x!=y;\nتكون قيمة التعبير z هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. عدم المساواة تعيد قيمة منطقية.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-045",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=3;var y=9;var z=(x>=5 || y>8);\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. يكفي تحقق شرط واحد.",
+          "bookPages": "219-220"
+        },
+        {
+          "id": "javascript-tf-1-046",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7;var y=x++ + ++x;var z=y*2;\nتكون قيمة التعبير [x,z] هي [9,30].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [9,32]. التقييم من اليسار مع زيادتين في x.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-047",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"18\";var b=\"4\";var x=a+b;\nتكون قيمة التعبير x هي 22.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"184\". مدخلات prompt النصية تحتاج تحويلًا قبل الجمع.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-048",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7; // x=8;\n x=x+1;\nتكون قيمة التعبير x هي 8.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 8. أمر السطر المعلق لا ينفذ.",
+          "bookPages": "213-214"
+        },
+        {
+          "id": "javascript-tf-1-049",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"22\";var b=7;var x=a-b;\nتكون قيمة التعبير x هي \"227\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 15. الطرح يحول النص العددي إلى رقم.",
+          "bookPages": "216-219"
+        },
+        {
+          "id": "javascript-tf-1-050",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8; var y=8;var z=x!=y;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. عدم المساواة تعيد قيمة منطقية.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-051",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=4;var y=9;var z=!(x<y);\nتكون قيمة التعبير z هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. النفي يعكس ناتج المقارنة.",
+          "bookPages": "220-221"
+        },
+        {
+          "id": "javascript-tf-1-052",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"9.9\";var b=\"3.2\";var x=parseInt(a)+parseInt(b);\nتكون قيمة التعبير x هي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 12. parseInt يقرأ الجزء الصحيح من النص العددي.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-053",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=4;var b=8;var s=\"قيمة \"+a+b;\nتكون قيمة التعبير s هي \"قيمة 48\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"قيمة 48\". الدمج يبدأ مع النص ويستمر من اليسار.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-054",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=5;var b=4;var z=(a+b)*2>a*b;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. تحسب التعبيرات الحسابية قبل المقارنة.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-055",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=12; var y=8; var z=x>=y;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. المقارنة تشمل المساواة.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-056",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=18/6*3;\nتكون قيمة التعبير x هي 1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 9. الضرب والقسمة في المرتبة نفسها ويجريان من اليسار إلى اليمين.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-057",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"12\";var b=\"8\";var sum=parseInt(a)+parseInt(b);\nتكون قيمة التعبير sum هي 20.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 20. parseInt تحوّل إلى أعداد صحيحة قبل الجمع.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-058",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"8.5\";var x=parseFloat(a)*2;\nتكون قيمة التعبير x هي 17.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 17. parseFloat يحفظ الجزء العشري.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-059",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=5;var y=x++ + 2;\nتكون قيمة التعبير [x,y] هي [6,7].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [6,7]. البعدية تعيد القيمة القديمة ثم تزيد المتغير.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-060",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=12+5*2;\nتكون قيمة التعبير x هي 34.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 22. الضرب قبل الجمع.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-061",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=9;var y=x-- - 2;\nتكون قيمة التعبير [x,y] هي [8,6].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [8,7]. النقصان البعدي يعيد القيمة القديمة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-062",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8;var y=--x + 2;\nتكون قيمة التعبير [x,y] هي [7,10].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [7,9]. النقصان القبلي يحدث قبل استخدام القيمة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-063",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=6;var b=3;var s=a+b+\" نقطة\";\nتكون قيمة التعبير s هي \"63 نقطة\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"9 نقطة\". ينفذ الجمع العددي أولًا قبل الدمج النصي.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-064",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=4;var y=2;var z=(x>=5 || y>8);\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. يكفي تحقق شرط واحد.",
+          "bookPages": "219-220"
+        },
+        {
+          "id": "javascript-tf-1-065",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=28%6+2;\nتكون قيمة التعبير x هي 4.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 6. باقي القسمة قبل الجمع.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-066",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=26;var b=7;var q=a/b;var r=a%b;\nتكون قيمة التعبير r هي 3.71.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 5. باقي قسمة 26 على 7 هو 5، وليس حاصل القسمة التقريبي.",
+          "bookPages": "218-219"
+        },
+        {
+          "id": "javascript-tf-1-067",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=3;var b=5;var s=\"قيمة \"+a+b;\nتكون قيمة التعبير s هي \"قيمة 35\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"قيمة 35\". الدمج يبدأ مع النص ويستمر من اليسار.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-068",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=13;var y=--x + 3;\nتكون قيمة التعبير [x,y] هي [12,16].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [12,15]. النقصان القبلي يحدث قبل استخدام القيمة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-069",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8; /* x=x*3; */ x=x-1;\nتكون قيمة التعبير x هي 23.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 7. التعليق الكتلي لا ينفذ.",
+          "bookPages": "213-214"
+        },
+        {
+          "id": "javascript-tf-1-070",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7;var y=1;var z=x>5 || y>5 && x<4;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. && أعلى أولوية من ||.",
+          "bookPages": "220-221"
+        },
+        {
+          "id": "javascript-tf-1-071",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8;var y=3;var z=!(x<y);\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. النفي يعكس ناتج المقارنة.",
+          "bookPages": "220-221"
+        },
+        {
+          "id": "javascript-tf-1-072",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=(14-6)*3;\nتكون قيمة التعبير x هي 24.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 24. الأقواس تغير الأولوية.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-073",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=15;var y=x/4;var z=y+1;\nتكون قيمة التعبير z هي 4.75.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 4.75. القسمة قد تحتفظ بجزء عشري.",
+          "bookPages": "216-218"
+        },
+        {
+          "id": "javascript-tf-1-074",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar score=5;var Score=12;score=score+2;\nتكون قيمة التعبير [score,Score] هي [7,12].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [7,12]. الأحرف الكبيرة والصغيرة تميز المعرفات.",
+          "bookPages": "214-217"
+        },
+        {
+          "id": "javascript-tf-1-075",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=4; // x=5;\n x=x+1;\nتكون قيمة التعبير x هي 6.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 5. أمر السطر المعلق لا ينفذ.",
+          "bookPages": "213-214"
+        },
+        {
+          "id": "javascript-tf-1-076",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7;var y=2;var z=(x>5 && y<3);\nتكون قيمة التعبير z هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. يلزم تحقق الشرطين.",
+          "bookPages": "219-220"
+        },
+        {
+          "id": "javascript-tf-1-077",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar score=4;var Score=9;score=score+2;\nتكون قيمة التعبير [score,Score] هي [6,9].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [6,9]. الأحرف الكبيرة والصغيرة تميز المعرفات.",
+          "bookPages": "214-217"
+        },
+        {
+          "id": "javascript-tf-1-078",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=17;var b=5;var q=a/b;var r=a%b;\nتكون قيمة التعبير r هي 3.4.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 2. الباقي ليس حاصل القسمة.",
+          "bookPages": "218-219"
+        },
+        {
+          "id": "javascript-tf-1-079",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=3;var b=8;var z=(a+b)*2>a*b;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. تحسب التعبيرات الحسابية قبل المقارنة.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-080",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"12\";var b=3;var x=a+b;\nتكون قيمة التعبير x هي \"123\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"123\". الجمع مع سلسلة يؤدي إلى الدمج.",
+          "bookPages": "216-219"
+        },
+        {
+          "id": "javascript-tf-1-081",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=9;var y=x/2;var z=y+1;\nتكون قيمة التعبير z هي 5.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 5.5. القسمة قد تحتفظ بجزء عشري.",
+          "bookPages": "216-218"
+        },
+        {
+          "id": "javascript-tf-1-082",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"21\";var b=\"3\";var x=a+b;\nتكون قيمة التعبير x هي 24.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"213\". مدخلات prompt النصية تحتاج تحويلًا قبل الجمع.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-083",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=4;var y=x++ + ++x;var z=y*3;\nتكون قيمة التعبير [x,z] هي [6,27].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [6,30]. التقييم من اليسار مع زيادتين في x.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-084",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=19%4+3;\nتكون قيمة التعبير x هي 6.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 6. باقي القسمة قبل الجمع.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-085",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"9\";a=3;var b=a+1;\nتكون قيمة التعبير b هي \"31\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 4. المتغير يقبل قيمة عددية بعد قيمة نصية.",
+          "bookPages": "216-217"
+        },
+        {
+          "id": "javascript-tf-1-086",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=15;var y=x-- - 5;\nتكون قيمة التعبير [x,y] هي [14,9].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [14,10]. النقصان البعدي يعيد القيمة القديمة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-087",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=11;var y=x++ + 3;\nتكون قيمة التعبير [x,y] هي [12,15].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [12,14]. البعدية تعيد القيمة القديمة ثم تزيد المتغير.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-088",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"8\";var b=5;var x=a+b;\nتكون قيمة التعبير x هي \"85\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"85\". الجمع مع سلسلة يؤدي إلى الدمج.",
+          "bookPages": "216-219"
+        },
+        {
+          "id": "javascript-tf-1-089",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=10;var y=++x * 4;\nتكون قيمة التعبير [x,y] هي [11,40].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [11,44]. القبلية تزيد ثم تعيد القيمة الجديدة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-090",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"15\";var b=4;var x=a-b;\nتكون قيمة التعبير x هي 11.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 11. الطرح يحول النص العددي إلى رقم.",
+          "bookPages": "216-219"
+        },
+        {
+          "id": "javascript-tf-1-091",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8+3*4;\nتكون قيمة التعبير x هي 20.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 20. الضرب قبل الجمع.",
+          "bookPages": "218-221"
+        },
+        {
+          "id": "javascript-tf-1-092",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=15;var b=4;var s=a+b+\" نقطة\";\nتكون قيمة التعبير s هي \"19 نقطة\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"19 نقطة\". ينفذ الجمع العددي أولًا قبل الدمج النصي.",
+          "bookPages": "219-221"
+        },
+        {
+          "id": "javascript-tf-1-093",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=10; /* x=x*4; */ x=x-1;\nتكون قيمة التعبير x هي 39.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 9. التعليق الكتلي لا ينفذ.",
+          "bookPages": "213-214"
+        },
+        {
+          "id": "javascript-tf-1-094",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=2;var y=9;var z=x>5 || y>5 && x<4;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. && أعلى أولوية من ||.",
+          "bookPages": "220-221"
+        },
+        {
+          "id": "javascript-tf-1-095",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"12.6\";var x=parseFloat(a)*4;\nتكون قيمة التعبير x هي 48.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 50.4. parseFloat يحفظ الجزء العشري.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-096",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"12.8\";var b=\"5.7\";var x=parseInt(a)+parseInt(b);\nتكون قيمة التعبير x هي 17.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 17. parseInt يقرأ الجزء الصحيح من النص العددي.",
+          "bookPages": "224-225"
+        },
+        {
+          "id": "javascript-tf-1-097",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=6;var y=++x * 3;\nتكون قيمة التعبير [x,y] هي [7,21].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [7,21]. القبلية تزيد ثم تعيد القيمة الجديدة.",
+          "bookPages": "222"
+        },
+        {
+          "id": "javascript-tf-1-098",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7; var y=7; var z=x>=y;\nتكون قيمة التعبير z هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. المقارنة تشمل المساواة.",
+          "bookPages": "219"
+        },
+        {
+          "id": "javascript-tf-1-099",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=12;var y=4;var z=(x>5 && y<3);\nتكون قيمة التعبير z هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. يلزم تحقق الشرطين.",
+          "bookPages": "219-220"
+        },
+        {
+          "id": "javascript-tf-1-100",
+          "lesson": 1,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"5\";a=2;var b=a+1;\nتكون قيمة التعبير b هي \"21\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 3. المتغير يقبل قيمة عددية بعد قيمة نصية.",
+          "bookPages": "216-217"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "استخدام الجمل الشرطية في لغة جافا سكريبت لبناء برنامج",
+      "questions": [
+        {
+          "id": "javascript-tf-2-001",
+          "lesson": 2,
+          "question": "يمكن كتابة else if دون if سابقة مرتبطة بها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحتاج سلسلة شرطية.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-002",
+          "lesson": 2,
+          "question": "المتوسط الحسابي لثلاث علامات هو مجموعها دون قسمة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: المجموع يقسم على ثلاثة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-003",
+          "lesson": 2,
+          "question": "switch تختار فرعًا بحسب قيمة تعبير.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقارن التعبير بقيم الحالات.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-004",
+          "lesson": 2,
+          "question": "else تحتاج عادة إلى كتابة شرط خاص بها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: else فرع الحالة الأخرى دون شرط مستقل.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-005",
+          "lesson": 2,
+          "question": "التعليمات المتسلسلة تنفذ عادة بالترتيب ما لم تغير جملة تحكم مسار التنفيذ.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: جمل التحكم تغير التدفق.",
+          "bookPages": "228"
+        },
+        {
+          "id": "javascript-tf-2-006",
+          "lesson": 2,
+          "question": "else if تسمح بفحص شروط أخرى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم لاختيار فرع من عدة فروع.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-007",
+          "lesson": 2,
+          "question": "if البسيطة تتطلب وجود else دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: else اختيارية.",
+          "bookPages": "229"
+        },
+        {
+          "id": "javascript-tf-2-008",
+          "lesson": 2,
+          "question": "الشرط x>50 يشمل x=50.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يلزم >= لشمول المساواة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-009",
+          "lesson": 2,
+          "question": "في if/else ينفذ عادة أحد الفرعين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: حسب نتيجة الاختبار.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-010",
+          "lesson": 2,
+          "question": "يمكن اختبار قيمة عددية بجملة if.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل age>18.",
+          "bookPages": "230"
+        },
+        {
+          "id": "javascript-tf-2-011",
+          "lesson": 2,
+          "question": "if تنفذ جسمها عند تحقق الشرط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: الشرط يتحكم في تنفيذ الكتلة.",
+          "bookPages": "229"
+        },
+        {
+          "id": "javascript-tf-2-012",
+          "lesson": 2,
+          "question": "باقي قسمة عدد صحيح موجب على عشرة يعطي خانة الآحاد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل 48%10=8.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-013",
+          "lesson": 2,
+          "question": "break تخرج من switch عند تنفيذها داخله دون حلقة متداخلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تنهي تنفيذ switch.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-014",
+          "lesson": 2,
+          "question": "default كلمة محجوزة لتعريف متغير رقمي.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تمثل الحالة الافتراضية في switch.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-015",
+          "lesson": 2,
+          "question": "case تحدد دائمًا حلقة تكرار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحدد حالة في switch.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-016",
+          "lesson": 2,
+          "question": "يمكن مقارنة باقي قسمة عدد على اثنين بالصفر لفحص الزوجية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هذا اختبار العدد الصحيح الزوجي.",
+          "bookPages": "229"
+        },
+        {
+          "id": "javascript-tf-2-017",
+          "lesson": 2,
+          "question": "يمكن استخدام x<50 للحكم بأن كل x ناجحة وفق حد 50.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هذا اختبار الرسوب.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-018",
+          "lesson": 2,
+          "question": "99%10 تساوي 0.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: باقي القسمة 9.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-019",
+          "lesson": 2,
+          "question": "تختبر شروط else if بحسب ترتيبها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يختار أول شرط متحقق.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-020",
+          "lesson": 2,
+          "question": "switch تقارن الأرقام والنصوص المتشابهة مع تحويل نوع تلقائي دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعتمد على مطابقة صارمة دون هذا التحويل.",
+          "bookPages": "235"
+        },
+        {
+          "id": "javascript-tf-2-021",
+          "lesson": 2,
+          "question": "فحص أكبر قيمة لثلاثة أعداد يمكن باستخدام مقارنات &&.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يلزم مقارنة المرشح بالعددين الآخرين.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-022",
+          "lesson": 2,
+          "question": "يمكن مقارنة النص المدخل باسم دولة معروف.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تدعم if المقارنة النصية.",
+          "bookPages": "233"
+        },
+        {
+          "id": "javascript-tf-2-023",
+          "lesson": 2,
+          "question": "يمكن استخدام switch لعدد كبير من الخيارات المحددة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يوفر فروع case متعددة.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-024",
+          "lesson": 2,
+          "question": "يمكن ترتيب فروع التقدير من الأعلى إلى الأدنى باستخدام else if.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمنع مطابقة تقدير أدنى قبل الأعلى.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-025",
+          "lesson": 2,
+          "question": "إذا كان الشرط age>18 فإن 19 تحقق الشرط.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: 19 أكبر من 18.",
+          "bookPages": "230"
+        },
+        {
+          "id": "javascript-tf-2-026",
+          "lesson": 2,
+          "question": "إذا تحقق شرط if فإن else التابعة لها تنفذ بعدها دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تتخطى else.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-027",
+          "lesson": 2,
+          "question": "يمكن استخدام سلاسل نصية كقيم case.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل أسماء الدول.",
+          "bookPages": "235"
+        },
+        {
+          "id": "javascript-tf-2-028",
+          "lesson": 2,
+          "question": "يمكن استخراج العشرات من عدد موجب ذي خانتين بقسمته على عشرة وإهمال الجزء العشري.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثال 48 يعطي 4.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-029",
+          "lesson": 2,
+          "question": "الأوامر بعد كتلة if البسيطة لا تنفذ إلا إذا كان شرطها صحيحًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الأوامر خارجها مستقلة عنها.",
+          "bookPages": "230"
+        },
+        {
+          "id": "javascript-tf-2-030",
+          "lesson": 2,
+          "question": "يجب أن تحتوي switch على default لكي تكون صحيحة نحويًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: default اختيارية.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-031",
+          "lesson": 2,
+          "question": "المقارنة x>=90 تعني أن x تساوي 90 فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تشمل القيم الأكبر كذلك.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-032",
+          "lesson": 2,
+          "question": "break داخل switch توقف البرنامج كله حتمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تخرج من switch ثم يستمر التنفيذ.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-033",
+          "lesson": 2,
+          "question": "يمكن وضع عدة أوامر داخل كتلة else.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تقبل كتلة من الأوامر.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-034",
+          "lesson": 2,
+          "question": "عدم وجود break قد يسمح بتنفيذ الحالة التالية بعد المطابقة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يستمر التدفق حتى break أو نهاية switch.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-035",
+          "lesson": 2,
+          "question": "الأقواس المعقوفة بعد if تعمل كشرط مقارنة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحدد كتلة الأوامر.",
+          "bookPages": "229"
+        },
+        {
+          "id": "javascript-tf-2-036",
+          "lesson": 2,
+          "question": "في سلسلة else if ينفذ كل فرع شرطه صحيح ولو تحقق الشرط الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: ينفذ أول فرع مطابق فقط.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-037",
+          "lesson": 2,
+          "question": "النصان \"Egypt\" و\"egypt\" متساويان في المقارنة النصية المعتادة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: حالة الأحرف مختلفة.",
+          "bookPages": "233"
+        },
+        {
+          "id": "javascript-tf-2-038",
+          "lesson": 2,
+          "question": "لشرط نجاح يشمل معدل 50 نستخدم >=50.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الحد الأدنى شامل.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-039",
+          "lesson": 2,
+          "question": "إذا كان العددان متساويين، فإن a>b تكون صحيحة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: المساواة لا تحقق >.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-040",
+          "lesson": 2,
+          "question": "يمكن لجمل الشرط منع تنفيذ أوامر لا تلائم المدخلات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تعتمد على تحقق الشرط.",
+          "bookPages": "228-229"
+        },
+        {
+          "id": "javascript-tf-2-041",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=95;var r=\"C\";if(x>=80){r=\"A\";}if(x>=90){r=\"B\";}\nتكون قيمة التعبير r هي \"B\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"B\". جملتا if مستقلتان وليستا سلسلة else if.",
+          "bookPages": "229-232"
+        },
+        {
+          "id": "javascript-tf-2-042",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar num=91;var a=num%10;var b=parseInt(num/10);\nتكون قيمة التعبير [a,b] هي [1,9].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [1,9]. الآحاد باقي القسمة والعشرات الجزء الصحيح.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-043",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=5;var b=5;var c=5;var r;if(a+b>c&&a+c>b&&b+c>a){r=\"صالح\";}else{r=\"غير صالح\";}\nتكون قيمة التعبير r هي \"صالح\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"صالح\". يجب تحقق الشروط الثلاثة.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-044",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=85;var r;if(n>=90){r=\"A\";}else if(n>=80){r=\"B\";}else{r=\"C\";}\nتكون قيمة التعبير r هي \"A\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"B\". تنفذ أول حالة متحققة.",
+          "bookPages": "232-233"
+        },
+        {
+          "id": "javascript-tf-2-045",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=2;var r=\"\";switch(n){case 1:r=\"A\";break;case 2:r=\"B\";break;default:r=\"C\";}\nتكون قيمة التعبير r هي \"A\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"B\". break تمنع السقوط إلى الحالة التالية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-046",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=7;var s;if(n%2==0){s=\"يقسم\";}else{s=\"لا يقسم\";}\nتكون قيمة التعبير s هي \"يقسم\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"لا يقسم\". تستخدم المقارنة مع صفر لاختبار القابلية للقسمة.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-047",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8;var r=0;if(x==6){r++;r++;}else{r--;}r+=3;\nتكون قيمة التعبير r هي -1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 2. ينفذ الفرع المختار ثم الإضافة خارج الشرط.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-048",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"العراق\";var b=\"فلسطين\";var r;if(a==b){r=\"مطابق\";}else{r=\"مختلف\";}\nتكون قيمة التعبير r هي \"مطابق\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"مختلف\". المقارنة هنا بين نصين.",
+          "bookPages": "233"
+        },
+        {
+          "id": "javascript-tf-2-049",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=40;var b=60;var c=50;var avg=(a+b+c)/3;var r;if(avg>=50){r=\"ناجح\";}else{r=\"راسب\";}\nتكون قيمة التعبير avg هي 50.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 50. المعدل هو المجموع مقسومًا على ثلاثة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-050",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"فلسطين\";var b=\"مصر\";var r;if(a==b){r=\"مطابق\";}else{r=\"مختلف\";}\nتكون قيمة التعبير r هي \"مطابق\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"مختلف\". المقارنة هنا بين نصين.",
+          "bookPages": "233"
+        },
+        {
+          "id": "javascript-tf-2-051",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=85;var r=\"C\";if(x>=80){r=\"A\";}if(x>=90){r=\"B\";}\nتكون قيمة التعبير r هي \"B\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"A\". جملتا if مستقلتان وليستا سلسلة else if.",
+          "bookPages": "229-232"
+        },
+        {
+          "id": "javascript-tf-2-052",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=0;var r;if(x<4){r=\"منخفض\";}else if(x<=8){r=\"وسط\";}else{r=\"مرتفع\";}\nتكون قيمة التعبير r هي \"وسط\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"منخفض\". الحدود وترتيب الفروع يحددان التصنيف.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-053",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=20;var b=30;var c=40;var avg=(a+b+c)/3;var r;if(avg>=50){r=\"ناجح\";}else{r=\"راسب\";}\nتكون قيمة التعبير avg هي 30.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 30. المعدل هو المجموع مقسومًا على ثلاثة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-054",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=1;var r=\"\";switch(n){case 1:r+=\"A\";case 2:r+=\"B\";break;default:r+=\"C\";}\nتكون قيمة التعبير r هي \"AB\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"AB\". غياب break في الحالة الأولى يجعل تنفيذها يمتد للحالة الثانية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-055",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=60;var r=\"C\";if(x>=70){r=\"A\";}if(x>=50){r=\"B\";}\nتكون قيمة التعبير r هي \"B\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"B\". جملتا if مستقلتان وليستا سلسلة else if.",
+          "bookPages": "229-232"
+        },
+        {
+          "id": "javascript-tf-2-056",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar mark=48;var s;if(mark>=50){s=\"ناجح\";}else{s=\"راسب\";}\nتكون قيمة التعبير s هي \"ناجح\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"راسب\". حد النجاح مشمول في >=.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-057",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=69;var r;if(n>=90){r=\"A\";}else if(n>=80){r=\"B\";}else{r=\"C\";}\nتكون قيمة التعبير r هي \"A\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"C\". تنفذ أول حالة متحققة.",
+          "bookPages": "232-233"
+        },
+        {
+          "id": "javascript-tf-2-058",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar p=200;var total=p;if(p>=150){total=p-30;}\nتكون قيمة التعبير total هي 200.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 170. الخصم يطبق فقط عند تحقق الحد.",
+          "bookPages": "231-237"
+        },
+        {
+          "id": "javascript-tf-2-059",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"مصر\";var b=\"مصر\";var r;if(a==b){r=\"مطابق\";}else{r=\"مختلف\";}\nتكون قيمة التعبير r هي \"مختلف\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"مطابق\". المقارنة هنا بين نصين.",
+          "bookPages": "233"
+        },
+        {
+          "id": "javascript-tf-2-060",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=9;var r;if(x<4){r=\"منخفض\";}else if(x<=8){r=\"وسط\";}else{r=\"مرتفع\";}\nتكون قيمة التعبير r هي \"مرتفع\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"مرتفع\". الحدود وترتيب الفروع يحددان التصنيف.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-061",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=80;var b=90;var c=70;var avg=(a+b+c)/3;var r;if(avg>=50){r=\"ناجح\";}else{r=\"راسب\";}\nتكون قيمة التعبير avg هي 240.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 80. المعدل هو المجموع مقسومًا على ثلاثة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-062",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=90;var b=70;var c=80;var m;if(a>=b&&a>=c){m=a;}else if(b>=c){m=b;}else{m=c;}\nتكون قيمة التعبير m هي 70.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 90. تختار الشروط أكبر قيمة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-063",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=7;var z=0;if(x>7){z=x+3;}\nتكون قيمة التعبير z هي 10.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 0. الشرط يحدد تنفيذ الإسناد فقط.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-064",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar num=48;var a=num%10;var b=parseInt(num/10);\nتكون قيمة التعبير [a,b] هي [8,4].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [8,4]. الآحاد باقي القسمة والعشرات الجزء الصحيح.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-065",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=\"2\";var r;switch(n){case 2:r=\"مطابق\";break;default:r=\"لا\";}\nتكون قيمة التعبير r هي \"مطابق\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"لا\". switch لا تحول سلسلة رقمية إلى رقم عند المطابقة.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-066",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=6;var r;if(x<4){r=\"منخفض\";}else if(x<=8){r=\"وسط\";}else{r=\"مرتفع\";}\nتكون قيمة التعبير r هي \"مرتفع\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"وسط\". الحدود وترتيب الفروع يحددان التصنيف.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-067",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar age=20;var s;if(age>18){s=\"A\";}else{s=\"B\";}\nتكون قيمة التعبير s هي \"A\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"A\". > تستثني الحد نفسه.",
+          "bookPages": "230-231"
+        },
+        {
+          "id": "javascript-tf-2-068",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=5; var z=1;if(x>=3){z=4;}z=z+2;\nتكون قيمة التعبير z هي 4.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 6. الجملة الأخيرة خارج الشرط وتنفذ في الحالتين.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-069",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=2;var r=9;switch(n){case 1:r=3;break;case 2:r=5;break;}r+=1;\nتكون قيمة التعبير r هي 6.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 6. تستمر الجمل بعد switch سواء وجدت مطابقة أم لا.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-070",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar p=105;var total=p;if(p>=100){total=p-20;}\nتكون قيمة التعبير total هي 85.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 85. الخصم يطبق فقط عند تحقق الحد.",
+          "bookPages": "231-237"
+        },
+        {
+          "id": "javascript-tf-2-071",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar num=76;var a=num%10;var b=parseInt(num/10);\nتكون قيمة التعبير [a,b] هي [6,7].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [6,7]. الآحاد باقي القسمة والعشرات الجزء الصحيح.",
+          "bookPages": "236"
+        },
+        {
+          "id": "javascript-tf-2-072",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=2;var r=0;if(x==6){r++;r++;}else{r--;}r+=3;\nتكون قيمة التعبير r هي -1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 2. ينفذ الفرع المختار ثم الإضافة خارج الشرط.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-073",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=100;var r;if(n>=50){r=\"أول\";}else if(n>=90){r=\"ثان\";}else{r=\"ثالث\";}\nتكون قيمة التعبير r هي \"ثان\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"أول\". وضع الحد الأدنى أولًا يحجب الفرع الأعلى في هذه القيم.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-074",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=12;var s;if(n%2==0){s=\"يقسم\";}else{s=\"لا يقسم\";}\nتكون قيمة التعبير s هي \"يقسم\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"يقسم\". تستخدم المقارنة مع صفر لاختبار القابلية للقسمة.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-075",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=3;var r=\"\";switch(n){case 1:r=\"A\";break;case 2:r=\"B\";break;default:r=\"C\";}\nتكون قيمة التعبير r هي \"C\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"C\". break تمنع السقوط إلى الحالة التالية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-076",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=1;var r=9;switch(n){case 1:r=3;break;case 2:r=5;break;}r+=1;\nتكون قيمة التعبير r هي 4.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 4. تستمر الجمل بعد switch سواء وجدت مطابقة أم لا.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-077",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=3;var b=4;var c=5;var r;if(a+b>c&&a+c>b&&b+c>a){r=\"صالح\";}else{r=\"غير صالح\";}\nتكون قيمة التعبير r هي \"صالح\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"صالح\". يجب تحقق الشروط الثلاثة.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-078",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=2;var r=\"\";switch(n){case 1:r+=\"A\";case 2:r+=\"B\";break;default:r+=\"C\";}\nتكون قيمة التعبير r هي \"BA\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"B\". غياب break في الحالة الأولى يجعل تنفيذها يمتد للحالة الثانية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-079",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=\"1\";var r;switch(n){case 1:r=\"مطابق\";break;default:r=\"لا\";}\nتكون قيمة التعبير r هي \"مطابق\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"لا\". switch لا تحول سلسلة رقمية إلى رقم عند المطابقة.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-080",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=6;var r=0;if(x==6){r++;r++;}else{r--;}r+=3;\nتكون قيمة التعبير r هي 2.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 5. ينفذ الفرع المختار ثم الإضافة خارج الشرط.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-081",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=2;var b=3;var c=9;var r;if(a+b>c&&a+c>b&&b+c>a){r=\"صالح\";}else{r=\"غير صالح\";}\nتكون قيمة التعبير r هي \"غير صالح\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"غير صالح\". يجب تحقق الشروط الثلاثة.",
+          "bookPages": "232-237"
+        },
+        {
+          "id": "javascript-tf-2-082",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar age=17;var s;if(age>18){s=\"A\";}else{s=\"B\";}\nتكون قيمة التعبير s هي \"A\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"B\". > تستثني الحد نفسه.",
+          "bookPages": "230-231"
+        },
+        {
+          "id": "javascript-tf-2-083",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=\"3\";var r;switch(n){case 3:r=\"مطابق\";break;default:r=\"لا\";}\nتكون قيمة التعبير r هي \"لا\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"لا\". switch لا تحول سلسلة رقمية إلى رقم عند المطابقة.",
+          "bookPages": "234"
+        },
+        {
+          "id": "javascript-tf-2-084",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=50;var b=99;var c=60;var m;if(a>=b&&a>=c){m=a;}else if(b>=c){m=b;}else{m=c;}\nتكون قيمة التعبير m هي 50.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 99. تختار الشروط أكبر قيمة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-085",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=90;var r;if(n>=90){r=\"A\";}else if(n>=80){r=\"B\";}else{r=\"C\";}\nتكون قيمة التعبير r هي \"B\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"A\". تنفذ أول حالة متحققة.",
+          "bookPages": "232-233"
+        },
+        {
+          "id": "javascript-tf-2-086",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=8; var z=1;if(x>=9){z=4;}z=z+2;\nتكون قيمة التعبير z هي 3.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 3. الجملة الأخيرة خارج الشرط وتنفذ في الحالتين.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-087",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=6; var z=1;if(x>=6){z=4;}z=z+2;\nتكون قيمة التعبير z هي 4.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 6. الجملة الأخيرة خارج الشرط وتنفذ في الحالتين.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-088",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=1;var r=\"\";switch(n){case 1:r=\"A\";break;case 2:r=\"B\";break;default:r=\"C\";}\nتكون قيمة التعبير r هي \"A\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"A\". break تمنع السقوط إلى الحالة التالية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-089",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar mark=77;var s;if(mark>=50){s=\"ناجح\";}else{s=\"راسب\";}\nتكون قيمة التعبير s هي \"ناجح\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"ناجح\". حد النجاح مشمول في >=.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-090",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=15;var s;if(n%3==0){s=\"يقسم\";}else{s=\"لا يقسم\";}\nتكون قيمة التعبير s هي \"يقسم\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"يقسم\". تستخدم المقارنة مع صفر لاختبار القابلية للقسمة.",
+          "bookPages": "229-231"
+        },
+        {
+          "id": "javascript-tf-2-091",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=95;var r;if(n>=80){r=\"أول\";}else if(n>=90){r=\"ثان\";}else{r=\"ثالث\";}\nتكون قيمة التعبير r هي \"ثان\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"أول\". وضع الحد الأدنى أولًا يحجب الفرع الأعلى في هذه القيم.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-092",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=0;var r=\"\";switch(n){case 1:r+=\"A\";case 2:r+=\"B\";break;default:r+=\"C\";}\nتكون قيمة التعبير r هي \"CA\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"C\". غياب break في الحالة الأولى يجعل تنفيذها يمتد للحالة الثانية.",
+          "bookPages": "234-235"
+        },
+        {
+          "id": "javascript-tf-2-093",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=4;var z=0;if(x>8){z=x+3;}\nتكون قيمة التعبير z هي 0.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 0. الشرط يحدد تنفيذ الإسناد فقط.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-094",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar age=18;var s;if(age>18){s=\"A\";}else{s=\"B\";}\nتكون قيمة التعبير s هي \"A\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"B\". > تستثني الحد نفسه.",
+          "bookPages": "230-231"
+        },
+        {
+          "id": "javascript-tf-2-095",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar mark=50;var s;if(mark>=50){s=\"ناجح\";}else{s=\"راسب\";}\nتكون قيمة التعبير s هي \"ناجح\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"ناجح\". حد النجاح مشمول في >=.",
+          "bookPages": "231"
+        },
+        {
+          "id": "javascript-tf-2-096",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar x=10;var z=0;if(x>5){z=x+3;}\nتكون قيمة التعبير z هي 0.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 13. الشرط يحدد تنفيذ الإسناد فقط.",
+          "bookPages": "229-230"
+        },
+        {
+          "id": "javascript-tf-2-097",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=44;var b=55;var c=100;var m;if(a>=b&&a>=c){m=a;}else if(b>=c){m=b;}else{m=c;}\nتكون قيمة التعبير m هي 100.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 100. تختار الشروط أكبر قيمة.",
+          "bookPages": "237"
+        },
+        {
+          "id": "javascript-tf-2-098",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=85;var r;if(n>=70){r=\"أول\";}else if(n>=80){r=\"ثان\";}else{r=\"ثالث\";}\nتكون قيمة التعبير r هي \"أول\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"أول\". وضع الحد الأدنى أولًا يحجب الفرع الأعلى في هذه القيم.",
+          "bookPages": "232"
+        },
+        {
+          "id": "javascript-tf-2-099",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar p=90;var total=p;if(p>=100){total=p-10;}\nتكون قيمة التعبير total هي 90.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 90. الخصم يطبق فقط عند تحقق الحد.",
+          "bookPages": "231-237"
+        },
+        {
+          "id": "javascript-tf-2-100",
+          "lesson": 2,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=4;var r=9;switch(n){case 1:r=3;break;case 2:r=5;break;}r+=1;\nتكون قيمة التعبير r هي 10.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 10. تستمر الجمل بعد switch سواء وجدت مطابقة أم لا.",
+          "bookPages": "234-235"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "استخدام حلقات التكرار والمصفوفات في لغة جافا سكريبت لبناء برنامج",
+      "questions": [
+        {
+          "id": "javascript-tf-3-001",
+          "lesson": 3,
+          "question": "الدوال تساعد في إعادة استخدام الشيفرة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن استدعاؤها عدة مرات.",
+          "bookPages": "258"
+        },
+        {
+          "id": "javascript-tf-3-002",
+          "lesson": 3,
+          "question": "يمكن استخدام [] لإنشاء مصفوفة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: مثل var a=[].",
+          "bookPages": "249"
+        },
+        {
+          "id": "javascript-tf-3-003",
+          "lesson": 3,
+          "question": "do while لا تنفذ الجسم إذا كان الشرط خاطئًا من البداية.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تنفذ الجسم أولًا.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-004",
+          "lesson": 3,
+          "question": "حلقات التكرار تسمح بتنفيذ أوامر عدة مرات.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقلل الحاجة إلى تكرار الكود يدويًا.",
+          "bookPages": "241"
+        },
+        {
+          "id": "javascript-tf-3-005",
+          "lesson": 3,
+          "question": "while تفحص الشرط قبل تنفيذ الجسم.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: قد لا يدخل الجسم مطلقًا.",
+          "bookPages": "244"
+        },
+        {
+          "id": "javascript-tf-3-006",
+          "lesson": 3,
+          "question": "reverse تعيد ترتيب الأرقام تصاعديًا دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تعكس الترتيب الحالي.",
+          "bookPages": "253"
+        },
+        {
+          "id": "javascript-tf-3-007",
+          "lesson": 3,
+          "question": "for لا يمكن استخدامها لتكرار عملية جمع.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تستخدم لتكرار أي مجموعة أوامر مناسبة.",
+          "bookPages": "242"
+        },
+        {
+          "id": "javascript-tf-3-008",
+          "lesson": 3,
+          "question": "length خاصية تعطي طول المصفوفة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تستخدم دون أقواس استدعاء.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-009",
+          "lesson": 3,
+          "question": "push تضيف في نهاية المصفوفة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يمكن إضافة أكثر من عنصر.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-010",
+          "lesson": 3,
+          "question": "المصفوفة تخزن عدة قيم تحت اسم واحد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يصل إليها بالفهرس.",
+          "bookPages": "248"
+        },
+        {
+          "id": "javascript-tf-3-011",
+          "lesson": 3,
+          "question": "pop تحذف العنصر الأول.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحذف الأخير.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-012",
+          "lesson": 3,
+          "question": "do while تفحص الشرط بعد تنفيذ جسم الحلقة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تنفذ مرة على الأقل.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-013",
+          "lesson": 3,
+          "question": "concat تدمج مصفوفتين وتعيد مصفوفة جديدة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: لا تعدل الأصل بذاتها.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-014",
+          "lesson": 3,
+          "question": "فهرس أول عنصر في JavaScript هو 1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يبدأ من 0.",
+          "bookPages": "248"
+        },
+        {
+          "id": "javascript-tf-3-015",
+          "lesson": 3,
+          "question": "a[0] تشير إلى العنصر الثاني.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تشير للأول.",
+          "bookPages": "250"
+        },
+        {
+          "id": "javascript-tf-3-016",
+          "lesson": 3,
+          "question": "العداد في for يجب أن يزيد بمقدار واحد دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكن أن ينقص أو يتغير بمقدار مختلف.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-017",
+          "lesson": 3,
+          "question": "المصفوفة في JavaScript ملزمة بتخزين نوع واحد فقط.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يمكنها تخزين أنواع مختلفة.",
+          "bookPages": "248"
+        },
+        {
+          "id": "javascript-tf-3-018",
+          "lesson": 3,
+          "question": "b-a في دالة مقارنة sort يرتب الأعداد تنازليًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يعكس الترتيب العددي.",
+          "bookPages": "254"
+        },
+        {
+          "id": "javascript-tf-3-019",
+          "lesson": 3,
+          "question": "shift تزيل العنصر الأخير.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تزيل الأول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-020",
+          "lesson": 3,
+          "question": "Math.pow(x,3) تحسب مكعب x.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الأس 3.",
+          "bookPages": "247"
+        },
+        {
+          "id": "javascript-tf-3-021",
+          "lesson": 3,
+          "question": "for يمكن أن تطبع عناصر المصفوفة من الأخير إلى الأول.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: باستخدام عداد تنازلي.",
+          "bookPages": "255"
+        },
+        {
+          "id": "javascript-tf-3-022",
+          "lesson": 3,
+          "question": "آخر فهرس لمصفوفة كثيفة طولها 5 هو 5.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: آخر فهرس هو 4.",
+          "bookPages": "255"
+        },
+        {
+          "id": "javascript-tf-3-023",
+          "lesson": 3,
+          "question": "جملة while في do while تسبق تنفيذ جسم do.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تأتي بعد جسم الحلقة.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-024",
+          "lesson": 3,
+          "question": "pop تعيد قيمة العنصر الأخير الذي أزيل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تعدّل المصفوفة وتعيد القيمة.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-025",
+          "lesson": 3,
+          "question": "جمع قيم prompt النصية بعامل + يضمن مجموعًا حسابيًا بلا تحويل.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: قد ينتج دمجًا نصيًا.",
+          "bookPages": "256"
+        },
+        {
+          "id": "javascript-tf-3-026",
+          "lesson": 3,
+          "question": "الاستدعاء الذاتي لا يحتاج شرط توقف لضمان الانتهاء.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يلزم الوصول إلى حالة أساسية.",
+          "bookPages": "260"
+        },
+        {
+          "id": "javascript-tf-3-027",
+          "lesson": 3,
+          "question": "حساب مضروب رقم بالضرب التراكمي يبدأ عادة بمجموع 0.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: المضروب يبدأ بقيمة 1.",
+          "bookPages": "245"
+        },
+        {
+          "id": "javascript-tf-3-028",
+          "lesson": 3,
+          "question": "unshift تضيف عناصر في أول المصفوفة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: وتزيح العناصر القائمة.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-029",
+          "lesson": 3,
+          "question": "دالة المقارنة a-b في sort ترتب الأعداد تنازليًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: ترتب تصاعديًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-030",
+          "lesson": 3,
+          "question": "splice(1,0,\"A\") تعني حذف عنصر واحد ابتداءً من الفهرس صفر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تضيف عند 1 وتحذف صفرًا.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-031",
+          "lesson": 3,
+          "question": "splice(2,1) تحذف عنصرًا واحدًا بدءًا من الفهرس 2 إن وجد.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تحدد البداية والعدد.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-032",
+          "lesson": 3,
+          "question": "يمكن استخدام % داخل حلقة لتمييز الأعداد الزوجية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: باقي القسمة على 2.",
+          "bookPages": "245"
+        },
+        {
+          "id": "javascript-tf-3-033",
+          "lesson": 3,
+          "question": "a[2]=9 تغير العنصر الثاني في مصفوفة ممتلئة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تغير العنصر الثالث.",
+          "bookPages": "250"
+        },
+        {
+          "id": "javascript-tf-3-034",
+          "lesson": 3,
+          "question": "sort() الافتراضية تقارن عناصر المصفوفة وفق تمثيلات نصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: لا تضمن ترتيب الأعداد عدديًا.",
+          "bookPages": "253"
+        },
+        {
+          "id": "javascript-tf-3-035",
+          "lesson": 3,
+          "question": "يمكن أن تستدعي دالة دالة أخرى.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يسمح بإعادة الاستخدام والتركيب.",
+          "bookPages": "259"
+        },
+        {
+          "id": "javascript-tf-3-036",
+          "lesson": 3,
+          "question": "concat تضيف القيم الأصلية إلى المصفوفة الأولى بالضرورة دون إسناد.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعيد مصفوفة جديدة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-037",
+          "lesson": 3,
+          "question": "يمكن تعريف مصفوفة فارغة وإسناد عناصرها لاحقًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: عن طريق الفهرسة مثلًا.",
+          "bookPages": "249"
+        },
+        {
+          "id": "javascript-tf-3-038",
+          "lesson": 3,
+          "question": "for قد تبدأ بتعريف عداد وتحتوي شرطًا وتحديثًا.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هذه هي الأجزاء المعتادة.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-039",
+          "lesson": 3,
+          "question": "يمكن استدعاء دالة معرفة بطريقة function باسمها مع أقواس.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الأقواس تنفذ الاستدعاء.",
+          "bookPages": "258"
+        },
+        {
+          "id": "javascript-tf-3-040",
+          "lesson": 3,
+          "question": "while التي يكون شرطها خاطئًا أول مرة لا تنفذ جسمها.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: الفحص قبل التنفيذ.",
+          "bookPages": "244"
+        },
+        {
+          "id": "javascript-tf-3-041",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var s=0;do{s+=i;i+=3;}while(i<=8);\nتكون قيمة التعبير s هي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 12. الجمع يقتصر على دورات الجسم قبل فشل الشرط.",
+          "bookPages": "246-247"
+        },
+        {
+          "id": "javascript-tf-3-042",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var s=0;do{s+=i;i+=1;}while(i<=4);\nتكون قيمة التعبير s هي 15.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 10. الجمع يقتصر على دورات الجسم قبل فشل الشرط.",
+          "bookPages": "246-247"
+        },
+        {
+          "id": "javascript-tf-3-043",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[1,4,8];var r=a.splice(1,1,6);\nتكون قيمة التعبير [a,r] هي [[1,6,8],[4]].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[1,6,8],[4]]. splice تبدأ عند الفهرس 1 وتعيد المحذوفات.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-044",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction f(x){return x*2;} function g(a,b){return f(a)+b;}var r=g(2,3);\nتكون قيمة التعبير r هي 7.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 7. الدالة الداخلية تضاعف المعامل الأول فقط.",
+          "bookPages": "258-259"
+        },
+        {
+          "id": "javascript-tf-3-045",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=7;i+=2){s+=i;}\nتكون قيمة التعبير s هي 25.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 16. لا تضاف قيمة العداد بعد الخروج.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-046",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction fact(n){if(n<=1){return 1;}return n*fact(n-1);}var x=fact(5);\nتكون قيمة التعبير x هي 120.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 120. الاستدعاء الذاتي يتوقف عند 1 ويضرب عند الرجوع.",
+          "bookPages": "260"
+        },
+        {
+          "id": "javascript-tf-3-047",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[12,3,20];a.sort(function(a,b){return a-b;});\nتكون قيمة التعبير a هي [20,12,3].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [3,12,20]. المقارن a-b يرتب عدديًا تصاعديًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-048",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,6];var r=a.push(8);\nتكون قيمة التعبير [a,r] هي [[4,6,8],3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[4,6,8],3]. push تعدّل المصفوفة وتعيد طولها الجديد.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-049",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=6;i++){s+=2;}\nتكون قيمة التعبير [s,i] هي [12,6].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [12,7]. بعد آخر دورة يحدث تحديث العداد ثم يفشل الشرط.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-050",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,5];var b=[10,12];var c=a.concat(b);\nتكون قيمة التعبير [a,c] هي [[4,5,10,12],[4,5,10,12]].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[4,5],[4,5,10,12]]. concat لا تغير a وتعيد مصفوفة جديدة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-051",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[13,2,30];a.sort(function(a,b){return a-b;});\nتكون قيمة التعبير a هي [30,13,2].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [2,13,30]. المقارن a-b يرتب عدديًا تصاعديًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-052",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var f=1;while(i<=4){f*=i;i++;}\nتكون قيمة التعبير [f,i] هي [120,6].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [24,5]. المضروب حاصل ضرب القيم من 1 إلى العدد.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-053",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var f=1;while(i<=6){f*=i;i++;}\nتكون قيمة التعبير [f,i] هي [5040,8].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [720,7]. المضروب حاصل ضرب القيم من 1 إلى العدد.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-054",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[2,5,9];a.splice(1,0,13);\nتكون قيمة التعبير a هي [2,13,9].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [2,13,5,9]. حذف صفر يعني إضافة دون إزالة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-055",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,6,8];var sum=0;for(var i=0;i<a.length;i++){sum+=a[i];}\nتكون قيمة التعبير [sum,i] هي [10,2].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [18,3]. الفهارس من 0 إلى length-1 والعداد يصل للطول بعد الخروج.",
+          "bookPages": "255-256"
+        },
+        {
+          "id": "javascript-tf-3-056",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=10;i+=3){s+=i;}\nتكون قيمة التعبير s هي 35.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 22. لا تضاف قيمة العداد بعد الخروج.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-057",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[21,4,10];a.sort(function(a,b){return a-b;});\nتكون قيمة التعبير a هي [21,10,4].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [4,10,21]. المقارن a-b يرتب عدديًا تصاعديًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-058",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,5,7];var sum=0;for(var i=0;i<a.length;i++){sum+=a[i];}\nتكون قيمة التعبير [sum,i] هي [15,3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [15,3]. الفهارس من 0 إلى length-1 والعداد يصل للطول بعد الخروج.",
+          "bookPages": "255-256"
+        },
+        {
+          "id": "javascript-tf-3-059",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=9;i++){s+=3;}\nتكون قيمة التعبير [s,i] هي [27,9].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [27,10]. بعد آخر دورة يحدث تحديث العداد ثم يفشل الشرط.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-060",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[7,10,15];a.splice(1,0,17);\nتكون قيمة التعبير a هي [7,17,15].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [7,17,10,15]. حذف صفر يعني إضافة دون إزالة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-061",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=5;var c=0;do{c++;i++;}while(i<3);\nتكون قيمة التعبير [i,c] هي [6,1].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [6,1]. do تنفذ الجسم مرة حتى عندما يكون الشرط خاطئًا.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-062",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,8,12];a[1]=a[0]+a[2];\nتكون قيمة التعبير a هي [16,8,12].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [4,16,12]. الفهرس 1 يشير للعنصر الثاني.",
+          "bookPages": "248-250"
+        },
+        {
+          "id": "javascript-tf-3-063",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=5;i>1;i--){s+=i;}\nتكون قيمة التعبير [s,i] هي [14,1].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [14,1]. الحد الأخير المستبعد لا يدخل الجسم.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-064",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[10,12,14];var r=a.pop();\nتكون قيمة التعبير [a,r] هي [[10,12],14].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[10,12],14]. pop تزيل وتعيد العنصر الأخير.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-065",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[12,3,20];a.sort(function(a,b){return b-a;});\nتكون قيمة التعبير a هي [3,12,20].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [20,12,3]. المقارن b-a يرتب عدديًا تنازليًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-066",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,8];var r=a.unshift(2);\nتكون قيمة التعبير [a,r] هي [[4,8,2],3].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[2,4,8],3]. unshift تضيف في البداية وتعيد الطول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-067",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction fact(n){if(n<=1){return 1;}return n*fact(n-1);}var x=fact(4);\nتكون قيمة التعبير x هي 24.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 24. الاستدعاء الذاتي يتوقف عند 1 ويضرب عند الرجوع.",
+          "bookPages": "260"
+        },
+        {
+          "id": "javascript-tf-3-068",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=9;var c=0;do{c++;i++;}while(i<2);\nتكون قيمة التعبير [i,c] هي [9,0].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [10,1]. do تنفذ الجسم مرة حتى عندما يكون الشرط خاطئًا.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-069",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[2,4,6];var r=a.pop();\nتكون قيمة التعبير [a,r] هي [[4,6],2].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[2,4],6]. pop تزيل وتعيد العنصر الأخير.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-070",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[5,8,12];var r=a.shift();\nتكون قيمة التعبير [a,r] هي [[8,12],5].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[8,12],5]. shift تزيل وتعيد العنصر الأول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-071",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=12;var c=0;while(n>3){n-=3;c++;}\nتكون قيمة التعبير [n,c] هي [3,3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [3,3]. تعاد المقارنة قبل الدورة التالية.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-072",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,7,9];var r=a.splice(1,1,5);\nتكون قيمة التعبير [a,r] هي [[3,5,9],[7]].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[3,5,9],[7]]. splice تبدأ عند الفهرس 1 وتعيد المحذوفات.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-073",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[10,12];var r=a.unshift(6);\nتكون قيمة التعبير [a,r] هي [[6,10,12],3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[6,10,12],3]. unshift تضيف في البداية وتعيد الطول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-074",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction f(x){return x*2;} function g(a,b){return f(a)+b;}var r=g(6,7);\nتكون قيمة التعبير r هي 26.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 19. الدالة الداخلية تضاعف المعامل الأول فقط.",
+          "bookPages": "258-259"
+        },
+        {
+          "id": "javascript-tf-3-075",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=12;i+=4){s+=i;}\nتكون قيمة التعبير s هي 28.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 15. لا تضاف قيمة العداد بعد الخروج.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-076",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[13,2,30];a.sort(function(a,b){return b-a;});\nتكون قيمة التعبير a هي [2,13,30].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [30,13,2]. المقارن b-a يرتب عدديًا تنازليًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-077",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[2,5,9];a[1]=a[0]+a[2];\nتكون قيمة التعبير a هي [11,5,9].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [2,11,9]. الفهرس 1 يشير للعنصر الثاني.",
+          "bookPages": "248-250"
+        },
+        {
+          "id": "javascript-tf-3-078",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[21,4,10];a.sort(function(a,b){return b-a;});\nتكون قيمة التعبير a هي [21,10,4].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [21,10,4]. المقارن b-a يرتب عدديًا تنازليًا.",
+          "bookPages": "253-254"
+        },
+        {
+          "id": "javascript-tf-3-079",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,7,9];var r=a.pop();\nتكون قيمة التعبير [a,r] هي [[3,7],9].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[3,7],9]. pop تزيل وتعيد العنصر الأخير.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-080",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=9;i>3;i--){s+=i;}\nتكون قيمة التعبير [s,i] هي [42,2].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [39,3]. الحد الأخير المستبعد لا يدخل الجسم.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-081",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var s=0;do{s+=i;i+=2;}while(i<=6);\nتكون قيمة التعبير s هي 9.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 9. الجمع يقتصر على دورات الجسم قبل فشل الشرط.",
+          "bookPages": "246-247"
+        },
+        {
+          "id": "javascript-tf-3-082",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[1,3];var r=a.push(5);\nتكون قيمة التعبير [a,r] هي [[1,3,5],5].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[1,3,5],3]. push تعدّل المصفوفة وتعيد طولها الجديد.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-083",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=1;var f=1;while(i<=5){f*=i;i++;}\nتكون قيمة التعبير [f,i] هي [120,6].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [120,6]. المضروب حاصل ضرب القيم من 1 إلى العدد.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-084",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[7,9];var r=a.push(11);\nتكون قيمة التعبير [a,r] هي [[7,9,11],11].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[7,9,11],3]. push تعدّل المصفوفة وتعيد طولها الجديد.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-085",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,6,8];a.splice(1,0,11);\nتكون قيمة التعبير a هي [3,11,6,8].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [3,11,6,8]. حذف صفر يعني إضافة دون إزالة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-086",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[1,2];var b=[7,8];var c=a.concat(b);\nتكون قيمة التعبير [a,c] هي [[1,2,7,8],[1,2,7,8]].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[1,2],[1,2,7,8]]. concat لا تغير a وتعيد مصفوفة جديدة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-087",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction fact(n){if(n<=1){return 1;}return n*fact(n-1);}var x=fact(3);\nتكون قيمة التعبير x هي 6.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 6. الاستدعاء الذاتي يتوقف عند 1 ويضرب عند الرجوع.",
+          "bookPages": "260"
+        },
+        {
+          "id": "javascript-tf-3-088",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,9];var r=a.unshift(1);\nتكون قيمة التعبير [a,r] هي [[1,3,9],3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[1,3,9],3]. unshift تضيف في البداية وتعيد الطول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-089",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar i=8;var c=0;do{c++;i++;}while(i<4);\nتكون قيمة التعبير [i,c] هي [9,1].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [9,1]. do تنفذ الجسم مرة حتى عندما يكون الشرط خاطئًا.",
+          "bookPages": "246"
+        },
+        {
+          "id": "javascript-tf-3-090",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=1;i<=4;i++){s+=1;}\nتكون قيمة التعبير [s,i] هي [4,5].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [4,5]. بعد آخر دورة يحدث تحديث العداد ثم يفشل الشرط.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-091",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=9;var c=0;while(n>2){n-=2;c++;}\nتكون قيمة التعبير [n,c] هي [-1,5].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [1,4]. تعاد المقارنة قبل الدورة التالية.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-092",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[9,11,13];var sum=0;for(var i=0;i<a.length;i++){sum+=a[i];}\nتكون قيمة التعبير [sum,i] هي [20,2].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [33,3]. الفهارس من 0 إلى length-1 والعداد يصل للطول بعد الخروج.",
+          "bookPages": "255-256"
+        },
+        {
+          "id": "javascript-tf-3-093",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[3,6];var b=[9,11];var c=a.concat(b);\nتكون قيمة التعبير [a,c] هي [[3,6],[3,6,9,11]].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [[3,6],[3,6,9,11]]. concat لا تغير a وتعيد مصفوفة جديدة.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-094",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=0;for(var i=7;i>2;i--){s+=i;}\nتكون قيمة التعبير [s,i] هي [25,2].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [25,2]. الحد الأخير المستبعد لا يدخل الجسم.",
+          "bookPages": "242-243"
+        },
+        {
+          "id": "javascript-tf-3-095",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[2,6,9];var r=a.shift();\nتكون قيمة التعبير [a,r] هي [[2,6],9].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[6,9],2]. shift تزيل وتعيد العنصر الأول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-096",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar n=15;var c=0;while(n>4){n-=4;c++;}\nتكون قيمة التعبير [n,c] هي [3,3].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [3,3]. تعاد المقارنة قبل الدورة التالية.",
+          "bookPages": "244-245"
+        },
+        {
+          "id": "javascript-tf-3-097",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[2,8,10];var r=a.splice(1,1,4);\nتكون قيمة التعبير [a,r] هي [[4,8,10],[2]].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[2,4,10],[8]]. splice تبدأ عند الفهرس 1 وتعيد المحذوفات.",
+          "bookPages": "252"
+        },
+        {
+          "id": "javascript-tf-3-098",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[7,11,13];a[1]=a[0]+a[2];\nتكون قيمة التعبير a هي [7,20,13].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [7,20,13]. الفهرس 1 يشير للعنصر الثاني.",
+          "bookPages": "248-250"
+        },
+        {
+          "id": "javascript-tf-3-099",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=[4,11,17];var r=a.shift();\nتكون قيمة التعبير [a,r] هي [[4,11],17].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [[11,17],4]. shift تزيل وتعيد العنصر الأول.",
+          "bookPages": "251"
+        },
+        {
+          "id": "javascript-tf-3-100",
+          "lesson": 3,
+          "question": "بعد تنفيذ الكود التالي:\nfunction f(x){return x*2;} function g(a,b){return f(a)+b;}var r=g(4,5);\nتكون قيمة التعبير r هي 13.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 13. الدالة الداخلية تضاعف المعامل الأول فقط.",
+          "bookPages": "258-259"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "استخدام لغة جافا سكريبت للتعامل مع نماذج HTML",
+      "questions": [
+        {
+          "id": "javascript-tf-4-001",
+          "lesson": 4,
+          "question": "value تستخدم للوصول إلى القيمة الحالية لحقل النص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تقرأ النص الذي يحتويه الحقل.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-002",
+          "lesson": 4,
+          "question": "JavaScript تستطيع قراءة قيم الحقول في النموذج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تتيح الوصول إلى قيم عناصره.",
+          "bookPages": "264"
+        },
+        {
+          "id": "javascript-tf-4-003",
+          "lesson": 4,
+          "question": "indexOf تعيد 0 عند عدم العثور على الرمز.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تعيد -1.",
+          "bookPages": "271"
+        },
+        {
+          "id": "javascript-tf-4-004",
+          "lesson": 4,
+          "question": "length تحدد طول سلسلة نصية.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحسب وحدات النص.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-005",
+          "lesson": 4,
+          "question": "يستخدم الشرط value==\"\" للتحقق من فراغ السلسلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يقارنها بالنص الفارغ.",
+          "bookPages": "269"
+        },
+        {
+          "id": "javascript-tf-4-006",
+          "lesson": 4,
+          "question": "جمع نصين رقميين بعامل + ينتج دائمًا مجموعًا عدديًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: قد يدمج السلسلتين.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-007",
+          "lesson": 4,
+          "question": "indexOf يمكن استخدامه للعثور على موضع رمز في سلسلة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يعيد فهرس أول تطابق.",
+          "bookPages": "271"
+        },
+        {
+          "id": "javascript-tf-4-008",
+          "lesson": 4,
+          "question": "onclick يعني تنفيذ الحدث عند تغيير الشهر تلقائيًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يرتبط بالنقر.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-009",
+          "lesson": 4,
+          "question": "خاصية name تحدد لون مربع النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: تحدد اسم الحقل.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-010",
+          "lesson": 4,
+          "question": "يمكن كتابة نتيجة داخل حقل باستخدام value.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تغيير الخاصية يغير القيمة الظاهرة.",
+          "bookPages": "267"
+        },
+        {
+          "id": "javascript-tf-4-011",
+          "lesson": 4,
+          "question": "isNaN(\"abc\") تعيد false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: التحويل العددي غير صالح فيعيد true.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-012",
+          "lesson": 4,
+          "question": "تغيير قيمة حقل النتيجة يتطلب إعادة بناء الصفحة كلها.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "خطأ: يمكن التحديث عبر JavaScript.",
+          "bookPages": "267"
+        },
+        {
+          "id": "javascript-tf-4-013",
+          "lesson": 4,
+          "question": "onfocus يرتبط باكتساب العنصر التركيز.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: ينفذ المعالج عند التركيز.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-014",
+          "lesson": 4,
+          "question": "يمكن استخدام نماذج HTML لاستقبال مدخلات المستخدم.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: تحتوي حقولًا وأزرارًا تفاعلية.",
+          "bookPages": "263"
+        },
+        {
+          "id": "javascript-tf-4-015",
+          "lesson": 4,
+          "question": "يمكن تحويل النص العددي باستخدام parseInt.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "easy",
+          "explanation": "صح: يقرأ عددًا صحيحًا.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-016",
+          "lesson": 4,
+          "question": "وجود @ قبل النقطة يمكن اختباره بمقارنة موضعيهما.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: AtPos<DotPos.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-017",
+          "lesson": 4,
+          "question": "this.form داخل معالج زر داخل النموذج يشير إلى رابط ملف CSS.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يشير إلى النموذج المالك للزر.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-018",
+          "lesson": 4,
+          "question": "يمكن أن تتطلب قواعد التحقق مجالًا بين حدين.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل عمر من 6 إلى 18.",
+          "bookPages": "267"
+        },
+        {
+          "id": "javascript-tf-4-019",
+          "lesson": 4,
+          "question": "التحقق من النموذج يمنع حتمًا جميع الطلبات غير الصحيحة على الخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تحقق العميل لا يغني عن تحقق الخادم.",
+          "bookPages": "267"
+        },
+        {
+          "id": "javascript-tf-4-020",
+          "lesson": 4,
+          "question": "onblur يحدث عند اكتساب التركيز.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يحدث عند فقدان التركيز.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-021",
+          "lesson": 4,
+          "question": "مجرد احتواء نص على @ ونقطة يضمن صحة عنوان البريد الإلكتروني عالميًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: هذه شروط أولية لا تحقق شامل.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-022",
+          "lesson": 4,
+          "question": "يمكن عرض تاريخ ووقت الجهاز بواسطة كائن Date.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: كما في مثال الحدث.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-023",
+          "lesson": 4,
+          "question": "onreset هو الحدث المخصص لإرسال النموذج للخادم.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يرتبط بإعادة الضبط.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-024",
+          "lesson": 4,
+          "question": "يمكن فحص عدد أحرف تاريخ مكتوب في حقل نص.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: باستخدام length.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-025",
+          "lesson": 4,
+          "question": "كتابة form.output.value=result تسند النتيجة إلى قيمة الحقل output في النموذج المناسب.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: هذا تركيب مثال الكتاب.",
+          "bookPages": "267"
+        },
+        {
+          "id": "javascript-tf-4-026",
+          "lesson": 4,
+          "question": "value==\"\" يرفض نصًا مكونًا من فراغات فقط دائمًا.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الفراغات ليست سلسلة فارغة.",
+          "bookPages": "269"
+        },
+        {
+          "id": "javascript-tf-4-027",
+          "lesson": 4,
+          "question": "onselect يحدث عند كل نقرة في جميع الأزرار.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: يرتبط بتحديد نص في عنصر قابل للتحديد.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-028",
+          "lesson": 4,
+          "question": "parseInt(\"4.9\") تساوي 4.9.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تقرأ 4 فقط.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-029",
+          "lesson": 4,
+          "question": "onsubmit هو حدث إرسال النموذج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يمكن ربطه بمعالج تحقق.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-030",
+          "lesson": 4,
+          "question": "إذا كان الشهر 1 يحوله مثال حساب يوم الأسبوع إلى 14.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: وفق المثال يتحول إلى 13.",
+          "bookPages": "275"
+        },
+        {
+          "id": "javascript-tf-4-031",
+          "lesson": 4,
+          "question": "يمكن تخزين أسماء أيام الأسبوع في مصفوفة.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يشير الفهرس إلى اليوم.",
+          "bookPages": "274"
+        },
+        {
+          "id": "javascript-tf-4-032",
+          "lesson": 4,
+          "question": "isNaN(\"12\") تساوي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: النص يتحول إلى رقم صالح.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-033",
+          "lesson": 4,
+          "question": "يمكن استخدام || لفحص أي سبب من أسباب رفض عمر مدخل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يكفي تحقق شرط رفض واحد.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-034",
+          "lesson": 4,
+          "question": "يمكن أن تحمل الدالة اسمًا ويستدعيها الحدث عند النقر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: اسم الدالة مع الوسائط في المعالج.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-035",
+          "lesson": 4,
+          "question": "شرط length<8 && length>10 صحيح لطول واحد ما.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: الشرطان متعارضان.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-036",
+          "lesson": 4,
+          "question": "فهرس أول محرف في النص هو 0.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: تبدأ الفهرسة من صفر.",
+          "bookPages": "271"
+        },
+        {
+          "id": "javascript-tf-4-037",
+          "lesson": 4,
+          "question": "شرط length<8 || length>10 يحدد الأطوال خارج 8–10.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: يكفي تجاوز أحد الطرفين.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-038",
+          "lesson": 4,
+          "question": "indexOf(\"@\") تحذف الرمز @ من النص.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "خطأ: تعيد موقعه فقط.",
+          "bookPages": "271"
+        },
+        {
+          "id": "javascript-tf-4-039",
+          "lesson": 4,
+          "question": "يمكن ربط زر بدالة تستقبل النموذج.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: في المثال يمرر this.form.",
+          "bookPages": "264-265"
+        },
+        {
+          "id": "javascript-tf-4-040",
+          "lesson": 4,
+          "question": "onchange يرتبط بتغير القيمة وفق نوع العنصر.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "medium",
+          "explanation": "صح: مثل اختيار قيمة جديدة من select.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-041",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"6.8\"},b:{value:\"4.6\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي 11.4.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 10. parseInt يهمل الجزء الكسري للنصوص العشرية الموجبة.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-042",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"12\"},b:{value:\"8\"}};var x=form.a.value+form.b.value;\nتكون قيمة التعبير x هي \"128\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"128\". قيم الحقول النصية تدمج ما لم تحول إلى أرقام.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-043",
+          "lesson": 4,
+          "question": "في النص \"abc@example.com\" يكون indexOf(\"@\") مساويًا 3.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: موضع @ بعد ثلاثة أحرف تبدأ من الفهرس صفر.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-044",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stBDate:{value:\"2004\"}};var n=form.stBDate.value.length;var invalid=n<8 || n>10;\nتكون قيمة التعبير invalid هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. الطول المقبول وفق هذا الشرط من 8 إلى 10 شاملًا.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-045",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"14\";var error=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير error هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. أي سبب رفض يجعل الشرط المركب صحيحًا.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-046",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar MM=1;var YY=2000;if(MM==1||MM==2){MM+=12;YY--;}\nتكون قيمة التعبير [MM,YY] هي [13,2000].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [13,1999]. في طريقة الكتاب يُغيّر يناير وفبراير وتُنقص السنة عندئذ.",
+          "bookPages": "274-275"
+        },
+        {
+          "id": "javascript-tf-4-047",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"12/12/2004\";var n=s.length;\nتكون قيمة التعبير n هي 10.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 10. length تحسب الأحرف والشرطات المائلة معًا.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-048",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"name@example.org\";var dot=s.indexOf(\".\");var after=s.length-dot-1;\nتكون قيمة التعبير after هي 3.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 3. نطرح واحدًا لأن فهرس النقطة يبدأ من صفر.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-049",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"xyz\";var result=isNaN(s);\nتكون قيمة التعبير result هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. isNaN تفحص كون التحويل العددي غير صالح.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-050",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"5\"},b:{value:\"7\"}};var x=form.a.value+form.b.value;\nتكون قيمة التعبير x هي \"57\".",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: \"57\". قيم الحقول النصية تدمج ما لم تحول إلى أرقام.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-051",
+          "lesson": 4,
+          "question": "إذا كانت قيمة الحقل a النصية \"10\" والحقل b النصية \"4\"، فإن form.output.value=form.a.value+form.b.value; تعرض 14.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تدمج السلسلتين وتعرض 104.",
+          "bookPages": "266-267"
+        },
+        {
+          "id": "javascript-tf-4-052",
+          "lesson": 4,
+          "question": "الشرط if(isNaN(age)||age<6||age>18) alert(\"خطأ\"); يتسبب في التنبيه عندما تكون age مساوية للنص \"18\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: تحويل 18 صالح وهو ضمن المجال الشامل.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-053",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stAge:{value:\"19\"}};var a=form.stAge.value;var invalid=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير invalid هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. الحدان 6 و18 مقبولان.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-054",
+          "lesson": 4,
+          "question": "عند تطبيق الشرط (s.indexOf(\"@\")>-1 && s.indexOf(\".\")>-1) وحده على النص \"@.\" فإن الشرط يكون false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الرمزان موجودان لذا يتحقق الشرط رغم أن النص ليس بريدًا صحيحًا.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-055",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar MM=2;var YY=2012;if(MM==1||MM==2){MM+=12;YY--;}\nتكون قيمة التعبير [MM,YY] هي [14,2012].",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: [14,2011]. في طريقة الكتاب يُغيّر يناير وفبراير وتُنقص السنة عندئذ.",
+          "bookPages": "274-275"
+        },
+        {
+          "id": "javascript-tf-4-056",
+          "lesson": 4,
+          "question": "في المصفوفة days=[\"السبت\",\"الأحد\",\"الإثنين\",\"الثلاثاء\",\"الأربعاء\",\"الخميس\",\"الجمعة\"]، فإن days[5] تعيد الجمعة.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: الفهرس 5 يمثل الخميس؛ الجمعة فهرسها 6.",
+          "bookPages": "274-275"
+        },
+        {
+          "id": "javascript-tf-4-057",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"name@site\";var dot=s.indexOf(\".\");\nتكون قيمة التعبير dot هي -1.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: -1. تمثل النتيجة موضع أول نقطة أو -1.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-058",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"a@b.co\";var dot=s.indexOf(\".\");var after=s.length-dot-1;\nتكون قيمة التعبير after هي 2.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 2. نطرح واحدًا لأن فهرس النقطة يبدأ من صفر.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-059",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"8\"},b:{value:\"3\"}};function calc(f){return parseInt(f.a.value)*parseInt(f.b.value);}var result=calc(form);\nتكون قيمة التعبير result هي 11.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 24. الدالة تقرأ القيم وتنفذ الضرب المحدد.",
+          "bookPages": "265-267"
+        },
+        {
+          "id": "javascript-tf-4-060",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"1/1/04\";var n=s.length;\nتكون قيمة التعبير n هي 6.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 6. length تحسب الأحرف والشرطات المائلة معًا.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-061",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stName:{value:\"Ali\"}};var error=form.stName.value==\"\";\nتكون قيمة التعبير error هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. المقارنة بالنص الفارغ لا تعني رفض كل أنواع المسافات.",
+          "bookPages": "269"
+        },
+        {
+          "id": "javascript-tf-4-062",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar MM=3;var YY=2015;if(MM==1||MM==2){MM+=12;YY--;}\nتكون قيمة التعبير [MM,YY] هي [3,2015].",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: [3,2015]. في طريقة الكتاب يُغيّر يناير وفبراير وتُنقص السنة عندئذ.",
+          "bookPages": "274-275"
+        },
+        {
+          "id": "javascript-tf-4-063",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stBDate:{value:\"1/2/2004\"}};var n=form.stBDate.value.length;var invalid=n<8 || n>10;\nتكون قيمة التعبير invalid هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. الطول المقبول وفق هذا الشرط من 8 إلى 10 شاملًا.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-064",
+          "lesson": 4,
+          "question": "إذا كان الشرط if(s.length<8 || s.length>10) alert(\"خطأ\"); فإن النص \"abcdefghij\" لا يسبب التنبيه.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: طول السلسلة 10 وهو الحد المقبول.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-065",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"ab.com\";var at=s.indexOf(\"@\");\nتكون قيمة التعبير at هي 0.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: -1. الفهرسة تبدأ من صفر ويعاد -1 عند الغياب.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-066",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={first:{value:\"12\"},second:{value:\"4\"}};var result=parseInt(form.first.value)-parseInt(form.second.value);\nتكون قيمة التعبير result هي -8.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 8. ترتيب معاملي الطرح مهم.",
+          "bookPages": "266-267"
+        },
+        {
+          "id": "javascript-tf-4-067",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"abcd.com\";var at=s.indexOf(\"@\");var dot=s.indexOf(\".\");var ok=at>-1&&dot>-1&&at<dot;\nتكون قيمة التعبير ok هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. يلزم وجود الرمزين وترتيبهما.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-068",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"ab.cd@com\";var at=s.indexOf(\"@\");var dot=s.indexOf(\".\");var ok=at>-1&&dot>-1&&at<dot;\nتكون قيمة التعبير ok هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. يلزم وجود الرمزين وترتيبهما.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-069",
+          "lesson": 4,
+          "question": "في <input onblur=\"check(this.value)\">، يستدعى check بسبب اكتساب الحقل التركيز دون فقدانه أو حدث آخر.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: onblur يطلق عند فقدان التركيز.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-070",
+          "lesson": 4,
+          "question": "إذا كان معالج النموذج onsubmit=\"return false\" فإن الإرسال الافتراضي يُلغى عند إطلاق الحدث.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة false من المعالج السطري تمنع الإجراء الافتراضي.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-071",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"12.5\"},b:{value:\"3.2\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي 15.7.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 15. parseInt يهمل الجزء الكسري للنصوص العشرية الموجبة.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-072",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"abc\";var error=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير error هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. أي سبب رفض يجعل الشرط المركب صحيحًا.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-073",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stName:{value:\"\"}};var error=form.stName.value==\"\";\nتكون قيمة التعبير error هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. المقارنة بالنص الفارغ لا تعني رفض كل أنواع المسافات.",
+          "bookPages": "269"
+        },
+        {
+          "id": "javascript-tf-4-074",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"5\"},b:{value:\"7\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 12. تحويل الحقلين قبل الجمع يعطي مجموعًا عدديًا.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-075",
+          "lesson": 4,
+          "question": "إذا كانت قيمة form.a.value هي \"2\" وقيمة form.b.value هي \"3\"، فإن form.output.value=parseInt(form.a.value)+parseInt(form.b.value); تعرض 5 في الحقل output الموجود.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: تجمع العددين وتكتب الناتج في قيمة الحقل.",
+          "bookPages": "266-267"
+        },
+        {
+          "id": "javascript-tf-4-076",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"35\"},b:{value:\"4\"}};var x=form.a.value+form.b.value;\nتكون قيمة التعبير x هي 39.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: \"354\". قيم الحقول النصية تدمج ما لم تحول إلى أرقام.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-077",
+          "lesson": 4,
+          "question": "في <select onchange=\"show(this.value)\"><option value=\"1\">A</option><option value=\"2\">B</option></select>، إذا تغير الاختيار إلى B فإن الدالة تستقبل النص \"2\" لا التسمية B.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: value تعيد قيمة الخيار المختار.",
+          "bookPages": "273"
+        },
+        {
+          "id": "javascript-tf-4-078",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={first:{value:\"17\"},second:{value:\"5\"}};var result=parseInt(form.first.value)-parseInt(form.second.value);\nتكون قيمة التعبير result هي -12.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 12. ترتيب معاملي الطرح مهم.",
+          "bookPages": "266-267"
+        },
+        {
+          "id": "javascript-tf-4-079",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"a@b.co\";var dot=s.indexOf(\".\");\nتكون قيمة التعبير dot هي 3.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 3. تمثل النتيجة موضع أول نقطة أو -1.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-080",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"8.9\"},b:{value:\"2.7\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي 11.6.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 10. parseInt يهمل الجزء الكسري للنصوص العشرية الموجبة.",
+          "bookPages": "266"
+        },
+        {
+          "id": "javascript-tf-4-081",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"7.5\";var result=isNaN(s);\nتكون قيمة التعبير result هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. isNaN تفحص كون التحويل العددي غير صالح.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-082",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"12\"},b:{value:\"8\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي \"128\".",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 20. تحويل الحقلين قبل الجمع يعطي مجموعًا عدديًا.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-083",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stAge:{value:\"18\"}};var a=form.stAge.value;var invalid=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير invalid هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. الحدان 6 و18 مقبولان.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-084",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"a@b.com\";var at=s.indexOf(\"@\");\nتكون قيمة التعبير at هي 2.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 1. الفهرسة تبدأ من صفر ويعاد -1 عند الغياب.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-085",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"12\"},b:{value:\"4\"}};function calc(f){return parseInt(f.a.value)*parseInt(f.b.value);}var result=calc(form);\nتكون قيمة التعبير result هي 16.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 48. الدالة تقرأ القيم وتنفذ الضرب المحدد.",
+          "bookPages": "265-267"
+        },
+        {
+          "id": "javascript-tf-4-086",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"35\"},b:{value:\"4\"}};var x=parseInt(form.a.value)+parseInt(form.b.value);\nتكون قيمة التعبير x هي 39.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 39. تحويل الحقلين قبل الجمع يعطي مجموعًا عدديًا.",
+          "bookPages": "265-266"
+        },
+        {
+          "id": "javascript-tf-4-087",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"z@x.c\";var dot=s.indexOf(\".\");var after=s.length-dot-1;\nتكون قيمة التعبير after هي 1.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 1. نطرح واحدًا لأن فهرس النقطة يبدأ من صفر.",
+          "bookPages": "272"
+        },
+        {
+          "id": "javascript-tf-4-088",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={a:{value:\"17\"},b:{value:\"5\"}};function calc(f){return parseInt(f.a.value)*parseInt(f.b.value);}var result=calc(form);\nتكون قيمة التعبير result هي 85.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 85. الدالة تقرأ القيم وتنفذ الضرب المحدد.",
+          "bookPages": "265-267"
+        },
+        {
+          "id": "javascript-tf-4-089",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"@abc.net\";var at=s.indexOf(\"@\");\nتكون قيمة التعبير at هي 1.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 0. الفهرسة تبدأ من صفر ويعاد -1 عند الغياب.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-090",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"12\";var result=isNaN(s);\nتكون قيمة التعبير result هي false.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: false. isNaN تفحص كون التحويل العددي غير صالح.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-091",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"ab@cd.com\";var at=s.indexOf(\"@\");var dot=s.indexOf(\".\");var ok=at>-1&&dot>-1&&at<dot;\nتكون قيمة التعبير ok هي false.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: true. يلزم وجود الرمزين وترتيبهما.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-092",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"name@example.com\";var dot=s.indexOf(\".\");\nتكون قيمة التعبير dot هي 12.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 12. تمثل النتيجة موضع أول نقطة أو -1.",
+          "bookPages": "271-272"
+        },
+        {
+          "id": "javascript-tf-4-093",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stAge:{value:\"6\"}};var a=form.stAge.value;var invalid=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير invalid هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. الحدان 6 و18 مقبولان.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-094",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar a=\"5\";var error=isNaN(a)||Number(a)<6||Number(a)>18;\nتكون قيمة التعبير error هي true.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: true. أي سبب رفض يجعل الشرط المركب صحيحًا.",
+          "bookPages": "270"
+        },
+        {
+          "id": "javascript-tf-4-095",
+          "lesson": 4,
+          "question": "بعد تنفيذ الكود التالي:\nvar s=\"01/01/2005\";var n=s.length;\nتكون قيمة التعبير n هي 10.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: القيمة الصحيحة: 10. length تحسب الأحرف والشرطات المائلة معًا.",
+          "bookPages": "269-270"
+        },
+        {
+          "id": "javascript-tf-4-096",
+          "lesson": 4,
+          "question": "في <form><input name=\"msg\" value=\"Ali\"><button type=\"button\" onclick=\"show(this.form)\">عرض</button></form> يمكن للدالة show(f) قراءة f.msg.value لتحصل على \"Ali\" قبل تعديل الحقل.",
+          "correctAnswer": true,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "صح: this.form تمرر النموذج المالك وvalue تقرأ قيمة المدخل.",
+          "bookPages": "264-265"
+        },
+        {
+          "id": "javascript-tf-4-097",
+          "lesson": 4,
+          "question": "في <button type=\"button\" onclick=\"test(this.form)\">جمع</button> داخل نموذج، تشير this.form إلى الزر نفسه وليس النموذج.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: this تشير إلى الزر أما this.form فإلى النموذج المالك.",
+          "bookPages": "265"
+        },
+        {
+          "id": "javascript-tf-4-098",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stName:{value:\" \"}};var error=form.stName.value==\"\";\nتكون قيمة التعبير error هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. المقارنة بالنص الفارغ لا تعني رفض كل أنواع المسافات.",
+          "bookPages": "269"
+        },
+        {
+          "id": "javascript-tf-4-099",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={first:{value:\"8\"},second:{value:\"3\"}};var result=parseInt(form.first.value)-parseInt(form.second.value);\nتكون قيمة التعبير result هي -5.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: 5. ترتيب معاملي الطرح مهم.",
+          "bookPages": "266-267"
+        },
+        {
+          "id": "javascript-tf-4-100",
+          "lesson": 4,
+          "question": "في الكود التالي يمثل الكائن form قيم حقول نموذج HTML للتمرين. بعد التنفيذ:\nvar form={stBDate:{value:\"12/12/2004\"}};var n=form.stBDate.value.length;var invalid=n<8 || n>10;\nتكون قيمة التعبير invalid هي true.",
+          "correctAnswer": false,
+          "mark": 1,
+          "difficulty": "hard",
+          "explanation": "خطأ: القيمة الصحيحة: false. الطول المقبول وفق هذا الشرط من 8 إلى 10 شاملًا.",
+          "bookPages": "269-270"
+        }
+      ]
+    }
+  ]
+}

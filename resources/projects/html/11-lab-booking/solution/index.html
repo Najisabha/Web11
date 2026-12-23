@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أجهزة المختبر | مختبر العدسة</title>
+</head>
+<body>
+  <header id="top">
+    <p><strong>مختبر العدسة</strong></p>
+    <nav aria-label="صفحات الموقع">
+      <a href="index.html" aria-current="page">الرئيسية</a> |
+      <a href="lab/times.html">جدول الاستخدام</a> |
+      <a href="requests.html">الحجز والأعطال</a>
+    </nav>
+    <h1>أجهزة المختبر</h1>
+  </header>
+  <hr>
+  <main>
+    <p>اختر جهازًا لتعرف عدد الوحدات المتاحة قبل اختيار حصة مجموعتك.</p>
+    <table border="1">
+      <caption>المخزون ومواعيد الإعارة</caption>
+      <thead><tr><th scope="col">الجهاز</th><th scope="col">المعار</th><th scope="col">الحصص المتاحة</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="#lens">العدسات L2</a></th><td>4</td><td><a href="lab/times.html#sun1">S1</a> · <a href="lab/times.html#tue2">T2</a></td></tr>
+        <tr><th scope="row"><a href="#camera">الكاميرات C4</a></th><td>3</td><td><a href="lab/times.html#sun2">S2</a></td></tr>
+      </tbody>
+    </table>
+    <article id="lens">
+      <h2>عدسات التكبير <bdi>L2</bdi></h2>
+      <p><meter min="0" max="12" value="8">8/12</meter> متاح 8 من 12، والباقي معار.</p>
+      <a href="lab/times.html#sun1">الأحد صباحًا</a> · <a href="lab/times.html#tue2">الثلاثاء عند العاشرة</a>
+    </article>
+    <article id="camera">
+      <h2>كاميرات رقمية <bdi>C4</bdi></h2>
+      <p><meter min="0" max="6" value="3">3/6</meter> متاح 3 من 6. يتشارك كل طالبين كاميرا.</p>
+      <a href="lab/times.html#sun2">حصة التصوير</a>
+    </article>
+    <p><a href="requests.html#repair">الإبلاغ عن جهاز معطّل</a></p>
+  </main>
+  <hr>
+  <footer>
+    <a href="#top">أعلى الصفحة</a> · <a href="index.html">الرئيسية</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8efff"/><stop offset="1" stop-color="#d5ddff"/></linearGradient></defs>
+  <rect width="800" height="480" rx="28" fill="url(#bg)"/><circle cx="720" cy="70" r="80" fill="#8096ee" opacity=".18"/><circle cx="70" cy="420" r="100" fill="#8096ee" opacity=".15"/>
+  <rect x="92" y="48" width="616" height="384" rx="22" fill="#fff" stroke="#d7def4" stroke-width="2"/>
+  <path d="M114 48h572a22 22 0 0 1 22 22v36H92V70a22 22 0 0 1 22-22Z" fill="#f7f8ff"/><circle cx="120" cy="83" r="6" fill="#fa8588"/><circle cx="140" cy="83" r="6" fill="#ffc857"/><circle cx="160" cy="83" r="6" fill="#55c99c"/><rect x="210" y="72" width="330" height="20" rx="10" fill="#e8ebf5"/>
+  <rect x="124" y="132" width="552" height="58" rx="12" fill="#eef2ff"/><text x="642" y="168" text-anchor="end" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#27324c">CSS Style Gallery</text>
+  <rect x="124" y="215" width="256" height="190" rx="14" fill="#fafbff" stroke="#e3e8fa"/><rect x="398" y="215" width="278" height="190" rx="14" fill="#fafbff" stroke="#e3e8fa"/>
+  <text x="352" y="247" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#56627a">Styled lists</text>
+  <circle cx="156" cy="278" r="7" fill="#526de0"/><rect x="174" y="273" width="169" height="10" rx="5" fill="#c7d0ef"/>
+  <rect x="149" y="300" width="14" height="14" rx="4" fill="#8c70d6"/><rect x="174" y="302" width="135" height="10" rx="5" fill="#d8d2ed"/>
+  <circle cx="156" cy="340" r="7" fill="#e6a452"/><rect x="174" y="335" width="154" height="10" rx="5" fill="#eaddc8"/>
+  <text x="649" y="247" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#56627a">Data table</text>
+  <rect x="421" y="265" width="230" height="105" rx="8" fill="#fff" stroke="#dce3f4"/>
+  <path d="M421 299h230M421 334h230M498 265v105M575 265v105" stroke="#dce3f4" stroke-width="2"/>
+  <rect x="422" y="266" width="228" height="32" rx="7" fill="#586fe0"/><path d="M498 266v32m77-32v32" stroke="#8797ed" stroke-width="2"/>
+  <rect x="424" y="388" width="68" height="8" rx="4" fill="#bfc9ef"/><rect x="501" y="388" width="68" height="8" rx="4" fill="#bfc9ef"/><rect x="578" y="388" width="68" height="8" rx="4" fill="#bfc9ef"/>
+</svg>
+
