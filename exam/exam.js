@@ -46,8 +46,231 @@ function isQuestionAnswered(question) {
   return question.selectedIndex !== null;
 }
 
+// HTML correction exercises ask students to preserve the intended elements,
+// text and attribute values. Compare source tokens rather than a few regexes:
+// browsers repair broken HTML, so comparing only parsed DOMs would hide errors.
+// Never render or execute a student's answer.
+const HTML_VOID_TAGS = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"]);
+const HTML_BOOLEAN_ATTRIBUTES = new Set(["autoplay", "checked", "controls", "disabled", "hidden", "loop", "multiple", "muted", "readonly", "required", "selected"]);
+
+function normalizeHtmlExerciseSpace(value) {
+  return value.replace(/[\t\n\f\r ]+/g, " ").trim();
+}
+
+function decodeHtmlExerciseEntities(value) {
+  if (!value.includes("&")) return value;
+  // Decode character references in an unattached textarea, not live markup.
+  // Escaping '<' prevents any tag from being interpreted.
+  const decoder = document.createElement("textarea");
+  decoder.innerHTML = value.replace(/</g, "&lt;");
+  return decoder.value;
+}
+
+function normalizeHtmlExerciseAttribute(tag, name, value) {
+  if (HTML_BOOLEAN_ATTRIBUTES.has(name)) {
+    // HTML boolean attributes are enabled by presence; accept their valid spellings.
+    if (value === "" || value.toLowerCase() === name) return "";
+    return value;
+  }
+  if (name === "dir" || name === "lang" ||
+      (tag === "form" && ["method", "enctype"].includes(name)) ||
+      (["input", "button", "source"].includes(tag) && name === "type") ||
+      (tag === "marquee" && ["direction", "behavior"].includes(name))) {
+    return value.toLowerCase();
+  }
+  if (name === "class" || (tag === "output" && name === "for")) {
+    return normalizeHtmlExerciseSpace(value).split(" ").sort().join(" ");
+  }
+  // The calculator exercise uses this simple expression; whitespace and a
+  // trailing semicolon are immaterial. Do not evaluate JavaScript.
+  if (tag === "form" && name === "oninput" &&
+      /^\s*result\.value\s*=\s*a\.valueAsNumber\s*\+\s*b\.valueAsNumber\s*;?\s*$/.test(value)) {
+    return "result.value=a.valueAsNumber+b.valueAsNumber";
+  }
+  return value;
+}
+
+function tokenizeHtmlExercise(html) {
+  const source = html.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+  const tokens = [];
+  const comments = [];
+  const space = /[\t\n\f\r ]/;
+  const tagPattern = /<(\/?)([a-zA-Z][a-zA-Z0-9:-]*)/y;
+  const attrPattern = /[^\t\n\f\r "'<>/=]+/y;
+  const doctypePattern = /<!doctype[\t\n\f\r ]+html[\t\n\f\r ]*>/iy;
+  const unquotedPattern = /[^\t\n\f\r "'=\x60<>]+/y;
+  let cursor = 0;
+
+  function skipSpace() {
+    while (cursor < source.length && space.test(source[cursor])) cursor++;
+  }
+
+  function addText(value) {
+    const decoded = decodeHtmlExerciseEntities(value);
+    const previous = tokens[tokens.length - 1];
+    if (previous?.kind === "text") previous.value += decoded;
+    else tokens.push({ kind: "text", value: decoded });
+  }
+
+  while (cursor < source.length) {
+    if (source.startsWith("<!--", cursor)) {
+      const end = source.indexOf("-->", cursor + 4);
+      if (end < 0) return null;
+      const value = source.slice(cursor + 4, end);
+      if (value.includes("<!--") || value.includes("--!>") || value.startsWith(">") || value.startsWith("->")) return null;
+      comments.push(normalizeHtmlExerciseSpace(value));
+      cursor = end + 3;
+      continue;
+    }
+    if (source[cursor] !== "<") {
+      let end = source.indexOf("<", cursor);
+      if (end < 0) end = source.length;
+      addText(source.slice(cursor, end));
+      cursor = end;
+      continue;
+    }
+    doctypePattern.lastIndex = cursor;
+    const doctype = doctypePattern.exec(source);
+    if (doctype) {
+      tokens.push({ kind: "doctype" });
+      cursor = doctypePattern.lastIndex;
+      continue;
+    }
+    tagPattern.lastIndex = cursor;
+    const match = tagPattern.exec(source);
+    if (!match) return null;
+    const tag = match[2].toLowerCase();
+    cursor = tagPattern.lastIndex;
+    if (match[1]) {
+      skipSpace();
+      if (source[cursor] !== ">" || HTML_VOID_TAGS.has(tag)) return null;
+      cursor++;
+      tokens.push({ kind: "end", tag });
+      continue;
+    }
+    const attributes = new Map();
+    let ended = false;
+    while (cursor < source.length) {
+      const beforeSpace = cursor;
+      skipSpace();
+      if (source[cursor] === ">") {
+        cursor++;
+        ended = true;
+        break;
+      }
+      if (source.startsWith("/>", cursor)) {
+        if (!HTML_VOID_TAGS.has(tag)) return null;
+        cursor += 2;
+        ended = true;
+        break;
+      }
+      if (cursor === beforeSpace) return null;
+      attrPattern.lastIndex = cursor;
+      const attribute = attrPattern.exec(source);
+      if (!attribute) return null;
+      const name = attribute[0].toLowerCase();
+      if (attributes.has(name)) return null;
+      cursor = attrPattern.lastIndex;
+      const afterName = cursor;
+      skipSpace();
+      let value = "";
+      if (source[cursor] === "=") {
+        cursor++;
+        skipSpace();
+        const quote = source[cursor];
+        if (quote === '"' || quote === "'") {
+          const end = source.indexOf(quote, cursor + 1);
+          if (end < 0) return null;
+          value = source.slice(cursor + 1, end);
+          cursor = end + 1;
+        } else {
+          unquotedPattern.lastIndex = cursor;
+          const unquoted = unquotedPattern.exec(source);
+          if (!unquoted) return null;
+          value = unquoted[0];
+          cursor = unquotedPattern.lastIndex;
+        }
+      } else {
+        // Restore separator for the next attribute, e.g. controls loop.
+        cursor = afterName;
+      }
+      attributes.set(name, normalizeHtmlExerciseAttribute(tag, name, decodeHtmlExerciseEntities(value)));
+    }
+    if (!ended) return null;
+    tokens.push({ kind: "start", tag, attributes });
+  }
+  return {
+    tokens: tokens.map(token => token.kind === "text"
+      ? { ...token, value: normalizeHtmlExerciseSpace(token.value) }
+      : token).filter(token => token.kind !== "text" || token.value),
+    comments
+  };
+}
+
+function htmlExerciseTokensMatch(reference, candidate) {
+  if (!reference || !candidate) return false;
+  // A comment is required in the corresponding exercises. Extra explanatory
+  // comments are fine; commented-out required elements do not become tokens.
+  const remainingComments = candidate.comments.slice();
+  for (const comment of reference.comments) {
+    const index = remainingComments.findIndex(value => value === comment ||
+      (tokenizeHtmlExercise(comment) && tokenizeHtmlExercise(value) &&
+        htmlExerciseTokensMatch(tokenizeHtmlExercise(comment), tokenizeHtmlExercise(value))));
+    if (index < 0) return false;
+    remainingComments.splice(index, 1);
+  }
+
+  // An option inside a datalist may have an explicit or omitted end tag.
+  function normalizeDatalistOptions(tokens) {
+    let insideDatalist = false;
+    let optionOpen = false;
+    return tokens.filter(token => {
+      if (token.kind === "start" && token.tag === "datalist") insideDatalist = true;
+      if (insideDatalist && token.kind === "start" && token.tag === "option") optionOpen = true;
+      if (insideDatalist && token.kind === "end" && token.tag === "option" && optionOpen) {
+        optionOpen = false;
+        return false;
+      }
+      if (token.kind === "end" && token.tag === "datalist") {
+        insideDatalist = false;
+        optionOpen = false;
+      }
+      return true;
+    });
+  }
+  const expected = normalizeDatalistOptions(reference.tokens);
+  const actual = normalizeDatalistOptions(candidate.tokens);
+  if (expected.length !== actual.length) return false;
+  return expected.every((token, index) => {
+    const answer = actual[index];
+    if (token.kind !== answer.kind || token.tag !== answer.tag) return false;
+    if (token.kind === "text") return token.value === answer.value;
+    if (token.kind !== "start") return true;
+    for (const [name, value] of token.attributes) {
+      if (!answer.attributes.has(name) || answer.attributes.get(name) !== value) return false;
+    }
+    for (const [name, value] of answer.attributes) {
+      if (token.attributes.has(name)) continue;
+      // Accept optional valid language/direction metadata on the document root
+      // when the question does not already specify it.
+      if (token.tag === "html" && name === "lang" && /^(?:[a-z0-9]+(?:-[a-z0-9]+)*)?$/.test(value)) continue;
+      if (token.tag === "html" && name === "dir" && ["ltr", "rtl", "auto"].includes(value)) continue;
+      return false;
+    }
+    return true;
+  });
+}
+
 function evaluateFixCodeAnswer(question, answer) {
   if (typeof answer !== "string" || !answer.trim() || answer === question.starterCode) return false;
+  if (question.language === "html" && typeof question.solution === "string" && question.solution.trim()) {
+    try {
+      return htmlExerciseTokensMatch(tokenizeHtmlExercise(question.solution), tokenizeHtmlExercise(answer));
+    } catch (error) {
+      return false;
+    }
+  }
+  // Keep the existing grading rules for CSS, JavaScript and other question types.
   return Array.isArray(question.required)
     && question.required.length > 0
     && question.required.every((pattern) => {
